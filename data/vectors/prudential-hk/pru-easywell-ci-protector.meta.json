@@ -1,0 +1,24 @@
+{
+  "product_name_zh": "「自主健康」危疾保险计划",
+  "product_name_zh_tw": "「自主健康」危疾保險計劃",
+  "product_name_en": "EasyWell Critical Illness Protector",
+  "category": "critical_illness",
+  "subcategory": "critical_illness",
+  "summary_zh": "保诚香港「自主健康」附加危疾保障系列，包含严重癌症保（第3/4期癌症赔100%）及危疾多重保（癌症、心脏病发作、中风最多4次索偿，总额400%）。",
+  "summary_en": "Prudential Hong Kong's EasyWell critical illness rider series, offering 100% for stage 3 or 4 cancer and a multiple-claim benefit of up to four claims (two cancer, two heart attack/stroke) totalling 400% of the sum assured.",
+  "tags": [
+    "critical-illness",
+    "rider",
+    "cancer",
+    "multiple-claims",
+    "heart-stroke",
+    "renewable"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "HKD",
+    "USD"
+  ],
+  "brochure_filename": "pru-easywell-ci-protector.pdf",
+  "summary_zh_tw": "保誠香港「自主健康」附加危疾保障系列，包含嚴重癌症保（第3/4期癌症賠100%）及危疾多重保（癌症、心臟病發作、中風最多4次索償，總額400%）。"
+}

@@ -1,0 +1,520 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "taikang-xinxingshijia-2027-zunxiangban",
+    "slug": "taikang-xinxingshijia-2027-zunxiangban",
+    "product_name": "泰康鑫享世家2027（尊享版）终身寿险（分红型）",
+    "product_name_en": null,
+    "company_slug": "taikang-life",
+    "company_name": "泰康保险",
+    "region": "Mainland China",
+    "category": "savings",
+    "category_zh": "储蓄险",
+    "subcategory": "whole_life_savings",
+    "policy_currency": [
+      "CNY"
+    ],
+    "policy_term": "终身",
+    "premium_term": [
+      "一次性",
+      "3年",
+      "5年",
+      "10年"
+    ],
+    "entry_age": "0周岁（须出生满30日）至73周岁，须符合投保当时规定。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/taikang-xinxingshijia-2027-zunxiangban.pdf",
+    "source_pdf_filename": "taikang-xinxingshijia-2027-zunxiangban.pdf",
+    "is_hot_discussed": false,
+    "market_attention": null,
+    "product_name_zh_cn": "泰康鑫享世家2027（尊享版）终身寿险（分红型）",
+    "product_name_zh_hk": "泰康鑫享世家2027（尊享版）终身寿险（分红型）",
+    "display_name": "泰康鑫享世家2027（尊享版）终身寿险（分红型）"
+  },
+  "core": {
+    "critical_illness_core": null,
+    "savings_core": {
+      "has_guaranteed_cash_value": true,
+      "has_non_guaranteed_bonus": true,
+      "bonus_types": [
+        "现金红利"
+      ],
+      "highest_illustrated_irr": null,
+      "guaranteed_irr": null,
+      "highest_illustrated_return_multiple": 3.29,
+      "has_partial_withdrawal": true,
+      "has_policy_loan": false
+    }
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "现金红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": false,
+      "has_partial_withdrawal": true,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "risk_module": {
+      "risk_summary": [
+        "红利为非保证利益，某些年度可能为零。",
+        "犹豫期后退保仅退还现金价值，可能产生损失。",
+        "非意外原因在90日等待期内出险不承担保险责任。"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "savings",
+    "product_type": "whole_life_savings",
+    "company_slug": "taikang-life",
+    "product_slug": "taikang-xinxingshijia-2027-zunxiangban",
+    "policy_term": "终身",
+    "premium_terms": [
+      "一次性",
+      "3年",
+      "5年",
+      "10年"
+    ],
+    "entry_age_summary": "0周岁（须出生满30日）至73周岁。",
+    "currencies": [
+      "CNY"
+    ],
+    "minimum_premium_summary": null,
+    "minimum_sum_assured_summary": null,
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "现金红利"
+    ],
+    "has_partial_withdrawal": true,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "covered_illness_total": null,
+    "major_illness_count": null,
+    "early_stage_illness_count": null,
+    "moderate_illness_count": null,
+    "child_illness_count": null,
+    "has_multiple_claims": null,
+    "has_cancer_multiple_claims": null,
+    "has_heart_stroke_multiple_claims": null,
+    "has_icu_benefit": false,
+    "cancer_claim_cap_summary": null,
+    "heart_stroke_claim_summary": null,
+    "icu_benefit_summary": null,
+    "post_claim_status_summary": null,
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": 3.29,
+    "illustrated_break_even_year": 6,
+    "guaranteed_break_even_year": null,
+    "risk_summary": [
+      "红利为非保证利益，某些年度可能为零。",
+      "犹豫期后退保仅退还现金价值，可能产生损失。",
+      "非意外原因在90日等待期内出险不承担保险责任。"
+    ],
+    "bonus_type_summary": "现金红利，可选择现金领取、累积生息、抵交保费或购买交清增额",
+    "bonus_declaration_summary": "红利来源于利差和死差，按不低于70%可分配盈余分配；红利不保证，某些年度可能为零。",
+    "bonus_share_min_percent": 70,
+    "has_bonus_lock_in": false,
+    "bonus_lock_in_summary": null,
+    "has_bonus_unlock": false,
+    "bonus_unlock_summary": null,
+    "has_value_protection_account": false,
+    "value_protection_account_summary": null,
+    "policy_loan_summary": null,
+    "partial_withdrawal_summary": "犹豫期后可申请减保，每年累计减少不超过初始基本保额20%。",
+    "regular_withdrawal_summary": null,
+    "change_insured_summary": null,
+    "second_insured_summary": null,
+    "second_policyholder_summary": null,
+    "policy_split_summary": null,
+    "has_death_benefit": true,
+    "death_benefit_summary": "身故或全残取有效保额、现金价值、累计保费×120%-160%三者较大值。",
+    "death_benefit_premium_percent": 160,
+    "has_death_benefit_payment_option": false,
+    "death_benefit_payment_summary": null,
+    "has_beneficiary_flexible_option": false,
+    "beneficiary_option_summary": null,
+    "has_terminal_illness_benefit": false,
+    "terminal_illness_summary": null,
+    "accidental_death_benefit_percent": null,
+    "accidental_death_benefit_summary": "以乘客身份乘约定交通工具意外身故或全残，额外给付基本保额。"
+  },
+  "product_features": [
+    {
+      "feature_id": "increasing_sum_assured",
+      "feature_name": "有效保额逐年递增",
+      "category": "savings",
+      "feature_type": "policy_feature",
+      "availability": true,
+      "short_description": "第2个保单年度起，有效保险金额每年按1.75%复利递增。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": null,
+      "source_pages": [
+        1
+      ],
+      "evidence_quote": "第 2 个及以后各保单年度的有效保险金额为上一保单年度有效保险金额的 1.0 175 倍。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    },
+    {
+      "feature_id": "cash_dividend",
+      "feature_name": "现金红利及多种领取方式",
+      "category": "savings",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "红利以现金形式分配，可现金领取、累积生息、抵交保费或购买交清增额保险。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": null,
+      "display_priority": 2,
+      "compare_key": "has_non_guaranteed_bonus",
+      "source_pages": [
+        4
+      ],
+      "evidence_quote": "本产品红利分配方式为现金红利，即直接以现金的形式将盈余 分配给投保人。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    },
+    {
+      "feature_id": "paid_up_addition",
+      "feature_name": "红利购买交清增额",
+      "category": "savings",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可用红利作为一次交清净保费购买交清增额保险，增加累积交清增额基本保额。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": null,
+      "display_priority": 3,
+      "compare_key": null,
+      "source_pages": [
+        4
+      ],
+      "evidence_quote": "购买交清增额保险：根据交费期间、保单年度、被保险人性别及投保年龄，以红利作为一次交清的净保险费购买交清增额保险，增加本合同的累积交清增额基本保险金额。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    },
+    {
+      "feature_id": "partial_withdrawal",
+      "feature_name": "减保",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "犹豫期后可申请减保，每年累计减少不超过初始基本保额的20%。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "partial_withdrawal",
+      "source_pages": [
+        3
+      ],
+      "evidence_quote": "如果被保险人未发生保险事故，您在犹豫期后 可以申请减保 ， 将基本保险金额、有效保险金额和保险费按比例减少，并领取与基本保险金额减少部分相对应的现金价值。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    },
+    {
+      "feature_id": "accidental_death_benefit",
+      "feature_name": "交通工具意外身故/全残保障",
+      "category": "life_protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "以乘客身份乘约定交通工具意外身故或全残，额外给付基本保险金额。",
+      "detail_description": null,
+      "trigger_condition": "以乘客身份乘坐约定交通工具，因意外伤害180日内身故或全残，且年龄在18周岁后至80周岁前",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "年满18周岁后的首个保单周年日（含）后，至年满80周岁后的首个保单周年日（不含）前",
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "accidental_death_benefit",
+      "source_pages": [
+        2
+      ],
+      "evidence_quote": "我们除给付身故或者全残保险金外，再按本合同的基本保险金额向身故或者全残保险金受益人给付交通工具意外身故或者全残保险金",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    }
+  ],
+  "feature_tags": [
+    "increasing_sum_assured",
+    "cash_dividend",
+    "paid_up_addition",
+    "partial_withdrawal",
+    "accidental_death_benefit"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": true,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": null,
+    "has_cancer_multiple_claims": null,
+    "has_heart_stroke_multiple_claims": null,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "taikang-xinxingshijia-2027-zunxiangban.pdf",
+    "source_pdf_path": "pdfs/taikang-xinxingshijia-2027-zunxiangban.pdf",
+    "source_url": "https://www.taikanglife.com/uploader/pubProductFile/2026/10/01/a8d45193-39e2-4f45-a81c-2ffcc7c1bb77.pdf",
+    "source_page_url": "https://www.taikanglife.com/publicinfonew/basicnew/pubproduct/commonprodinfonew/list_542_1.html",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "3fc605024a2a1efa99595e5346f3ef7a96388980104eaed32764909d9b2f5c08",
+    "page_count": 7,
+    "text_length": 9902,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "本产品 为分红型保险。保单持有人可以保单红利的形式享有保险公 司分红型保险产品的盈余分配权。本产品的红利分配将随分红保险业务 的实际经营情况发生变动，未来的保单红利为非保证利益，红利并非确 定值，也可能为零。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.bonus_type_summary": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "本产品红利分配方式为现金红利，即直接以现金的形式将盈余 分配给投保人。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.bonus_share_min_percent": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "本产品的红利来源于利差 和死差 ， 即将分红保险业务的实际经营成果优于预定假设的盈余， 按不低 于 70% 的比例分配给投保人。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.death_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "身故或者全残保险金的数额为下列三者中的最大值： （ 1 ） 被保险人身故或者全残时本合同的有效保险金额； （ 2 ） 被保险人身故或者全残时本合同基本保险金额对应的现金价值； （ 3 ） 您累计已交纳的本合同基本保险金额对应的保险费乘以一定比例",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_partial_withdrawal": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "同一保单年度内您累计申请 减少的基本保险金额之和不得超过本合同生效时基本保险金额的 2 0 ％。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.accidental_death_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "我们除给付身故或者全残保险金外，再按本合同的基本保险金额向身故或者全残保险金受益人给付交通工具意外身故或者全残保险金",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.entry_age_summary": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "本产品接受的被保险人的投保年龄范围为 0 周岁（须出生满 30 日）至 7 3 周岁",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.highest_illustrated_return_multiple": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "4 . 当年度末退保金为当年度末现金价值。",
+        "confidence": "medium",
+        "method": "agent_read",
+        "note": "brochure-calculated: 案例第75保单年度末退保金1,645,890元 / 累计保费500,000元 ≈ 3.29倍"
+      },
+      "compare_profile.illustrated_break_even_year": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "当年度末现金价值 当年度末退保金 保证利益 演示 演示 红利利益 演示",
+        "confidence": "medium",
+        "method": "agent_read",
+        "note": "brochure-calculated: 案例第6保单年度末现金价值500,240元首次超过累计保费500,000元（第5年为491,830元）"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T08:00:00Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "有效保额递增",
+      "summary": "第2个保单年度起，有效保险金额每年按1.75%复利递增。",
+      "category": "savings",
+      "priority": 1,
+      "source_tags": [
+        "increasing_sum_assured"
+      ],
+      "source_paths": []
+    },
+    {
+      "title": "现金红利",
+      "summary": "分红型产品，红利可现金领取、累积生息、抵交保费或购买交清增额。",
+      "category": "savings",
+      "priority": 2,
+      "source_tags": [
+        "cash_dividend"
+      ],
+      "source_paths": [
+        "compare_profile.has_non_guaranteed_bonus",
+        "compare_profile.bonus_type_summary"
+      ]
+    },
+    {
+      "title": "灵活减保",
+      "summary": "犹豫期后可申请减保，每年累计不超过初始基本保额的20%。",
+      "category": "flexibility",
+      "priority": 3,
+      "source_tags": [
+        "partial_withdrawal"
+      ],
+      "source_paths": [
+        "compare_profile.has_partial_withdrawal",
+        "compare_profile.partial_withdrawal_summary"
+      ]
+    },
+    {
+      "title": "身故与全残保障",
+      "summary": "身故或全残按有效保额、现金价值与累计保费×比例取大给付。",
+      "category": "legacy",
+      "priority": 4,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.has_death_benefit",
+        "compare_profile.death_benefit_summary"
+      ]
+    },
+    {
+      "title": "交通工具意外保障",
+      "summary": "以乘客身份乘约定交通工具意外身故或全残，额外给付基本保额。",
+      "category": "legacy",
+      "priority": 5,
+      "source_tags": [
+        "accidental_death_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.accidental_death_benefit_summary"
+      ]
+    },
+    {
+      "title": "交费期灵活",
+      "summary": "支持一次性、3年、5年、10年交费，便于预算安排。",
+      "category": "premium",
+      "priority": 6,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.premium_terms"
+      ]
+    }
+  ]
+}

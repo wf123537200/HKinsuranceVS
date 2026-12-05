@@ -1,0 +1,783 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "manulife-la-vie-2",
+    "slug": "manulife-la-vie-2",
+    "product_name": "赤霞珠终身寿险保险计划2",
+    "product_name_en": "La Vie 2 Insurance Plan",
+    "company_slug": "manulife-hk",
+    "company_name": "宏利香港",
+    "region": "Hong Kong",
+    "category": "savings",
+    "category_zh": "储蓄险",
+    "subcategory": "savings",
+    "policy_currency": [
+      "USD",
+      "HKD"
+    ],
+    "policy_term": "终身",
+    "premium_term": [
+      "5年",
+      "8年",
+      "12年",
+      "15年"
+    ],
+    "entry_age": "5年缴15至70岁；8/12年缴15至65岁；15年缴15至60岁",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/manulife-la-vie-2.pdf",
+    "source_pdf_filename": "manulife-la-vie-2.pdf",
+    "is_hot_discussed": false,
+    "product_name_zh_cn": "赤霞珠终身寿险保险计划2",
+    "product_name_zh_hk": "赤霞珠終身壽險保險計劃2",
+    "display_name": "赤霞珠终身寿险保险计划2"
+  },
+  "core": {
+    "critical_illness_core": null,
+    "savings_core": {
+      "has_guaranteed_cash_value": true,
+      "has_non_guaranteed_bonus": true,
+      "bonus_types": [
+        "终期红利"
+      ],
+      "highest_illustrated_irr": null,
+      "guaranteed_irr": null,
+      "highest_illustrated_return_multiple": 8.52,
+      "has_partial_withdrawal": true,
+      "has_policy_loan": true
+    }
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "终期红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": true,
+      "has_partial_withdrawal": true,
+      "has_regular_withdrawal": true
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "终期红利及积存利率均非保证，可能低于演示甚至为零。",
+        "保证现金储备每年派名义金额5%，长期提取会减少保单价值。",
+        "提早退保或部分退保可能远低于已缴保费。",
+        "保单货币可为美元，非本地货币须承受汇率风险。",
+        "保单贷款及欠款会减少现金价值及身故赔偿。",
+        "通胀可能使现有保障不足以应付未来需要。"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "savings",
+    "product_type": "savings",
+    "company_slug": "manulife-hk",
+    "product_slug": "manulife-la-vie-2",
+    "policy_term": "终身",
+    "premium_terms": [
+      "5年",
+      "8年",
+      "12年",
+      "15年"
+    ],
+    "entry_age_summary": "5年缴15至70岁；8/12年缴15至65岁；15年缴15至60岁",
+    "currencies": [
+      "USD",
+      "HKD"
+    ],
+    "minimum_premium_summary": null,
+    "minimum_sum_assured_summary": "最低名义金额6,250美元/50,000港元",
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": 8.52,
+    "illustrated_break_even_year": null,
+    "guaranteed_break_even_year": null,
+    "investment_allocation_summary": "债券及其他固定收入资产50%至65%，非固定收入资产35%至50%",
+    "equity_allocation_max_percent": 50,
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "终期红利"
+    ],
+    "bonus_type_summary": "非保证终期红利",
+    "bonus_declaration_summary": "至少每月检讨及调整终期红利，金额并非保证",
+    "has_bonus_lock_in": true,
+    "bonus_lock_in_summary": "第15个保单周年日起可锁定，连续15年累计不超过50%",
+    "bonus_lock_in_percent_range": "任何连续15个保单年度累计不超过50%",
+    "bonus_lock_in_start_year": 15,
+    "has_bonus_unlock": false,
+    "bonus_unlock_summary": null,
+    "has_value_protection_account": false,
+    "value_protection_account_summary": null,
+    "has_guaranteed_cash_reserve": true,
+    "guaranteed_cash_reserve_summary": "第1个保单周年日起每年派名义金额5%，直至受保人100岁",
+    "guaranteed_cash_reserve_percent": 5,
+    "guaranteed_cash_reserve_start_year": 1,
+    "has_partial_withdrawal": true,
+    "partial_withdrawal_summary": "可提取保证现金储备或已锁定红利，或部分退保减少名义金额",
+    "has_regular_withdrawal": true,
+    "regular_withdrawal_summary": "每年派发名义金额5%保证现金储备，可提取或积存生息",
+    "has_policy_loan": true,
+    "policy_loan_summary": "可申请保单贷款，贷款价值为保证现金价值等总和的90%",
+    "policy_loan_max_percent": 90,
+    "premium_discount_summary": null,
+    "supports_currency_switch": false,
+    "currency_switch_summary": null,
+    "supports_policy_split": false,
+    "policy_split_summary": null,
+    "supports_change_insured": false,
+    "change_insured_summary": null,
+    "supports_second_insured": false,
+    "second_insured_summary": null,
+    "supports_second_policyholder": false,
+    "second_policyholder_summary": null,
+    "has_death_benefit": true,
+    "death_benefit_summary": "基本选项取已缴保费净额或保证现金价值较高者；加强选项为名义金额350%扣储备",
+    "death_benefit_percent": null,
+    "death_benefit_premium_percent": null,
+    "enhanced_death_benefit_percent": 350,
+    "death_total_max_percent": null,
+    "death_total_max_summary": null,
+    "has_death_benefit_payment_option": true,
+    "death_benefit_payment_summary": "可一笔过、分期或两者结合支付，最多5名受益人",
+    "has_beneficiary_flexible_option": false,
+    "beneficiary_option_summary": null,
+    "has_terminal_illness_benefit": false,
+    "terminal_illness_summary": null,
+    "family_extra_death_benefit_percent": null,
+    "accidental_death_benefit_percent": 100,
+    "accidental_death_benefit_summary": "首5年意外身故额外赔偿已缴保费净额，最高125,000美元/1,000,000港元",
+    "risk_summary": [
+      "终期红利及积存利率均非保证，可能低于演示甚至为零。",
+      "保证现金储备每年派名义金额5%，长期提取会减少保单价值。",
+      "提早退保或部分退保可能远低于已缴保费。",
+      "保单货币可为美元，非本地货币须承受汇率风险。",
+      "保单贷款及欠款会减少现金价值及身故赔偿。",
+      "通胀可能使现有保障不足以应付未来需要。"
+    ]
+  },
+  "product_features": [
+    {
+      "feature_id": "guaranteed_cash_reserve",
+      "feature_name": "保证现金储备",
+      "category": "savings",
+      "feature_type": "guaranteed_benefit",
+      "availability": true,
+      "short_description": "由第1个保单周年日起，每年派发名义金额5%的保证现金储备，直至受保人100岁；可提取或积存生息。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": "每年名义金额5%",
+      "benefit_limit": "直至受保人100岁",
+      "waiting_period": null,
+      "age_limit": "至受保人100岁",
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": false,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "guaranteed_cash_reserve",
+      "source_pages": [
+        4,
+        7
+      ],
+      "evidence_quote": "由首個保單周年日起，您可每年獲得相等於名義 金額 5% 的保證現金儲備，直至受保人達到 100 歲",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "terminal_dividend",
+      "feature_name": "非保证终期红利",
+      "category": "savings",
+      "feature_type": "dividend",
+      "availability": true,
+      "short_description": "提供非保证终期红利，于退保提取现金或受保人身故时一笔过派发，金额主要受相关投资表现影响。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": false,
+      "is_contractual": false,
+      "display_priority": 2,
+      "compare_key": "bonus_type_summary",
+      "source_pages": [
+        4
+      ],
+      "evidence_quote": "終期紅利將在以下情況下一筆過派發： •   當 您 退 保 並 提 取 現 金；或 •   當 受 保 人 離 世",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "bonus_lock_in",
+      "feature_name": "终期红利锁定权益",
+      "category": "bonus_management",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "由第15个保单周年日起可多次锁定终期红利，任何连续15个保单年度累计锁定不超过50%，锁定比例于15年后复原。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": "任何连续15个保单年度累计不超过50%",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": false,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "bonus_lock_in",
+      "source_pages": [
+        5
+      ],
+      "evidence_quote": "由第 15 個 保 單 周 年 日 起 及 其 後 的 每 個 保 單 周 年 日，您 可 靈 活 選 擇 行 使 終 期 紅 利 鎖 定 權 益",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "enhanced_life_protection_option",
+      "feature_name": "加强人寿保障选项",
+      "category": "life_protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "15年缴付保费计划可选择加强人寿保障，身故赔偿为名义金额350%，扣除已到期应付的保证现金储备。",
+      "detail_description": null,
+      "trigger_condition": "选择15年保费缴付期时可选",
+      "benefit_amount": "名义金额350%",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受益人",
+      "affects_cash_value": false,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "enhanced_death_benefit_percent",
+      "source_pages": [
+        5,
+        7
+      ],
+      "evidence_quote": "加強人壽保障選項  我們將支付給指定受益人的金額為以下 之較高者： •   名義金額之 350% ，扣除任何到期 及應付的保證現金儲備",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "death_benefit_payment_option",
+      "feature_name": "身故赔偿支付方式",
+      "category": "legacy_planning",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "身故赔偿可一笔过、分期或结合两者支付给受益人，最多可指定5名受益人。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": "最多5名受益人",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受益人",
+      "affects_cash_value": false,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "death_benefit_payment_option",
+      "source_pages": [
+        5,
+        11
+      ],
+      "evidence_quote": "您可以計劃預設之方式，一筆過支付身故賠償給受益人，或選擇更改以 分期方式支付，或結合上述兩者支付給受益人",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "accidental_death_benefit",
+      "feature_name": "意外身故额外保障",
+      "category": "life_protection",
+      "feature_type": "additional_benefit",
+      "availability": true,
+      "short_description": "首5个保单年度内因意外并于其后180日内身故，额外派发最多已缴保费净额的赔偿，最高125,000美元/1,000,000港元。",
+      "detail_description": "不适用于身故赔偿为加强人寿保障选项的保单。",
+      "trigger_condition": "首5个保单年度内意外身故，并于意外后180日内身故",
+      "benefit_amount": null,
+      "benefit_limit": "最高125,000美元/1,000,000港元",
+      "waiting_period": "180日",
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": false,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 6,
+      "compare_key": "accidental_death_benefit",
+      "source_pages": [
+        6,
+        7,
+        11
+      ],
+      "evidence_quote": "若受保人在首 5 個保單年度內因意外而導致在其後 的 180 日內身故，我們將額外派發一筆意外身故 賠償",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "policy_loan",
+      "feature_name": "保单贷款",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可申请保单贷款，贷款价值为保证现金价值与累积已锁定终期红利总和的90%，须付息。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": "总和的90%",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": true,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 7,
+      "compare_key": "policy_loan",
+      "source_pages": [
+        14
+      ],
+      "evidence_quote": "貸款價值為保證現金價值與任何累積已鎖定終期紅利的總和之 90%",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "partial_withdrawal",
+      "feature_name": "部分退保提取",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可提取部分保证现金价值及终期红利，但会减少名义金额及之后的现金价值、保证现金储备、身故赔偿及其他利益。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": true,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 8,
+      "compare_key": "has_partial_withdrawal",
+      "source_pages": [
+        14
+      ],
+      "evidence_quote": "您 可 以 提 取 部 分 保 證 現 金 價 值 及 終 期 紅 利，但 這 將 減 低 名 義 金 額",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "additional_riders",
+      "feature_name": "附加保障",
+      "category": "protection",
+      "feature_type": "rider",
+      "availability": true,
+      "short_description": "可额外增添意外、危疾、伤残及医疗等附加保障，加强整体保障。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": false,
+      "affects_death_benefit": false,
+      "affects_premium": true,
+      "affects_policy_status": false,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 9,
+      "compare_key": "additional_riders",
+      "source_pages": [
+        6
+      ],
+      "evidence_quote": "您更可增添意外、危疾、傷殘及醫療等其他 附加保障",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "simplified_underwriting",
+      "feature_name": "简易投保",
+      "category": "underwriting",
+      "feature_type": "application_feature",
+      "availability": true,
+      "short_description": "投保程序简单，无须验身。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": false,
+      "affects_death_benefit": false,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": null,
+      "is_contractual": false,
+      "display_priority": 10,
+      "compare_key": "simplified_underwriting",
+      "source_pages": [
+        6
+      ],
+      "evidence_quote": "投保程序非常簡單，更無須驗身",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "guaranteed_premium",
+      "feature_name": "保证保费",
+      "category": "premium",
+      "feature_type": "premium_structure",
+      "availability": true,
+      "short_description": "保费于所选的5、8、12或15年保费缴付期内保证不变，便于理财预算。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": false,
+      "affects_death_benefit": false,
+      "affects_premium": true,
+      "affects_policy_status": false,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 11,
+      "compare_key": "premium_terms",
+      "source_pages": [
+        5
+      ],
+      "evidence_quote": "保費於保費繳付 期內保證不變，讓您的理財更有預算",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    }
+  ],
+  "feature_tags": [
+    "guaranteed_cash_reserve",
+    "terminal_dividend",
+    "bonus_lock_in",
+    "enhanced_life_protection_option",
+    "death_benefit_payment_option",
+    "accidental_death_benefit",
+    "policy_loan",
+    "partial_withdrawal",
+    "additional_riders",
+    "simplified_underwriting",
+    "guaranteed_premium"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": true,
+    "has_regular_withdrawal": true,
+    "has_policy_loan": true,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": null,
+    "has_cancer_multiple_claims": null,
+    "has_heart_stroke_multiple_claims": null,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "manulife-la-vie-2.pdf",
+    "source_pdf_path": "pdfs/manulife-la-vie-2.pdf",
+    "source_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/save/la-vie-2.pdf",
+    "source_page_url": "https://www.manulife.com.hk/zh-hk/individual/products/save/savings/la-vie-2.html",
+    "source_kind": "official-pdf",
+    "source_pdf_sha256": "3fd73bb09882440dd28f2880e0731c5298dbb0aad48ad93644e3d301dc725cbe",
+    "page_count": 16,
+    "text_length": 13374,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "base.entry_age": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "15 日至 70 歲  5 年  15 日至 65 歲  8 年",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_guaranteed_cash_value": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "除了保證現金儲備，我們亦提供保證現金 價值",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_guaranteed_cash_reserve": {
+        "source": "local_pdf",
+        "pages": [
+          4,
+          7
+        ],
+        "quote": "由首個保單周年日起，您可每年獲得相等於名義 金額 5% 的保證現金儲備，直至受保人達到 100 歲",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "終期紅利將在以下情況下一筆過派發： •   當 您 退 保 並 提 取 現 金；或 •   當 受 保 人 離 世",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_bonus_lock_in": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "由第 15 個 保 單 周 年 日 起 及 其 後 的 每 個 保 單 周 年 日，您 可 靈 活 選 擇 行 使 終 期 紅 利 鎖 定 權 益",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.bonus_lock_in_percent_range": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "於 任 何 連 續   15 個 保 單 年 度 累 計 鎖 定 的 總 百 分 比 不 可 超 過   50%",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_partial_withdrawal": {
+        "source": "local_pdf",
+        "pages": [
+          14
+        ],
+        "quote": "您 可 以 提 取 部 分 保 證 現 金 價 值 及 終 期 紅 利，但 這 將 減 低 名 義 金 額",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_policy_loan": {
+        "source": "local_pdf",
+        "pages": [
+          14
+        ],
+        "quote": "貸款價值為保證現金價值與任何累積已鎖定終期紅利的總和之 90%",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.enhanced_death_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "加強人壽保障選項  我們將支付給指定受益人的金額為以下 之較高者： •   名義金額之 350% ，扣除任何到期 及應付的保證現金儲備",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.accidental_death_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          6,
+          11
+        ],
+        "quote": "若受保人在首 5 個保單年度內因意外而導致在其後 的 180 日內身故，我們將額外派發一筆意外身故 賠償",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.investment_allocation_summary": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "債券及其他固定收入資產   50%   至   65%  非固定收入資產   35%   至   50%",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.minimum_sum_assured_summary": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "6,250 美元   /   50,000 港元",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.highest_illustrated_return_multiple": {
+        "source": "local_pdf",
+        "pages": [
+          9
+        ],
+        "quote": "1,999,098  美元 ( 已繳保費總額的 8.52  倍 )",
+        "confidence": "medium",
+        "note": "brochure-calculated",
+        "method": "agent_read"
+      },
+      "compare_profile.death_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "基本人壽保障選項  我們將支付給指定受益人的金額為以下之較高者： •   到期及已繳的保費總額 ， 扣除任何到期 及應付  之保證現金儲備 （不論已支付或未支付） ；或 •   保證現金價值",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.guaranteed_cash_reserve_summary": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "由首個保單周年日起，您可每年獲得相等於名義 金額 5% 的保證現金儲備，直至受保人達到 100 歲。",
+        "confidence": "high"
+      },
+      "compare_profile.guaranteed_cash_reserve_percent": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "您可每年獲得相等於名義 金額 5% 的保證現金儲備",
+        "confidence": "high"
+      },
+      "compare_profile.guaranteed_cash_reserve_start_year": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "保證現金儲備 由首個保單周年日開始",
+        "confidence": "high"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T00:00:00.000Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "保证现金储备",
+      "summary": "第1个保单周年日起每年派名义金额5%，直至受保人100岁。",
+      "category": "savings",
+      "priority": 1,
+      "source_tags": [
+        "guaranteed_cash_reserve"
+      ],
+      "source_paths": [
+        "compare_profile.has_guaranteed_cash_reserve",
+        "compare_profile.guaranteed_cash_reserve_summary"
+      ]
+    },
+    {
+      "title": "终期红利",
+      "summary": "提供非保证终期红利，提升长期储蓄潜力。",
+      "category": "savings",
+      "priority": 2,
+      "source_tags": [
+        "terminal_dividend"
+      ],
+      "source_paths": [
+        "compare_profile.has_non_guaranteed_bonus"
+      ]
+    },
+    {
+      "title": "红利锁定",
+      "summary": "第15个保单周年日起可锁定，连续15年累计上限50%。",
+      "category": "savings",
+      "priority": 3,
+      "source_tags": [
+        "bonus_lock_in"
+      ],
+      "source_paths": [
+        "compare_profile.has_bonus_lock_in"
+      ]
+    },
+    {
+      "title": "缴费期灵活",
+      "summary": "可选5、8、12或15年缴付保费，保费于缴付期内保证不变。",
+      "category": "flexibility",
+      "priority": 4,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.premium_terms"
+      ]
+    },
+    {
+      "title": "加强人寿保障",
+      "summary": "15年缴可加强人寿保障，身故赔偿为名义金额350%。",
+      "category": "protection",
+      "priority": 5,
+      "source_tags": [
+        "enhanced_life_protection_option"
+      ],
+      "source_paths": [
+        "compare_profile.enhanced_death_benefit_percent"
+      ]
+    },
+    {
+      "title": "意外身故额外保障",
+      "summary": "首5年意外身故额外赔偿已缴保费净额，最高125,000美元。",
+      "category": "protection",
+      "priority": 6,
+      "source_tags": [
+        "accidental_death_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.accidental_death_benefit_percent"
+      ]
+    }
+  ]
+}

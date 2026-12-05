@@ -17,6 +17,10 @@
     "vectors:extract": "tsx scripts/extract-product-vectors.ts",
     "vectors:extract:all": "tsx scripts/extract-product-vectors.ts --all",
     "vectors:validate": "tsx scripts/validate-product-vectors.ts",
+    "vectors:validate:file": "node scripts/validate-vector.mjs",
+    "vectors:sync": "node scripts/sync-vectors-to-db.cjs",
+    "pdf:text": "node scripts/dump-pdf-text.mjs",
+    "product:add:file": "node scripts/add-product-from-vector.cjs",
     "product:add": "tsx scripts/add-product.ts",
     "deploy:check": "node -e \"console.log('ci deploys automatically via .github/workflows/deploy.yml')\""
   },
@@ -57,6 +61,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.7",
     "jest": "^30.4.2",
+    "mupdf": "^1.28.6",
     "playwright-core": "^1.60.0",
     "server-only": "^0.0.1",
     "tailwindcss": "^4",

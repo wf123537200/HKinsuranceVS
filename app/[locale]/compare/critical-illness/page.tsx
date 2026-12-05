@@ -4,6 +4,12 @@ import type { Locale } from "@/i18n/config";
 import {
   getProductVectorsByCategory,
 } from "@/lib/product-vector-registry";
+import { isIndexableVector } from "@/lib/indexable-products";
+import {
+  compareHasDiscontinuedProduct,
+  isDiscontinuedProduct,
+  salesStatusBadgeLabel,
+} from "@/lib/product-sales-status";
 import { getProductName, getCompanyName, pickBaseName } from "@/lib/vector-i18n";
 import QuickCompareSelector, { type QuickCompareProduct } from "@/components/QuickCompareSelector";
 import { buildMetadata } from "@/lib/seo";
@@ -30,7 +36,7 @@ export default async function CompareCriticalIllnessPage({ params }: { params: P
   const tCommon = await getTranslations("common");
   const localeTyped = locale as Locale;
 
-  const vectors = await getProductVectorsByCategory("critical_illness");
+  const vectors = (await getProductVectorsByCategory("critical_illness")).filter(isIndexableVector);
   const pairs: Array<{ a: typeof vectors[number]; b: typeof vectors[number] }> = [];
   for (let i = 0; i < vectors.length; i++) {
     for (let j = i + 1; j < vectors.length; j++) {
@@ -48,7 +54,9 @@ export default async function CompareCriticalIllnessPage({ params }: { params: P
     // both sides to the same category and avoid 404s from cross-category
     // compare URLs that don't exist in the comparisons table.
     category: "critical_illness" as const,
+    isDiscontinued: isDiscontinuedProduct(v.base.slug),
   }));
+  const discontinuedLabel = salesStatusBadgeLabel(localeTyped);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -79,6 +87,11 @@ export default async function CompareCriticalIllnessPage({ params }: { params: P
             >
               <p className="text-sm font-semibold text-gray-900">
                 {aName} <span className="text-gray-400">{tCommon("vs") || "vs"}</span> {bName}
+                {compareHasDiscontinuedProduct(p.a.base.slug, p.b.base.slug) && (
+                  <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+                    {discontinuedLabel}
+                  </span>
+                )}
               </p>
               <p className="text-xs text-gray-500 mt-1">
                 {aCo} <span className="text-gray-300">·</span> {bCo}

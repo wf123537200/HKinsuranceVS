@@ -1,0 +1,24 @@
+{
+  "product_name_zh": "危疾首护保险计划 II",
+  "product_name_zh_tw": "危疾首護保險計劃II",
+  "product_name_en": "Critical Illness First Protect II",
+  "category": "critical_illness",
+  "subcategory": "critical_illness",
+  "summary_zh": "保诚香港终身分红危疾计划，覆盖74种病况，提供严重疾病100%赔付、早期疾病最多3次赔偿、深切治疗20%保障及首10年额外50%保障。",
+  "summary_en": "A whole-life participating critical illness plan from Prudential Hong Kong covering 74 conditions, with 100% major illness payout, up to three early-stage claims, 20% intensive care benefit and an extra 50% benefit in the first 10 years.",
+  "tags": [
+    "critical-illness",
+    "whole-life",
+    "participating",
+    "early-stage",
+    "intensive-care",
+    "premium-waiver"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "HKD",
+    "USD"
+  ],
+  "brochure_filename": "pru-first-protect-ii.pdf",
+  "summary_zh_tw": "保誠香港終身分紅危疾計劃，覆蓋74種病況，提供嚴重疾病100%賠償、早期疾病最多3次賠償、深切治療20%保障及首10年額外50%保障。"
+}

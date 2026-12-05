@@ -1,0 +1,652 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "pru-first-protect-ii",
+    "slug": "pru-first-protect-ii",
+    "product_name": "危疾首护保险计划 II",
+    "product_name_en": "Critical Illness First Protect II",
+    "company_slug": "prudential-hk",
+    "company_name": "保诚香港",
+    "region": "Hong Kong",
+    "category": "critical_illness",
+    "category_zh": "重疾险",
+    "subcategory": "critical_illness",
+    "policy_currency": [
+      "HKD",
+      "USD"
+    ],
+    "policy_term": "终身",
+    "premium_term": [
+      "10年",
+      "15年",
+      "20年",
+      "25年",
+      "30年"
+    ],
+    "entry_age": "投保年龄（下次生日年龄）：10年缴1至65岁、15年缴1至60岁、20年缴1至55岁、25年缴1至50岁、30年缴1至45岁；签约时受保人须最少出生满15日。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/pru-first-protect-ii.pdf",
+    "source_pdf_filename": "pru-first-protect-ii.pdf",
+    "is_hot_discussed": false,
+    "product_name_zh_cn": "危疾首护保险计划 II",
+    "product_name_zh_hk": "危疾首護保險計劃II",
+    "display_name": "危疾首护保险计划 II"
+  },
+  "core": {
+    "critical_illness_core": {
+      "covered_illness_total": 74,
+      "major_illness_count": 56,
+      "early_stage_illness_count": 18,
+      "moderate_illness_count": null,
+      "child_illness_count": null,
+      "has_multiple_claims": false,
+      "has_cancer_multiple_claims": false,
+      "has_heart_stroke_multiple_claims": false,
+      "has_icu_benefit": true
+    },
+    "savings_core": null
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "终期红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": false,
+      "has_partial_withdrawal": false,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "信贷风险",
+        "货币及汇率风险",
+        "退保/流动性风险",
+        "通胀风险",
+        "保费调整风险",
+        "欠缴保费及自动保费贷款风险"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "critical_illness",
+    "product_type": "critical_illness",
+    "company_slug": "prudential-hk",
+    "product_slug": "pru-first-protect-ii",
+    "policy_term": "终身",
+    "premium_terms": [
+      "10年",
+      "15年",
+      "20年",
+      "25年",
+      "30年"
+    ],
+    "entry_age_summary": "10年缴1-65岁、15年缴1-60岁、20年缴1-55岁、25年缴1-50岁、30年缴1-45岁；出生满15日。",
+    "currencies": [
+      "HKD",
+      "USD"
+    ],
+    "risk_summary": [
+      "信贷风险：保险公司无力偿债可能损失保单价值",
+      "货币及汇率风险：兑换其他货币可能蒙受损失",
+      "退保/流动性风险：早期退保可取金额可能远低于已缴保费",
+      "通胀风险：未来保障购买力可能下降",
+      "保费调整风险：保费率可按风险级别检讨调整",
+      "欠缴保费及自动保费贷款风险"
+    ],
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "终期红利"
+    ],
+    "bonus_type_summary": "股东全资分红计划，派发一次性非保证终期红利。",
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_death_benefit": true,
+    "death_benefit_percent": 100,
+    "death_benefit_summary": "身故赔偿为当时保额100%加终期红利面值（如有）。",
+    "covered_illness_total": 74,
+    "major_illness_count": 56,
+    "early_stage_illness_count": 18,
+    "moderate_illness_count": null,
+    "child_illness_count": null,
+    "major_illness_payout_percent": 100,
+    "major_illness_payout_summary": "确诊严重疾病按当时保额100%一笔过赔付。",
+    "early_stage_payout_percent": 20,
+    "early_stage_payout_summary": "原位癌等3类按25%，其余15种按20%；每项上限5万美元/40万港元。",
+    "early_stage_special_payout_percent": 25,
+    "early_stage_special_payout_summary": "原位癌及冠状动脉成形术各最多2次、早期甲状腺/前列腺癌1次，每次25%。",
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": true,
+    "icu_benefit_percent": 20,
+    "icu_benefit_summary": "连续入住深切治疗病房3日或以上，按当时保额20%赔付，限1次。",
+    "icu_benefit_overseas_percent": 10,
+    "icu_benefit_overseas_summary": "香港境外入住深切治疗病房，赔偿调整为当时保额10%。",
+    "max_total_claim_percent": 150,
+    "max_claim_count_summary": "严重疾病及身故保障各限1次；早期严重疾病最多3次；首10年总保障150%。",
+    "upgrade_benefit_percent": 50,
+    "upgrade_benefit_summary": "首10年额外50%严重疾病保障或身故赔偿（额外定期危疾首护保II）。",
+    "early_stage_premium_waiver": "索偿早期严重疾病保障后，豁免往后12个月到期保费。",
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": null,
+    "illustrated_break_even_year": null,
+    "guaranteed_break_even_year": null
+  },
+  "product_features": [
+    {
+      "feature_id": "icu_benefit",
+      "feature_name": "深切治疗保障",
+      "category": "health_service",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "连续入住深切治疗病房3日或以上，可获当时保额20%赔偿；香港境外为10%，全期只赔1次。",
+      "detail_description": null,
+      "trigger_condition": "连续入住深切治疗病房3日或以上",
+      "benefit_amount": "当时保额20%（境外10%）",
+      "benefit_limit": "50,000美元／400,000港元",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "icu_benefit",
+      "source_pages": [
+        3,
+        6
+      ],
+      "evidence_quote": "若受保人需要連續入住深切治療病房3日或以上，我們將會支付高達危疾首護保險計劃II當時保額20%的深切治療保障。我們只會支付此保障1次。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "premium_waiver",
+      "feature_name": "早期危疾保费豁免",
+      "category": "premium_payment",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "索偿早期严重疾病保障后，随即豁免往后12个月的危疾首护保险计划II到期保费。",
+      "detail_description": null,
+      "trigger_condition": "支付早期严重疾病保障后",
+      "benefit_amount": null,
+      "benefit_limit": "12个月保费",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "early_stage_premium_waiver",
+      "source_pages": [
+        4
+      ],
+      "evidence_quote": "當我們支付早期嚴重疾病保障後，我們將隨即豁免您往後12個月之危疾首護保險計劃II的到期保費。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "upgrade_benefit",
+      "feature_name": "首10年额外保障",
+      "category": "protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "首10个保单年度额外提供当时保额50%的严重疾病或身故保障，附加于额外定期危疾首护保II。",
+      "detail_description": null,
+      "trigger_condition": "首10个保单年度内索偿严重疾病保障或身故赔偿",
+      "benefit_amount": "当时保额50%",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "upgrade_benefit_percent",
+      "source_pages": [
+        2,
+        3
+      ],
+      "evidence_quote": "首10年可獲50%額外嚴重疾病保障或身故賠償",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "increasing_sum_assured",
+      "feature_name": "递增保障权益",
+      "category": "protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "额外缴付保费，保障金额每年自动提升最初保额的5%，直至最初保额的200%。",
+      "detail_description": null,
+      "trigger_condition": "投保时申请并缴付额外保费",
+      "benefit_amount": "每年增加最初保额5%",
+      "benefit_limit": "最初保额的200%",
+      "waiting_period": null,
+      "age_limit": "受保人61岁（下次生日年龄）后停止增加",
+      "applicable_to": "15、20、25或30年保费供款年期的保单",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "increasing_sum_assured",
+      "source_pages": [
+        5,
+        14
+      ],
+      "evidence_quote": "您可額外繳付保費，我們會把您的保障金額每年自動提升最初保額的5%，直至達到最初保額的200%。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "conversion_option",
+      "feature_name": "额外定期保障转换权",
+      "category": "flexibility",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "未索偿情况下，可于额外定期危疾首护保II期满前后1个月内转换为具现金价值的全新寿险计划，毋须健康资料。",
+      "detail_description": null,
+      "trigger_condition": "计划未作出任何索偿，且于额外定期保障期满前后1个月内申请",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "受保人65岁前申请",
+      "applicable_to": "额外定期危疾首护保II",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "conversion_option",
+      "source_pages": [
+        3,
+        12
+      ],
+      "evidence_quote": "假如您沒有於本計劃作出任何索償，您或可選擇於額外定期危疾首護保II期滿前後之1個月內，選擇將受保人的額外定期危疾首護保II轉換為一份具備現金價值的全新壽險計劃（需在轉換時為我們指定的壽險計劃），並毋須提供任何健康資料。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "healthcare_service",
+      "feature_name": "安心医增值服务",
+      "category": "health_service",
+      "feature_type": "value_added_service",
+      "availability": true,
+      "short_description": "提供国际医疗专家意见及海外医疗礼宾服务，由专属个案医生跟进，涵盖第二医疗意见。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 6,
+      "compare_key": "healthcare_service",
+      "source_pages": [
+        5,
+        14
+      ],
+      "evidence_quote": "安心醫—國際專家提供的個人化醫療諮詢服務，助您重拾健康",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "terminal_dividend",
+      "feature_name": "非保证终期红利",
+      "category": "savings",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "股东全资分红计划，第5个保单周年起公布终期红利，退保、索偿严重疾病或身故时派发面值。",
+      "detail_description": null,
+      "trigger_condition": "退保、索偿严重疾病保障或身故赔偿",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 7,
+      "compare_key": "has_non_guaranteed_bonus",
+      "source_pages": [
+        4,
+        13
+      ],
+      "evidence_quote": "當您於第5個保單周年當日或之後退保、索償嚴重疾病保障或身故賠償時，我們亦可能派發一次性的非保證終期紅利。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    }
+  ],
+  "feature_tags": [
+    "icu_benefit",
+    "premium_waiver",
+    "upgrade_benefit",
+    "increasing_sum_assured",
+    "conversion_option",
+    "healthcare_service",
+    "terminal_dividend"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": true
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "pru-first-protect-ii.pdf",
+    "source_pdf_path": "pdfs/pru-first-protect-ii.pdf",
+    "source_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/pruhealth-critical-illness-first-protect-ii-product-brochure.pdf",
+    "source_page_url": "https://www.prudential.com.hk/tc/products/health/critical-illness/pruhealth-critical-illness-first-protect-ii/",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "ecc9811ecfbccd6b579818198a5be4558bd3853248af0327358f9e838b7f571f",
+    "page_count": 22,
+    "text_length": 40496,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "compare_profile.covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "提供終身危疾保障，就74種病況提供一筆過賠償",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.major_illness_count": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "我們為74種病況提供必需的保障，包括56種嚴重重病況及18種早期嚴重病況",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.major_illness_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "我們將一筆過支付高達當時保額100%的金額作為",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本含脚注符号/断行，引文取原文可连续匹配部分"
+      },
+      "compare_profile.early_stage_special_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "原位癌及冠狀動脈血管成形術可分別獲支付最多2次賠償，每次賠償可高達當時保額的25%",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.early_stage_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "其餘15種受保的早期嚴重病況每種可獲支付最多1次賠償，每次賠償高達當時保額的20%",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.icu_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "若受保人需要連續入住深切治療病房3日或以上，我們將會支付高達",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本含脚注符号/断行，引文取原文可连续匹配部分"
+      },
+      "compare_profile.icu_benefit_overseas_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "若受保人於香港境外入住深切治療病房，我們將會調整賠償額至高達",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本含脚注符号/断行，引文取原文可连续匹配部分"
+      },
+      "compare_profile.upgrade_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "首10年可獲50%額外嚴重疾病保障或身故賠償",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.early_stage_premium_waiver": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "當我們支付早期嚴重疾病保障後，我們將隨即",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本含脚注符号/断行，引文取原文可连续匹配部分"
+      },
+      "compare_profile.max_total_claim_percent": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "她只需繳付2,197美元的每年保費，即可於首10個保單年度享有合共150,000美元的總保障",
+        "confidence": "medium",
+        "note": "derived",
+        "method": "agent_read"
+      },
+      "compare_profile.has_guaranteed_cash_value": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "當您於第3個保單周年當日或之後退保時，我們將支付保證現金價值。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "當您於第5個保單周年當日或之後退保、索償嚴重疾病保障或身故賠償時，我們亦可能派發一次性的非保證終期紅利。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.death_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "危疾首護保險計劃II當時保額的100%",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.entry_age_summary": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "10年 1至65歲；15年 1至60歲；20年 1至55歲；25年 1至50歲；30年 1至45歲",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.has_policy_loan": {
+        "source": "local_pdf",
+        "pages": [
+          18
+        ],
+        "quote": "假如您欠繳任何保費，我們會以自動保費貸款的形式支付您欠繳的保費或保費及保費徵費，並會收取自動保費貸款的利息",
+        "confidence": "medium",
+        "note": "PDF 仅披露自动保费贷款，未披露保单持有人可主动申请的保单贷款，故 has_policy_loan=false",
+        "method": "agent_read"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T12:44:43Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]",
+    "note": "PDF 文本层部分字词缺失，已按 2.2 倍渲染页面逐页核对原文；未披露的保单贷款按规则填 false。"
+  },
+  "display_features": [
+    {
+      "title": "74种病况保障",
+      "summary": "覆盖74种病况，含56种严重病况及18种早期严重病况，严重疾病按当时保额100%赔付。",
+      "category": "protection",
+      "priority": 1,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.covered_illness_total",
+        "compare_profile.major_illness_payout_percent"
+      ]
+    },
+    {
+      "title": "首10年额外50%",
+      "summary": "首10个保单年度额外提供50%严重疾病或身故保障，合共最高150%。",
+      "category": "protection",
+      "priority": 2,
+      "source_tags": [
+        "upgrade_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.upgrade_benefit_percent",
+        "compare_profile.max_total_claim_percent"
+      ]
+    },
+    {
+      "title": "早期疾病多次赔偿",
+      "summary": "早期严重疾病最多可赔3次，原位癌及冠状动脉成形术各最多2次。",
+      "category": "protection",
+      "priority": 3,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.early_stage_special_payout_percent"
+      ]
+    },
+    {
+      "title": "12个月保费豁免",
+      "summary": "索偿早期严重疾病保障后，豁免往后12个月到期保费。",
+      "category": "protection",
+      "priority": 4,
+      "source_tags": [
+        "premium_waiver"
+      ],
+      "source_paths": [
+        "compare_profile.early_stage_premium_waiver"
+      ]
+    },
+    {
+      "title": "深切治疗保障",
+      "summary": "连续入住深切治疗病房3日或以上，可获当时保额20%赔偿，境外为10%。",
+      "category": "protection",
+      "priority": 5,
+      "source_tags": [
+        "icu_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.icu_benefit_percent"
+      ]
+    },
+    {
+      "title": "递增保障权益",
+      "summary": "额外缴付保费，保障每年自动提升最初保额5%，最高至200%。",
+      "category": "flexibility",
+      "priority": 6,
+      "source_tags": [
+        "increasing_sum_assured"
+      ],
+      "source_paths": [
+        "compare_profile.upgrade_benefit_percent"
+      ]
+    },
+    {
+      "title": "长期储蓄与分红",
+      "summary": "股东全资分红计划，提供保证现金价值及非保证终期红利。",
+      "category": "savings",
+      "priority": 7,
+      "source_tags": [
+        "terminal_dividend"
+      ],
+      "source_paths": [
+        "compare_profile.has_guaranteed_cash_value",
+        "compare_profile.has_non_guaranteed_bonus"
+      ]
+    }
+  ]
+}

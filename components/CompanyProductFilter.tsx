@@ -2,7 +2,9 @@
 
 import { useState, useMemo } from "react";
 import Link from "next/link";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import type { Locale } from "@/i18n/config";
+import { salesStatusBadgeLabel } from "@/lib/product-sales-status";
 import HotBadge from "./HotBadge";
 
 interface Product {
@@ -15,6 +17,7 @@ interface Product {
   tags: string[];
   /** When true, the product is in the V1 curated "selected" set and gets a flame badge. */
   isSelected?: boolean;
+  isDiscontinued?: boolean;
 }
 
 interface Props {
@@ -25,6 +28,8 @@ interface Props {
 export default function CompanyProductFilter({ products, tagTranslations }: Props) {
   const tc = useTranslations("categories");
   const tCommon = useTranslations("common");
+  const locale = useLocale() as Locale;
+  const discontinuedLabel = salesStatusBadgeLabel(locale);
   const [categoryFilter, setCategoryFilter] = useState<string>("ALL");
 
   const displayed = useMemo(() => {
@@ -82,7 +87,14 @@ export default function CompanyProductFilter({ products, tagTranslations }: Prop
               <div className="flex items-start justify-between mb-1 gap-2">
                 <div className="flex items-start gap-2 min-w-0">
                   {product.isSelected && <HotBadge size="sm" />}
-                  <h3 className="font-semibold text-gray-900">{product.displayName}</h3>
+                  <h3 className="font-semibold text-gray-900">
+                    {product.displayName}
+                    {product.isDiscontinued && (
+                      <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+                        {discontinuedLabel}
+                      </span>
+                    )}
+                  </h3>
                 </div>
                 <span className={`shrink-0 ml-2 px-2 py-0.5 text-xs font-medium rounded-full ${
                   product.category === "CRITICAL_ILLNESS" ? "bg-red-100 text-red-700" : "bg-green-100 text-green-700"

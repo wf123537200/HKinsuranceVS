@@ -1,0 +1,23 @@
+{
+  "product_name_zh": "泰康鑫享世家2027（尊享版）终身寿险（分红型）",
+  "product_name_zh_tw": "泰康鑫享世家2027（尊享版）終身壽險（分紅型）",
+  "product_name_en": "Taikang Xinxiang Shijia 2027 (Zunxiang Edition) Participating Whole Life Insurance",
+  "category": "savings",
+  "subcategory": "whole_life_savings",
+  "summary_zh": "分红型终身寿险，有效保额每年按1.75%复利递增，支持减保及现金红利多种领取方式。",
+  "summary_en": "A participating whole-life plan whose effective sum assured grows 1.75% annually, with partial surrender and flexible cash-dividend options.",
+  "tags": [
+    "储蓄险",
+    "终身寿险",
+    "分红型",
+    "现金红利",
+    "减保",
+    "身故保障"
+  ],
+  "region": "Mainland China",
+  "policy_currency": [
+    "CNY"
+  ],
+  "brochure_filename": "taikang-xinxingshijia-2027-zunxiangban.pdf",
+  "summary_zh_tw": "分紅型終身壽險，有效保額每年按1.75%複利遞增，支持減保及現金紅利多種領取方式。"
+}

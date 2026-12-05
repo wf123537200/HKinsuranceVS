@@ -31,6 +31,10 @@ export interface ProductCardData {
   summary?: string | null;
   /** When true, the flame "火热" badge is shown next to the product name */
   isHot?: boolean;
+  /** When true, a red "Discontinued" badge is shown next to the product name */
+  isDiscontinued?: boolean;
+  /** Localized "Discontinued" label (e.g. 已停售 / Discontinued) */
+  discontinuedLabel?: string;
   /** Pre-translated category label, e.g. "重疾险" / "储蓄险" / "Critical Illness" */
   categoryLabel: string;
 }
@@ -65,6 +69,11 @@ export default function ProductCard({ product, size = "regular" }: Props) {
         <h3 className="font-semibold text-gray-900 text-sm leading-tight flex items-center gap-1.5 flex-wrap flex-1 min-w-0">
           <span>{product.displayName}</span>
           {product.isHot && <HotBadge size="sm" />}
+          {product.isDiscontinued && (
+            <span className="rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-semibold text-red-700">
+              {product.discontinuedLabel}
+            </span>
+          )}
         </h3>
         <div className="shrink-0">
           <CompanyLogo

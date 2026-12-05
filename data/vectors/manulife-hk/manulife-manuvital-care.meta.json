@@ -1,0 +1,24 @@
+{
+  "product_name_zh": "悠然危疾保险计划",
+  "product_name_zh_tw": "悠然危疾保險計劃",
+  "product_name_en": "ManuVital Care Insurance Plan",
+  "category": "critical_illness",
+  "subcategory": "critical_illness",
+  "summary_zh": "宏利香港分红型危疾保险，覆盖112种疾病（60种严重、44种早期、8种儿童），提供保证保费、计划转换及通胀加保选项。",
+  "summary_en": "A participating critical illness plan from Manulife Hong Kong covering 112 conditions (60 severe, 44 early-stage, 8 child illnesses), with guaranteed premiums, a one-time plan conversion option and inflation protection.",
+  "tags": [
+    "critical-illness",
+    "participating",
+    "guaranteed-premium",
+    "early-stage",
+    "child-illness",
+    "plan-conversion"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD",
+    "HKD"
+  ],
+  "brochure_filename": "manulife-manuvital-care.pdf",
+  "summary_zh_tw": "宏利香港分紅型危疾保險，覆蓋112種疾病（60種嚴重、44種早期、8種兒童），提供保證保費、計劃轉換及通脹加保選項。"
+}

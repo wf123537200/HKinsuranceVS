@@ -1,0 +1,22 @@
+{
+  "product_name_zh": "平安倍佑福终身寿险（分红型）",
+  "product_name_zh_tw": "平安倍佑福終身壽險（分紅型）",
+  "product_name_en": "Ping An Beiyoufu Whole Life Insurance (Participating)",
+  "category": "savings",
+  "subcategory": "whole_life_savings",
+  "summary_zh": "平安倍佑福终身寿险（分红型）提供终身身故保障与现金红利，支持保单贷款及红利购买交清增额保险，并可附加提前给付型重疾险。",
+  "summary_en": "Ping An Beiyoufu is a participating whole life insurance plan offering lifetime death benefit, cash dividends, policy loans and paid-up additions, with an optional accelerated critical illness rider.",
+  "tags": [
+    "储蓄险",
+    "分红型",
+    "终身寿险",
+    "保单贷款",
+    "可附加重疾"
+  ],
+  "region": "Mainland China",
+  "policy_currency": [
+    "CNY"
+  ],
+  "brochure_filename": "pingan-beiyoufu.pdf",
+  "summary_zh_tw": "平安倍佑福終身壽險（分紅型）提供終身身故保障與現金紅利，支持保單貸款及紅利購買交清增額保險，並可附加提前給付型重疾險。"
+}

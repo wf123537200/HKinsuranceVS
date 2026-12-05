@@ -1,0 +1,23 @@
+{
+  "product_name_zh": "宏浚传承保险计划",
+  "product_name_zh_tw": "宏浚傳承保險計劃",
+  "product_name_en": "Future Assure Insurance Plan",
+  "category": "savings",
+  "subcategory": "savings",
+  "summary_zh": "宏利香港终身分红储蓄寿险，提供保证现金价值、保证现金储备及非保证终期红利，并支持红利锁定、更改受保人与保单分拆等传承安排。",
+  "summary_en": "A whole-life participating savings plan from Manulife Hong Kong offering guaranteed cash value, guaranteed cash reserves and non-guaranteed terminal dividends, with bonus lock-in, change of insured and policy split for legacy planning.",
+  "tags": [
+    "savings",
+    "whole-life",
+    "participating",
+    "guaranteed-cash-reserve",
+    "terminal-dividend",
+    "legacy-planning"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD"
+  ],
+  "brochure_filename": "manulife-future-assure.pdf",
+  "summary_zh_tw": "宏利香港終身分紅儲蓄壽險，提供保證現金價值、保證現金儲備及非保證終期紅利，並支持紅利鎖定、更改受保人與保單分拆等傳承安排。"
+}

@@ -1,0 +1,921 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "manulife-manuvital-care",
+    "slug": "manulife-manuvital-care",
+    "product_name": "悠然危疾保险计划",
+    "product_name_en": "ManuVital Care Insurance Plan",
+    "company_slug": "manulife-hk",
+    "company_name": "宏利香港",
+    "region": "Hong Kong",
+    "category": "critical_illness",
+    "category_zh": "健康险",
+    "subcategory": "critical_illness",
+    "policy_currency": [
+      "USD",
+      "HKD"
+    ],
+    "policy_term": "至100岁",
+    "premium_term": [
+      "10年",
+      "15年",
+      "20年",
+      "25年",
+      "缴至65岁"
+    ],
+    "entry_age": "15日至65岁（25年缴至60岁；缴至65岁固定至55岁、递增至40岁）",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/manulife-manuvital-care.pdf",
+    "source_pdf_filename": "manulife-manuvital-care.pdf",
+    "is_hot_discussed": false,
+    "product_name_zh_cn": "悠然危疾保险计划",
+    "product_name_zh_hk": "悠然危疾保險計劃",
+    "display_name": "悠然危疾保险计划"
+  },
+  "core": {
+    "critical_illness_core": {
+      "covered_illness_total": 112,
+      "major_illness_count": 60,
+      "early_stage_illness_count": 44,
+      "moderate_illness_count": null,
+      "child_illness_count": 8,
+      "has_multiple_claims": false,
+      "has_cancer_multiple_claims": false,
+      "has_heart_stroke_multiple_claims": false,
+      "has_icu_benefit": false
+    },
+    "savings_core": null
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "终期红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": true,
+      "has_partial_withdrawal": true,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "终期红利非保证，金额可能低于演示甚至为零。",
+        "早期及儿童疾病合计赔偿上限为名义金额80%，重疾限赔1次。",
+        "85岁前身故赔偿为保证现金价值，可能低于已缴保费。",
+        "保单货币可为美元，非本地货币须承受汇率风险。",
+        "提早退保或部分退保可能远低于已缴保费。",
+        "保单贷款及欠款会减少退保价值、身故及危疾赔偿。",
+        "中国内地确诊须在宏利指定医院，指定名单可不时更改。"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "critical_illness",
+    "product_type": "critical_illness",
+    "company_slug": "manulife-hk",
+    "product_slug": "manulife-manuvital-care",
+    "policy_term": "至100岁",
+    "premium_terms": [
+      "10年",
+      "15年",
+      "20年",
+      "25年",
+      "缴至65岁"
+    ],
+    "entry_age_summary": "15日至65岁；25年缴至60岁；缴至65岁固定至55岁、递增至40岁",
+    "currencies": [
+      "USD",
+      "HKD"
+    ],
+    "minimum_premium_summary": null,
+    "minimum_sum_assured_summary": "最低名义金额100,000港元/12,500美元",
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": null,
+    "illustrated_break_even_year": null,
+    "guaranteed_break_even_year": null,
+    "investment_allocation_summary": "债券及其他固定收入资产25%至55%，非固定收入资产45%至75%",
+    "equity_allocation_max_percent": 75,
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "终期红利"
+    ],
+    "bonus_type_summary": "非保证终期红利",
+    "bonus_declaration_summary": "固定或递增保费分别由第3或第16个保单周年日起提供，至少每月检讨调整",
+    "has_bonus_lock_in": true,
+    "bonus_lock_in_summary": "第20个保单周年日及其后每5年可锁定，最高50%，最多2次",
+    "bonus_lock_in_percent_range": "每次最高50%，每张保单最多2次",
+    "bonus_lock_in_start_year": 20,
+    "has_bonus_unlock": false,
+    "bonus_unlock_summary": null,
+    "has_value_protection_account": false,
+    "value_protection_account_summary": null,
+    "has_partial_withdrawal": true,
+    "partial_withdrawal_summary": "可提取部分保证现金价值，名义金额及利益相应减少",
+    "has_regular_withdrawal": false,
+    "regular_withdrawal_summary": null,
+    "has_policy_loan": true,
+    "policy_loan_summary": "可申请保单贷款，贷款价值为保证现金价值等总和的90%",
+    "policy_loan_max_percent": 90,
+    "premium_discount_summary": null,
+    "supports_currency_switch": false,
+    "currency_switch_summary": null,
+    "supports_policy_split": false,
+    "policy_split_summary": null,
+    "supports_change_insured": false,
+    "change_insured_summary": null,
+    "supports_second_insured": false,
+    "second_insured_summary": null,
+    "supports_second_policyholder": false,
+    "second_policyholder_summary": null,
+    "has_death_benefit": true,
+    "death_benefit_summary": "85岁后为名义金额100%扣已付赔偿；85岁前为保证现金价值",
+    "death_benefit_percent": 100,
+    "death_benefit_premium_percent": null,
+    "death_total_max_percent": null,
+    "death_total_max_summary": null,
+    "has_death_benefit_payment_option": false,
+    "death_benefit_payment_summary": null,
+    "has_beneficiary_flexible_option": false,
+    "beneficiary_option_summary": null,
+    "has_terminal_illness_benefit": false,
+    "terminal_illness_summary": null,
+    "covered_illness_total": 112,
+    "major_illness_count": 60,
+    "early_stage_illness_count": 44,
+    "moderate_illness_count": null,
+    "child_illness_count": 8,
+    "major_illness_payout_percent": 100,
+    "major_illness_payout_summary": "严重危疾赔偿为名义金额100%，扣除已付早期及儿童赔偿，限1次",
+    "moderate_illness_payout_percent": null,
+    "moderate_illness_payout_summary": null,
+    "early_stage_payout_percent": 20,
+    "early_stage_payout_summary": "早期危疾每次为名义金额20%，早期及儿童合计上限80%",
+    "early_stage_special_payout_percent": 10,
+    "early_stage_special_payout_summary": "骨质疏松症连骨折为名义金额10%，保障至70岁",
+    "early_risk_payout_percent": null,
+    "early_risk_payout_summary": null,
+    "child_illness_payout_percent": 20,
+    "child_illness_payout_summary": "儿童疾病每次为名义金额20%，每项限1次，至18岁",
+    "child_growth_payout_percent": null,
+    "child_growth_payout_summary": null,
+    "severe_child_illness_payout_percent": null,
+    "critical_child_extra_percent": null,
+    "critical_child_extra_summary": null,
+    "max_total_claim_percent": 100,
+    "max_claim_count_summary": "严重危疾限赔1次；早期及儿童疾病合计上限80%",
+    "has_multiple_claims": false,
+    "multiple_claim_interval_years": null,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false,
+    "icu_benefit_summary": null,
+    "early_stage_premium_waiver": null,
+    "major_claim_premium_waiver": null,
+    "family_premium_waiver_summary": null,
+    "post_claim_status_summary": "严重危疾赔偿后保单终止；身故、期满利益及保证现金价值扣减已付赔偿",
+    "survival_period_summary": "受保人须于诊断及医学证明发出时仍然在世",
+    "healthcare_service_summary": null,
+    "has_conversion_option": true,
+    "conversion_option_summary": "第5个保单周年日可一次转换至指定危疾计划，无须健康资料",
+    "has_inflation_protection_benefit": true,
+    "inflation_protection_summary": "固定保费计划可附加，名义金额每年递增5%，最多10年",
+    "inflation_benefit_percent": 5,
+    "inflation_benefit_max_years": 10,
+    "has_maturity_benefit": true,
+    "maturity_benefit_percent": 100,
+    "maturity_benefit_summary": "受保人100岁时给付名义金额100%，扣除已付赔偿",
+    "risk_summary": [
+      "终期红利非保证，金额可能低于演示甚至为零。",
+      "早期及儿童疾病合计赔偿上限为名义金额80%，重疾限赔1次。",
+      "85岁前身故赔偿为保证现金价值，可能低于已缴保费。",
+      "保单货币可为美元，非本地货币须承受汇率风险。",
+      "提早退保或部分退保可能远低于已缴保费。",
+      "保单贷款及欠款会减少退保价值、身故及危疾赔偿。",
+      "中国内地确诊须在宏利指定医院，指定名单可不时更改。"
+    ]
+  },
+  "product_features": [
+    {
+      "feature_id": "comprehensive_disease_coverage",
+      "feature_name": "112种疾病保障",
+      "category": "protection",
+      "feature_type": "core_benefit",
+      "availability": true,
+      "short_description": "覆盖112种危疾及疾病，包括60种严重危疾、44种早期危疾及8种儿童疾病，严重危疾可赔名义金额100%。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": "严重危疾为名义金额100%",
+      "benefit_limit": "早期及儿童疾病合计最多名义金额80%",
+      "waiting_period": null,
+      "age_limit": "严重及早期危疾至100岁；儿童疾病至18岁",
+      "applicable_to": "受保人",
+      "affects_cash_value": false,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": true,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "covered_illness_total",
+      "source_pages": [
+        4,
+        10
+      ],
+      "evidence_quote": "「悠然危疾保險計劃」 涵蓋 60 種嚴重危疾包括癌症、心臟病 （心肌 梗塞） 和中風、   44 種早期危疾如原位癌及早期甲狀腺癌等，以及 8  種兒童疾病如嚴重哮喘",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "guaranteed_premium",
+      "feature_name": "保证保费",
+      "category": "premium",
+      "feature_type": "premium_structure",
+      "availability": true,
+      "short_description": "可选择固定保费或递增保费（迈步版）；无论健康变化，保费按投保时所保证的金额维持。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": false,
+      "affects_death_benefit": false,
+      "affects_premium": true,
+      "affects_policy_status": false,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "premium_terms",
+      "source_pages": [
+        4
+      ],
+      "evidence_quote": "無論你 選擇任何選項，即使受保人的健康狀況出現變化，也可維持投保 時所 保證 的保費",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "conversion_option",
+      "feature_name": "计划转换选项",
+      "category": "flexibility",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "第5个保单周年日可行使一次转换至更周全的指定危疾保障计划，无须提供健康资料。",
+      "detail_description": null,
+      "trigger_condition": "第5个保单周年日；转换前未曾获赔及未确诊任何危疾",
+      "benefit_amount": null,
+      "benefit_limit": "只限一次",
+      "waiting_period": null,
+      "age_limit": "受保人达60岁前获签发且无加费或除外",
+      "applicable_to": "受保人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": true,
+      "affects_policy_status": true,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "has_conversion_option",
+      "source_pages": [
+        5
+      ],
+      "evidence_quote": "您可於第 5 個保單周年日進行一次計劃轉換，只要您於我們批准 計劃轉換前未曾於本計劃獲得任何賠償，並未曾確診患上任何 危疾",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "inflation_protection_benefit",
+      "feature_name": "通胀加保权益",
+      "category": "flexibility",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "固定保费计划可附加通胀加保权益，支付额外保费使名义金额每年自动递增5%，最多连续10年。",
+      "detail_description": null,
+      "trigger_condition": "投保固定保费计划时一并申请",
+      "benefit_amount": null,
+      "benefit_limit": "每年递增5%，最多连续10年",
+      "waiting_period": null,
+      "age_limit": "投保时受保人50岁以下的标准保单",
+      "applicable_to": "受保人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": true,
+      "affects_policy_status": false,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "has_inflation_protection_benefit",
+      "source_pages": [
+        5
+      ],
+      "evidence_quote": "支付 額外保費讓計劃的保障每年自動按投保時名義金額遞增 5% ， 最多連續   10 年",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "guaranteed_cash_value",
+      "feature_name": "保证现金价值",
+      "category": "savings",
+      "feature_type": "guaranteed_benefit",
+      "availability": true,
+      "short_description": "由受保人最接近65岁生日的保单周年日或保费缴付期结束日（以较后者为准）起，退保可获保证现金价值。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "65岁或保费缴付期结束日起",
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": false,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "has_guaranteed_cash_value",
+      "source_pages": [
+        5
+      ],
+      "evidence_quote": "於受保人最接近 65 歲生日的保單周年日或保費繳付期結束日 （以較後者為準） 開始，我們將於您退保時向您派發 保證現金 價值",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "terminal_dividend",
+      "feature_name": "非保证终期红利",
+      "category": "savings",
+      "feature_type": "dividend",
+      "availability": true,
+      "short_description": "于严重危疾赔偿、计划转换、退保、保单期满或身故时（以较早者为准）提供非保证终期红利。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": false,
+      "is_contractual": false,
+      "display_priority": 6,
+      "compare_key": "bonus_type_summary",
+      "source_pages": [
+        5,
+        11
+      ],
+      "evidence_quote": "我們亦會於您獲支付嚴重危疾賠償、轉換至指定危疾保障 計劃、退保、保單期滿或受保人身故時 （以較早者為準） ， 提供非保證 終期紅利",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "bonus_lock_in",
+      "feature_name": "终期红利锁定权益",
+      "category": "bonus_management",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "由第20个保单周年日及其后每5年可行使，每次锁定最高50%终期红利，每张保单最多2次。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": "每次最高50%，最多2次",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": false,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 7,
+      "compare_key": "bonus_lock_in",
+      "source_pages": [
+        11
+      ],
+      "evidence_quote": "您可於第 20 個保單周年日或其後每 5 年的保單周年日 （即第 25 、 30 、 35 個保單周年日等） 選擇行使 「終期紅利鎖定權益」 ， 以鎖定高達 50%  的終期紅利",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "maturity_benefit",
+      "feature_name": "期满利益",
+      "category": "savings",
+      "feature_type": "guaranteed_benefit",
+      "availability": true,
+      "short_description": "受保人于100岁时，给付基本计划名义金额100%，并扣除任何已支付的早期危疾及儿童疾病赔偿。",
+      "detail_description": null,
+      "trigger_condition": "受保人达100岁",
+      "benefit_amount": "名义金额100%",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "100岁",
+      "applicable_to": "受保人",
+      "affects_cash_value": false,
+      "affects_death_benefit": false,
+      "affects_premium": false,
+      "affects_policy_status": true,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 8,
+      "compare_key": "has_maturity_benefit",
+      "source_pages": [
+        5,
+        10
+      ],
+      "evidence_quote": "•   基本計劃名義金額的 100% （扣除任何已支付的早期危疾及兒童疾病  賠償）  100 歲",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "death_benefit",
+      "feature_name": "身故赔偿",
+      "category": "life_protection",
+      "feature_type": "core_benefit",
+      "availability": true,
+      "short_description": "85岁前身故赔偿为保证现金价值；85岁至100岁为名义金额100%扣除已付早期及儿童疾病赔偿。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "至100岁",
+      "applicable_to": "受益人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": true,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 9,
+      "compare_key": "has_death_benefit",
+      "source_pages": [
+        10
+      ],
+      "evidence_quote": "金額相等於保證現金價值，於 65 歲或保費繳付期結束日 （以較後者  為準） 開始提供  85 歲前",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "policy_loan",
+      "feature_name": "保单贷款",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可申请保单贷款，贷款价值为保证现金价值与累积已锁定终期红利总和的90%，须付息。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": "总和的90%",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": true,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 10,
+      "compare_key": "policy_loan",
+      "source_pages": [
+        14
+      ],
+      "evidence_quote": "貸款價值為保證現金價值與累積已鎖定終期紅利的總和之 90%",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "partial_withdrawal",
+      "feature_name": "部分退保提取",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可提取部分保证现金价值，但会减少名义金额及之后的退保价值、身故赔偿、危疾赔偿及其他保单利益。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": false,
+      "affects_policy_status": true,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 11,
+      "compare_key": "has_partial_withdrawal",
+      "source_pages": [
+        13
+      ],
+      "evidence_quote": "您可以提取部分保證現金價值 ， 但這將減低名義金額及其後的退保 價值 、 身故賠償、其他保單價值及利益",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "additional_riders",
+      "feature_name": "附加保障",
+      "category": "protection",
+      "feature_type": "rider",
+      "availability": true,
+      "short_description": "可额外增添人寿、意外、医疗及其他附加保障，加强整体保障范围。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": false,
+      "affects_death_benefit": false,
+      "affects_premium": true,
+      "affects_policy_status": false,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 12,
+      "compare_key": "additional_riders",
+      "source_pages": [
+        5
+      ],
+      "evidence_quote": "您可增添人壽、意外、醫療及其他附加保障，讓保障更全面",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "wellness_programme",
+      "feature_name": "Manulife MOVE 健康计划",
+      "category": "wellness",
+      "feature_type": "service",
+      "availability": true,
+      "short_description": "合资格保单受保人达成指定步数目标可享 MOVE 奖赏；MOVE 为独立会员计划，不构成保单合约一部分。",
+      "detail_description": null,
+      "trigger_condition": "保单签发后申请成为 MOVE 会员并达成指定步数目标",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": false,
+      "affects_death_benefit": false,
+      "affects_premium": false,
+      "affects_policy_status": false,
+      "is_guaranteed": false,
+      "is_contractual": false,
+      "display_priority": 13,
+      "compare_key": "wellness_programme",
+      "source_pages": [
+        6
+      ],
+      "evidence_quote": "Manulife MOVE 為提供予合資格客戶的獨立會員計劃   ，   可於 保單簽發後申請   ，   並不構成保單合約的一部分",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    }
+  ],
+  "feature_tags": [
+    "comprehensive_disease_coverage",
+    "guaranteed_premium",
+    "conversion_option",
+    "inflation_protection_benefit",
+    "guaranteed_cash_value",
+    "terminal_dividend",
+    "bonus_lock_in",
+    "maturity_benefit",
+    "death_benefit",
+    "policy_loan",
+    "partial_withdrawal",
+    "additional_riders",
+    "wellness_programme"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": true,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": true,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "manulife-manuvital-care.pdf",
+    "source_pdf_path": "pdfs/manulife-manuvital-care.pdf",
+    "source_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/health/manuvital-care.pdf",
+    "source_page_url": "https://www.manulife.com.hk/zh-hk/individual/products/health/critical-illness-protection/manuvital-care.html",
+    "source_kind": "official-pdf",
+    "source_pdf_sha256": "e7aeb2f6bdb7f40aa7d1a3f9b701d37e9c31deae185f213e5bafbecc27bef83f",
+    "page_count": 16,
+    "text_length": 16318,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "base.entry_age": {
+        "source": "local_pdf",
+        "pages": [
+          8
+        ],
+        "quote": "10 年  15 日至 65 歲 固定  15 年  15 日至 65 歲 固定  20 年  15 日至 65 歲 固定  25 年  15 日至 60 歲 固定",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          4
+        ],
+        "quote": "「悠然危疾保險計劃」 涵蓋 60 種嚴重危疾包括癌症、心臟病 （心肌 梗塞） 和中風、   44 種早期危疾如原位癌及早期甲狀腺癌等，以及 8  種兒童疾病如嚴重哮喘",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.major_illness_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          4,
+          10
+        ],
+        "quote": "•   基本計劃名義金額的 100% （扣除任何已  支付的早期危疾及兒童疾病賠償） •   只限一次賠償 至 100 歲",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.early_stage_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          4,
+          10
+        ],
+        "quote": "•   基本計劃名義金額的 20%   •   每項早期危疾只限一次賠償 至 100 歲",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.child_illness_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          4,
+          10
+        ],
+        "quote": "•   基本計劃名義金額的 20%   •   每項兒童疾病只限一次賠償   •   每項兒童疾病之總賠償額終身上限 ^ 為  400,000 港元/ 50,000 美元",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.early_stage_special_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "•   基本計劃名義金額的 10%   •   只限一次賠償 至 70 歲",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.max_total_claim_percent": {
+        "source": "local_pdf",
+        "pages": [
+          4,
+          10
+        ],
+        "quote": "•   基本計劃名義金額的 100% （扣除任何已  支付的早期危疾及兒童疾病賠償） •   只限一次賠償 至 100 歲",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_guaranteed_cash_value": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "於受保人最接近 65 歲生日的保單周年日或保費繳付期結束日 （以較後者為準） 開始，我們將於您退保時向您派發 保證現金 價值",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "我們亦會於您獲支付嚴重危疾賠償、轉換至指定危疾保障 計劃、退保、保單期滿或受保人身故時 （以較早者為準） ， 提供非保證 終期紅利",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_bonus_lock_in": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "您可於第 20 個保單周年日或其後每 5 年的保單周年日 （即第 25 、 30 、 35 個保單周年日等） 選擇行使 「終期紅利鎖定權益」 ， 以鎖定高達 50%  的終期紅利",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_policy_loan": {
+        "source": "local_pdf",
+        "pages": [
+          14
+        ],
+        "quote": "貸款價值為保證現金價值與累積已鎖定終期紅利的總和之 90%",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.death_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "•   金額相等於保證現金價值，於 65 歲或保費繳付期結束日 （以較後者  為準） 開始提供  85 歲前  •   基本計劃名義金額的 100%（扣除任何已支付的早期危疾及兒童疾病  賠償） 由 85 歲 至 100 歲",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_conversion_option": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "您可於第 5 個保單周年日進行一次計劃轉換，只要您於我們批准 計劃轉換前未曾於本計劃獲得任何賠償，並未曾確診患上任何 危疾",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.inflation_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "支付 額外保費讓計劃的保障每年自動按投保時名義金額遞增 5% ， 最多連續   10 年",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.maturity_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "•   基本計劃名義金額的 100% （扣除任何已支付的早期危疾及兒童疾病  賠償）  100 歲",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.investment_allocation_summary": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "債券及其他固定收入資產   25% 至 55%  非固定收入資產   45% 至 75%",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.minimum_sum_assured_summary": {
+        "source": "local_pdf",
+        "pages": [
+          8
+        ],
+        "quote": "100,000 港元 /   12,500 美元",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.conversion_option_summary": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "我們提供一次選項讓您將本計劃轉換至更周全的指定危疾保障計劃， 而無需提供任何健康資料。 您可於第 5 個保單周年日進行一次計劃轉換",
+        "confidence": "high"
+      },
+      "compare_profile.has_inflation_protection_benefit": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "您可選擇附加通脹加保權益，支付 額外保費讓計劃的保障每年自動按投保時名義金額遞增 5%",
+        "confidence": "high"
+      },
+      "compare_profile.inflation_protection_summary": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "您可選擇附加通脹加保權益，支付 額外保費讓計劃的保障每年自動按投保時名義金額遞增 5% ， 最多連續 10 年",
+        "confidence": "high"
+      },
+      "compare_profile.inflation_benefit_max_years": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "最多連續 10 年",
+        "confidence": "high"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T00:00:00.000Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "112种疾病保障",
+      "summary": "覆盖60种严重危疾、44种早期危疾及8种儿童疾病。",
+      "category": "protection",
+      "priority": 1,
+      "source_tags": [
+        "comprehensive_disease_coverage"
+      ],
+      "source_paths": [
+        "compare_profile.covered_illness_total"
+      ]
+    },
+    {
+      "title": "早期及儿童疾病保障",
+      "summary": "早期及儿童疾病每次赔名义金额20%，合计上限80%。",
+      "category": "protection",
+      "priority": 2,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.early_stage_payout_percent",
+        "compare_profile.child_illness_payout_percent"
+      ]
+    },
+    {
+      "title": "保证保费",
+      "summary": "可选固定或递增保费，投保时所保证的保费不因健康变化而调高。",
+      "category": "flexibility",
+      "priority": 3,
+      "source_tags": [
+        "guaranteed_premium"
+      ],
+      "source_paths": [
+        "product_features.guaranteed_premium"
+      ]
+    },
+    {
+      "title": "计划转换选项",
+      "summary": "第5个保单周年日可转换至更周全的指定危疾计划，无须健康资料。",
+      "category": "flexibility",
+      "priority": 4,
+      "source_tags": [
+        "conversion_option"
+      ],
+      "source_paths": [
+        "compare_profile.has_conversion_option"
+      ]
+    },
+    {
+      "title": "通胀加保权益",
+      "summary": "固定保费计划可附加，名义金额每年递增5%，最多10年。",
+      "category": "flexibility",
+      "priority": 5,
+      "source_tags": [
+        "inflation_protection_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.inflation_benefit_percent"
+      ]
+    },
+    {
+      "title": "期满利益与分红",
+      "summary": "100岁时给付名义金额100%，另有机会获非保证终期红利。",
+      "category": "savings",
+      "priority": 6,
+      "source_tags": [
+        "maturity_benefit",
+        "terminal_dividend"
+      ],
+      "source_paths": [
+        "compare_profile.has_maturity_benefit",
+        "compare_profile.has_non_guaranteed_bonus"
+      ]
+    }
+  ]
+}

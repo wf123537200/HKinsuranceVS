@@ -1,0 +1,702 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "pingan-beiyoufu-ci",
+    "slug": "pingan-beiyoufu-ci",
+    "product_name": "平安附加倍佑福提前给付重大疾病保险",
+    "product_name_en": null,
+    "company_slug": "ping-an",
+    "company_name": "中国平安",
+    "region": "Mainland China",
+    "category": "critical_illness",
+    "category_zh": "重疾险",
+    "subcategory": "critical_illness",
+    "policy_currency": [
+      "CNY"
+    ],
+    "policy_term": "终身",
+    "premium_term": null,
+    "entry_age": "0周岁（须出生满28日）至55周岁，且须符合投保当时保险公司的规定。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/pingan-beiyoufu-ci.pdf",
+    "source_pdf_filename": "pingan-beiyoufu-ci.pdf",
+    "is_hot_discussed": false,
+    "market_attention": null,
+    "product_name_zh_cn": "平安附加倍佑福提前给付重大疾病保险",
+    "product_name_zh_hk": "平安附加倍佑福提前给付重大疾病保险",
+    "display_name": "平安附加倍佑福提前给付重大疾病保险"
+  },
+  "core": {
+    "critical_illness_core": {
+      "covered_illness_total": 180,
+      "major_illness_count": 120,
+      "early_stage_illness_count": 40,
+      "moderate_illness_count": 20,
+      "child_illness_count": null,
+      "has_multiple_claims": false,
+      "has_cancer_multiple_claims": false,
+      "has_heart_stroke_multiple_claims": false,
+      "has_icu_benefit": false
+    },
+    "savings_core": null
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "现金红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": false
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": false,
+      "has_partial_withdrawal": false,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "90天等待期内确诊不承担责任",
+        "重疾给付后合同终止",
+        "主险被保险人身故，本附加险终止并退还现金价值"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "critical_illness",
+    "product_type": "critical_illness",
+    "company_slug": "ping-an",
+    "product_slug": "pingan-beiyoufu-ci",
+    "policy_term": "终身",
+    "premium_terms": null,
+    "entry_age_summary": "0周岁（须出生满28日）至55周岁。",
+    "currencies": [
+      "CNY"
+    ],
+    "risk_summary": [
+      "90天等待期内确诊不承担责任",
+      "重疾给付后合同终止",
+      "主险被保险人身故，本附加险终止并退还现金价值"
+    ],
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "现金红利"
+    ],
+    "bonus_type_summary": "主险现金红利可购交清增额，增加重疾保额（非保证）。",
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "covered_illness_total": 180,
+    "major_illness_count": 120,
+    "early_stage_illness_count": 40,
+    "moderate_illness_count": 20,
+    "child_illness_count": null,
+    "major_illness_payout_percent": 100,
+    "major_illness_payout_summary": "按重疾基本保额100%给付，或与主险及本附加险现金价值之和的1.05倍取大。",
+    "major_illness_multiplier_min": 2,
+    "major_illness_multiplier_max": 4,
+    "major_illness_multiplier_under_9": 4,
+    "major_illness_multiplier_10_19": 3.5,
+    "major_illness_multiplier_20_29": 3,
+    "major_illness_multiplier_30_39": 2.5,
+    "major_illness_multiplier_40_plus": 2,
+    "major_illness_cash_value_multiplier_percent": 105,
+    "major_illness_multiplier_summary": "重疾基本保额=基本保额×2-4倍，按投保时年龄确定。",
+    "moderate_illness_payout_percent": 50,
+    "moderate_illness_payout_summary": "中症按重疾基本保额50%给付，累计最多5次，每种限1次。",
+    "early_stage_payout_percent": 20,
+    "early_stage_payout_summary": "轻症按重疾基本保额20%给付，累计最多5次，每种限1次。",
+    "has_multiple_claims": false,
+    "max_claim_count_summary": "重疾限1次；中症、轻症各最多5次（仅计划二）。",
+    "major_illness_claim_count": 1,
+    "early_stage_max_claim_count": 5,
+    "moderate_illness_max_claim_count": 5,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false,
+    "plan_option_count": 2,
+    "plan1_covered_illness_total": 120,
+    "plan2_covered_illness_total": 180,
+    "plan_option_summary": "计划一保120种重疾；计划二另含40种轻症、20种中症。",
+    "waiting_period_days": 90,
+    "waiting_period_summary": "合同生效起90日内确诊重疾、轻症或中症不承担责任；意外无等待期。",
+    "post_claim_status_summary": "给付重疾保险金后合同终止，主险基本保额等额减少。",
+    "has_death_benefit": false,
+    "death_benefit_summary": null,
+    "early_stage_premium_waiver": null,
+    "major_claim_premium_waiver": null,
+    "family_premium_waiver_summary": null,
+    "survival_period_summary": null,
+    "healthcare_service_summary": null,
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": null,
+    "illustrated_break_even_year": null,
+    "guaranteed_break_even_year": null
+  },
+  "product_features": [
+    {
+      "feature_id": "critical_illness_coverage",
+      "feature_name": "120种重大疾病保障",
+      "category": "protection",
+      "feature_type": "critical_illness_benefit",
+      "availability": true,
+      "short_description": "保障120种重大疾病，重大疾病保险金给付以一次为限。",
+      "detail_description": "重大疾病保险金按重疾基本保额100%与主险及本附加险现金价值之和的1.05倍两者较大值给付；给付后合同终止。",
+      "trigger_condition": "经医院确诊初次发生合同定义的重大疾病",
+      "benefit_amount": "重疾基本保险金额（基本保额×2-4倍）",
+      "benefit_limit": "给付以一次为限",
+      "waiting_period": "90日",
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": true,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "covered_illness_total",
+      "source_pages": [
+        1,
+        2
+      ],
+      "evidence_quote": "保障   1 20   种重大疾病，可选保障   4 0   种轻度疾病和   2 0   种中症疾病",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "sum_assured_multiplier",
+      "feature_name": "重疾保额按年龄放大",
+      "category": "protection",
+      "feature_type": "benefit_calculation",
+      "availability": true,
+      "short_description": "重疾基本保险金额按投保时年龄为基本保额的2-4倍，未成年人最高4倍。",
+      "detail_description": "投保时小于9周岁为4倍，10-19周岁3.5倍，20-29周岁3倍，30-39周岁2.5倍，40周岁及以上2倍。",
+      "trigger_condition": "确诊重大疾病",
+      "benefit_amount": "基本保险金额的2-4倍",
+      "benefit_limit": "最高4倍",
+      "waiting_period": null,
+      "age_limit": "按投保时年龄确定倍数",
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "major_illness_multiplier_max",
+      "source_pages": [
+        2
+      ],
+      "evidence_quote": "重大疾病基本保险金额等于确诊时合同的基本保险金额乘以下表所对应的倍数； 投保时被保险人的年龄 倍数 小于 9 周岁 （含） 4 10 周岁（含）至 19 周岁（含） 3.5 20 周岁（含）至 29 周岁（含） 3 30 周岁（含）至 39 周岁（含） 2.5 40 周岁及以上 2",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "moderate_illness_benefit",
+      "feature_name": "中症疾病保险金",
+      "category": "protection",
+      "feature_type": "critical_illness_benefit",
+      "availability": true,
+      "short_description": "计划二提供20种中症保障，按重疾基本保额50%给付，累计最多5次。",
+      "detail_description": "每种中症疾病限给付一次；同一疾病或事故导致两种以上中症仅按一种给付。",
+      "trigger_condition": "计划二且确诊初次发生合同定义的中症疾病",
+      "benefit_amount": "重疾基本保险金额的50%",
+      "benefit_limit": "累计5次，每种1次",
+      "waiting_period": "90日",
+      "age_limit": null,
+      "applicable_to": "计划二被保险人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": false,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "moderate_illness_payout_percent",
+      "source_pages": [
+        3
+      ],
+      "evidence_quote": "我们按照确诊时重大疾病基本保险金额的 50% 给付中症疾病保险金。 在合同保险期间内，中症疾病保险金累计给付以五次为限，每种中症疾病限给付一次",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "early_stage_benefit",
+      "feature_name": "轻度疾病保险金",
+      "category": "protection",
+      "feature_type": "critical_illness_benefit",
+      "availability": true,
+      "short_description": "计划二提供40种轻症保障，按重疾基本保额20%给付，累计最多5次。",
+      "detail_description": "每种轻度疾病限给付一次；同一疾病或事故导致两种以上轻症仅按一种给付。",
+      "trigger_condition": "计划二且确诊初次发生合同定义的轻度疾病",
+      "benefit_amount": "重疾基本保险金额的20%",
+      "benefit_limit": "累计5次，每种1次",
+      "waiting_period": "90日",
+      "age_limit": null,
+      "applicable_to": "计划二被保险人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": false,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "early_stage_payout_percent",
+      "source_pages": [
+        3
+      ],
+      "evidence_quote": "我们按照确诊时重大疾病基本保险金额的 20% 给付轻度疾病保险金。 在合同保险期间内，轻度疾病保险金累计给付以五次为限，每种轻度疾病限给付一次",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "paid_up_addition_ci",
+      "feature_name": "交清增额重大疾病保险金",
+      "category": "savings",
+      "feature_type": "dividend_option",
+      "availability": true,
+      "short_description": "主险红利选择购买交清增额保险时，交清增额部分亦享有重大疾病保险金。",
+      "detail_description": "按累积交清增额基本保险金额乘以投保年龄对应倍数，与主险及本附加险累积交清增额现金价值之和的1.05倍取大。",
+      "trigger_condition": "主险有红利分配且投保时选择购买交清增额保险",
+      "benefit_amount": "累积交清增额基本保险金额×2-4倍",
+      "benefit_limit": "给付以一次为限",
+      "waiting_period": "90日",
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": false,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "has_non_guaranteed_bonus",
+      "source_pages": [
+        2
+      ],
+      "evidence_quote": "若主险合同存在红利分配，且您在投保时选择使用现金红利购买交清增额保险，我们将 按如下约定承担 “ 交清增额重大疾病保险金 ” 的保险责任。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "flexible_premium_terms",
+      "feature_name": "多种交费期可选",
+      "category": "flexibility",
+      "feature_type": "premium_payment",
+      "availability": true,
+      "short_description": "多种长短交期可选，兼顾当下生活品质与长远保障规划。",
+      "detail_description": "具体交费方式和交费期间由投保人与保险公司约定并在保险单上载明。",
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 7,
+      "compare_key": "premium_terms",
+      "source_pages": [
+        1,
+        7
+      ],
+      "evidence_quote": "多种交费期可选  多种长短交期可选，兼顾当下生活品质与长远保障规划",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "insurance_plan_options",
+      "feature_name": "计划一/计划二可选",
+      "category": "flexibility",
+      "feature_type": "plan_option",
+      "availability": true,
+      "short_description": "计划一含重疾及交清增额重疾；计划二在此基础上增加轻症和中症保障。",
+      "detail_description": "保险计划由投保时约定并在保险合同上载明，确定后不接受变更保险计划的申请。",
+      "trigger_condition": "投保时选择保险计划",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 6,
+      "compare_key": "plan_option_summary",
+      "source_pages": [
+        1
+      ],
+      "evidence_quote": "若您与我们约定的保险计划为计划一，合同的保险责任包括重大疾病保险金、交清增额重大疾病保险金（如有 ） ； 若您与我们约定的保险计划为计划二，合同的保险责任包括重大疾病保险金、交清增额重大疾病保险金（如有 ） 、轻度疾病保险金和中症疾病保险金。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    }
+  ],
+  "feature_tags": [
+    "critical_illness_coverage",
+    "sum_assured_multiplier",
+    "moderate_illness_benefit",
+    "early_stage_benefit",
+    "paid_up_addition_ci",
+    "flexible_premium_terms",
+    "insurance_plan_options"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "pingan-beiyoufu-ci.pdf",
+    "source_pdf_path": "pdfs/pingan-beiyoufu-ci.pdf",
+    "source_url": "https://life.pingan.com/ilife-home/product/getPlanClausePdf?planCode=1857&versionNo=1857-1&attachmentType=7",
+    "source_page_url": "https://life.pingan.com/",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "c6cf4fb953d149123384b7a5a11b9083851f0eaa572449ef22bd6edd3b295f19",
+    "page_count": 10,
+    "text_length": 8160,
+    "extraction_confidence": "high",
+    "missing_fields": [
+      "premium_terms",
+      "highest_illustrated_irr",
+      "guaranteed_irr"
+    ],
+    "field_evidence": {
+      "base.entry_age": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "投保范围 0   周岁 ( 须出生满   28   日 )   - 55   周岁，且须符合投保当时我们的规定。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "保障   1 20   种重大疾病，可选保障   4 0   种轻度疾病和   2 0   种中症疾病",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.plan_option_summary": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "若您与我们约定的保险计划为计划一，合同的保险责任包括重大疾病保险金、交清增额重大疾病保险金（如有 ） ； 若您与我们约定的保险计划为计划二，合同的保险责任包括重大疾病保险金、交清增额重大疾病保险金（如有 ） 、轻度疾病保险金和中症疾病保险金。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.major_illness_multiplier_max": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "投保时被保险人的年龄 倍数 小于 9 周岁 （含） 4 10 周岁（含）至 19 周岁（含） 3.5 20 周岁（含）至 29 周岁（含） 3 30 周岁（含）至 39 周岁（含） 2.5 40 周岁及以上 2",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_payout_summary": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "重大疾病基本保险金额等于确诊时合同的基本保险金额乘以下表所对应的倍数",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.moderate_illness_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "我们按照确诊时重大疾病基本保险金额的 50% 给付中症疾病保险金。 在合同保险期间内，中症疾病保险金累计给付以五次为限，每种中症疾病限给付一次",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.early_stage_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "我们按照确诊时重大疾病基本保险金额的 20% 给付轻度疾病保险金。 在合同保险期间内，轻度疾病保险金累计给付以五次为限，每种轻度疾病限给付一次",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_multiple_claims": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "重大疾病保险金给付以一次为限。我们给付重大疾病保险金后，合同终止，主险合同基 本保险金额按合同的基本保险金额等额减少",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.waiting_period_days": {
+        "source": "local_pdf",
+        "pages": [
+          5,
+          6
+        ],
+        "quote": "从合同生效（或每次合同效力恢复）当日起（含 当日 ） 90   日内 ， 被保险人经医院确诊为合同 “ 重大疾病释义 ” 所定义的 “ 重大疾病 ” ， 我们 不承担保险责任",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "若主险合同存在红利分配，且您在投保时选择使用现金红利购买交清增额保险，我们将 按如下约定承担 “ 交清增额重大疾病保险金 ” 的保险责任。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.major_illness_multiplier_min": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "投保时被保险人的年龄 倍数 小于 9 周岁 （含） 4 10 周岁（含）至 19 周岁（含） 3.5 20 周岁（含）至 29 周岁（含） 3 30 周岁（含）至 39 周岁（含） 2.5 40 周岁及以上 2",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_multiplier_under_9": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "投保时被保险人的年龄 倍数 小于 9 周岁 （含） 4",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_multiplier_10_19": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "10 周岁（含）至 19 周岁（含） 3.5",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_multiplier_20_29": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "20 周岁（含）至 29 周岁（含） 3",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_multiplier_30_39": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "30 周岁（含）至 39 周岁（含） 2.5",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_multiplier_40_plus": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "40 周岁及以上 2",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_cash_value_multiplier_percent": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "确诊时主险合同与合同的现金价值之和 × 1.05",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_multiplier_summary": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "重大疾病基本保险金额等于确诊时合同的基本保险金额乘以下表所对应的倍数",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_claim_count": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "重大疾病保险金给付以一次为限",
+        "confidence": "high"
+      },
+      "compare_profile.early_stage_max_claim_count": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "轻度疾病保险金累计给付以五次为限",
+        "confidence": "high"
+      },
+      "compare_profile.moderate_illness_max_claim_count": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "中症疾病保险金累计给付以五次为限",
+        "confidence": "high"
+      },
+      "compare_profile.plan_option_count": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "合同的保险计划分为计划一和计划二",
+        "confidence": "high"
+      },
+      "compare_profile.plan1_covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "若您与我们约定的保险计划为计划一，合同的保险责任包括重大疾病保险金、交清增额重大疾病保险金（如有）",
+        "confidence": "high",
+        "note": "计划一满配为120种重大疾病，按PDF疾病数汇总"
+      },
+      "compare_profile.plan2_covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "保障 1 20 种重大疾病，可选保障 4 0 种轻度疾病和 2 0 种中症疾病",
+        "confidence": "high",
+        "note": "计划二为120+40+20=180种，按PDF疾病数汇总"
+      },
+      "compare_profile.waiting_period_summary": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "从合同生效（或每次合同效力恢复）当日起（含当日） 90 日内 ， 被保险人经医院确诊为合同 “ 重大疾病释义 ” 所定义的 “ 重大疾病 ” ， 我们不承担保险责任",
+        "confidence": "high"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T00:00:00.000Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "120种重疾保障",
+      "summary": "覆盖120种重大疾病，重大疾病保险金给付以一次为限。",
+      "category": "protection",
+      "priority": 1,
+      "source_tags": [
+        "critical_illness_coverage"
+      ],
+      "source_paths": [
+        "compare_profile.covered_illness_total",
+        "compare_profile.major_illness_count"
+      ]
+    },
+    {
+      "title": "重疾保额2-4倍",
+      "summary": "重疾基本保额按投保年龄为基本保额的2-4倍，最高4倍。",
+      "category": "protection",
+      "priority": 2,
+      "source_tags": [
+        "sum_assured_multiplier"
+      ],
+      "source_paths": [
+        "compare_profile.major_illness_multiplier_max"
+      ]
+    },
+    {
+      "title": "轻中症各赔5次",
+      "summary": "计划二提供40种轻症、20种中症，各按20%/50%给付，累计各5次。",
+      "category": "protection",
+      "priority": 3,
+      "source_tags": [
+        "early_stage_benefit",
+        "moderate_illness_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.early_stage_payout_percent",
+        "compare_profile.moderate_illness_payout_percent"
+      ]
+    },
+    {
+      "title": "计划一/二可选",
+      "summary": "计划一含重疾及交清增额重疾；计划二增加轻症、中症保障。",
+      "category": "flexibility",
+      "priority": 4,
+      "source_tags": [
+        "insurance_plan_options"
+      ],
+      "source_paths": [
+        "compare_profile.plan_option_summary"
+      ]
+    },
+    {
+      "title": "交清增额重疾保障",
+      "summary": "主险红利购买交清增额保险时，交清增额部分亦享重疾保险金。",
+      "category": "savings",
+      "priority": 5,
+      "source_tags": [
+        "paid_up_addition_ci"
+      ],
+      "source_paths": [
+        "compare_profile.has_non_guaranteed_bonus"
+      ]
+    },
+    {
+      "title": "90天等待期",
+      "summary": "合同生效起90日内确诊不承担责任；因意外伤害发生则无等待期。",
+      "category": "protection",
+      "priority": 6,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.waiting_period_days"
+      ]
+    }
+  ]
+}

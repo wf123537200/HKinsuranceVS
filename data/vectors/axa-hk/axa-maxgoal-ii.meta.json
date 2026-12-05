@@ -1,0 +1,25 @@
+{
+  "product_name_zh": "尊尚盈家II储蓄保险",
+  "product_name_zh_tw": "尊尚盈家II儲蓄保險",
+  "product_name_en": "MaxGoal II Savings Insurance",
+  "category": "savings",
+  "subcategory": "savings",
+  "summary_zh": "安盛分红型储蓄保险，一笔过缴费，提供保证现金价值、非保证终期红利、红利锁定、保单分拆及多项财富传承工具。",
+  "summary_en": "AXA participating savings plan with a single premium, offering guaranteed cash value, non-guaranteed terminal bonus, bonus lock-in, policy split and multiple legacy planning tools.",
+  "tags": [
+    "储蓄保险",
+    "分红保单",
+    "财富传承",
+    "保单分拆",
+    "红利锁定",
+    "更换被保人"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD",
+    "CNY",
+    "HKD"
+  ],
+  "brochure_filename": "axa-maxgoal-ii.pdf",
+  "summary_zh_tw": "安盛分紅型儲蓄保險，一筆過繳費，提供保證現金價值、非保證終期紅利、紅利鎖定、保單分拆及多項財富傳承工具。"
+}

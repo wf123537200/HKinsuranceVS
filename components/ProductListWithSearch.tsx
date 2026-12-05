@@ -1,7 +1,9 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import type { Locale } from "@/i18n/config";
+import { salesStatusBadgeLabel } from "@/lib/product-sales-status";
 import InlineSearch from "./InlineSearch";
 import ProductCard, { type ProductCardData } from "./ProductCard";
 
@@ -15,6 +17,7 @@ interface Product {
   summary?: string | null;
   company: { displayName: string; slug?: string; logoUrl?: string | null };
   isHot?: boolean;
+  isDiscontinued?: boolean;
 }
 
 interface Props {
@@ -32,6 +35,8 @@ export default function ProductListWithSearch({ products, lockedCategory }: Prop
   const tc = useTranslations("categories");
   const tCompanies = useTranslations("companies");
   const tCommon = useTranslations("common");
+  const locale = useLocale() as Locale;
+  const discontinuedLabel = salesStatusBadgeLabel(locale);
   const [filtered, setFiltered] = useState(products);
   const [categoryFilter, setCategoryFilter] = useState<string>(lockedCategory ?? "ALL");
   const [regionFilter, setRegionFilter] = useState<string>("ALL");
@@ -118,6 +123,8 @@ export default function ProductListWithSearch({ products, lockedCategory }: Prop
               companyLogoUrl: product.company.logoUrl ?? null,
               summary: product.summary ?? null,
               isHot: product.isHot,
+              isDiscontinued: product.isDiscontinued,
+              discontinuedLabel,
               categoryLabel:
                 product.category === "CRITICAL_ILLNESS" ? tc("criticalIllness") : tc("savings"),
             };

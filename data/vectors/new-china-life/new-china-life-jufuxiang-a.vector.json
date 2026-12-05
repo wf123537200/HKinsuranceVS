@@ -1,0 +1,469 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "new-china-life-jufuxiang-a",
+    "slug": "new-china-life-jufuxiang-a",
+    "product_name": "聚福享A安悦版两全保险",
+    "product_name_en": "Jufuxiang A Anyue Edition Endowment Insurance",
+    "company_slug": "new-china-life",
+    "company_name": "新华保险",
+    "region": "Mainland China",
+    "category": "savings",
+    "category_zh": "储蓄险",
+    "subcategory": "whole_life_savings",
+    "policy_currency": [
+      "CNY"
+    ],
+    "policy_term": "6年/8年",
+    "premium_term": [
+      "一次性"
+    ],
+    "entry_age": "0周岁（须出生满28日）至82周岁；最高投保年龄男性80周岁、女性82周岁。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/new-china-life-jufuxiang-a.pdf",
+    "source_pdf_filename": "new-china-life-jufuxiang-a.pdf",
+    "is_hot_discussed": false,
+    "market_attention": null,
+    "product_name_zh_cn": "聚福享A安悦版两全保险",
+    "product_name_zh_hk": "聚福享A安悦版两全保险",
+    "display_name": "聚福享A安悦版两全保险"
+  },
+  "core": {
+    "critical_illness_core": null,
+    "savings_core": {
+      "has_guaranteed_cash_value": true,
+      "has_non_guaranteed_bonus": false,
+      "bonus_types": [],
+      "highest_illustrated_irr": null,
+      "guaranteed_irr": null,
+      "highest_illustrated_return_multiple": 1.11,
+      "has_partial_withdrawal": false,
+      "has_policy_loan": true
+    }
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": false,
+      "bonus_types": null
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": true,
+      "has_partial_withdrawal": false,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "risk_module": {
+      "risk_summary": [
+        "180日内因疾病身故仅退还已交保费。",
+        "犹豫期后退保仅退还现金价值，可能产生损失。",
+        "保单贷款本息未还清可能影响现金价值，逾期未还可能导致合同效力中止。"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "savings",
+    "product_type": "whole_life_savings",
+    "company_slug": "new-china-life",
+    "product_slug": "new-china-life-jufuxiang-a",
+    "policy_term": "6年/8年",
+    "premium_terms": [
+      "一次性"
+    ],
+    "entry_age_summary": "0周岁（出生满28日）至82周岁，男性最高80周岁、女性82周岁。",
+    "currencies": [
+      "CNY"
+    ],
+    "minimum_premium_summary": null,
+    "minimum_sum_assured_summary": null,
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": false,
+    "bonus_types": [],
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": true,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "covered_illness_total": null,
+    "major_illness_count": null,
+    "early_stage_illness_count": null,
+    "moderate_illness_count": null,
+    "child_illness_count": null,
+    "has_multiple_claims": null,
+    "has_cancer_multiple_claims": null,
+    "has_heart_stroke_multiple_claims": null,
+    "has_icu_benefit": false,
+    "cancer_claim_cap_summary": null,
+    "heart_stroke_claim_summary": null,
+    "icu_benefit_summary": null,
+    "post_claim_status_summary": null,
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": 1.11,
+    "illustrated_break_even_year": 4,
+    "guaranteed_break_even_year": null,
+    "risk_summary": [
+      "180日内因疾病身故仅退还已交保费。",
+      "犹豫期后退保仅退还现金价值，可能产生损失。",
+      "保单贷款本息未还清可能影响现金价值，逾期未还可能导致合同效力中止。"
+    ],
+    "bonus_type_summary": null,
+    "bonus_declaration_summary": null,
+    "has_bonus_lock_in": false,
+    "bonus_lock_in_summary": null,
+    "has_bonus_unlock": false,
+    "bonus_unlock_summary": null,
+    "has_value_protection_account": false,
+    "value_protection_account_summary": null,
+    "has_maturity_benefit": true,
+    "maturity_benefit_summary": "生存至保险期间届满，按基本保险金额给付满期生存保险金，合同终止。",
+    "policy_loan_summary": "可申请保单贷款，金额不超过现金价值80%扣除欠款，每次最长6个月。",
+    "policy_loan_max_percent": 80,
+    "partial_withdrawal_summary": null,
+    "regular_withdrawal_summary": null,
+    "change_insured_summary": null,
+    "second_insured_summary": null,
+    "second_policyholder_summary": null,
+    "policy_split_summary": null,
+    "has_death_benefit": true,
+    "death_benefit_summary": "180日内疾病身故退已交保费；意外或180日后身故按已交保费1.2-1.6倍或现金价值给付。",
+    "death_benefit_premium_percent": 160,
+    "has_death_benefit_payment_option": false,
+    "death_benefit_payment_summary": null,
+    "has_beneficiary_flexible_option": false,
+    "beneficiary_option_summary": null,
+    "has_terminal_illness_benefit": false,
+    "terminal_illness_summary": null,
+    "accidental_death_benefit_percent": null,
+    "accidental_death_benefit_summary": "因意外伤害身故，按已交保费1.2-1.6倍或现金价值给付身故保险金。"
+  },
+  "product_features": [
+    {
+      "feature_id": "maturity_benefit",
+      "feature_name": "满期生存保险金",
+      "category": "savings",
+      "feature_type": "policy_benefit",
+      "availability": true,
+      "short_description": "生存至保险期间届满，按基本保险金额给付满期生存保险金，合同终止。",
+      "detail_description": null,
+      "trigger_condition": "被保险人生存至保险期间届满",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "maturity_benefit_summary",
+      "source_pages": [
+        1
+      ],
+      "evidence_quote": "满期生存保险金 被保险人生存至保险期间届满，我们按基本保险金额给付满期生存保险金， 本合同终止 。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    },
+    {
+      "feature_id": "death_benefit",
+      "feature_name": "身故保险金",
+      "category": "life_protection",
+      "feature_type": "policy_benefit",
+      "availability": true,
+      "short_description": "18-41周岁身故按已交保费1.6倍、41-61周岁1.4倍、61周岁后1.2倍给付。",
+      "detail_description": null,
+      "trigger_condition": "因意外伤害身故，或合同生效180日后因疾病身故",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": "疾病身故180日",
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "death_benefit_summary",
+      "source_pages": [
+        1
+      ],
+      "evidence_quote": "若身故时被保险人处于 1 8 周岁保单周年日（含）之后、 4 1 周岁保单周年日（不含）之前， 则其身故保险金金额为 本 合同 实际交纳的保险费的 1 .6 倍",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    },
+    {
+      "feature_id": "policy_loan",
+      "feature_name": "保单贷款",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "最高可贷现金价值80%扣除欠款后的余额，每次期限最长6个月。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "policy_loan",
+      "source_pages": [
+        2
+      ],
+      "evidence_quote": "贷款金额不得超过申请贷款 时本合同现金价值的 80% 扣除各项欠款后的余额， 每次贷款期限最长不超过 6 个月， 贷款利率按您与我 们约定的利率执行。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    },
+    {
+      "feature_id": "short_term_endowment",
+      "feature_name": "短期两全保障",
+      "category": "savings",
+      "feature_type": "product_design",
+      "availability": true,
+      "short_description": "保险期间6年或8年，期满给付满期金，兼顾储蓄与身故保障。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "policy_term",
+      "source_pages": [
+        2
+      ],
+      "evidence_quote": "本合同的保险期间自本合同生效日的零时起算，分为 6 年 和 8 年 两 种。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete",
+        "evidence_quote_status": "matched_original_text",
+        "evidence_method": "agent_read_v2.18"
+      }
+    }
+  ],
+  "feature_tags": [
+    "maturity_benefit",
+    "death_benefit",
+    "policy_loan",
+    "short_term_endowment"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": false,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": true,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": null,
+    "has_cancer_multiple_claims": null,
+    "has_heart_stroke_multiple_claims": null,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "new-china-life-jufuxiang-a.pdf",
+    "source_pdf_path": "pdfs/new-china-life-jufuxiang-a.pdf",
+    "source_url": "https://static-cdn.newchinalife.com/ncl/pdf/20261124/f925bce7-63d0-4d13-85de-136b90891a4b.pdf",
+    "source_page_url": "https://www.newchinalife.com/node/372",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "c88f0eda78159c30e194265a391b8d54b45b9b19b887d3c03d7afe737d359460",
+    "page_count": 3,
+    "text_length": 3371,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "compare_profile.has_maturity_benefit": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "满期生存保险金 被保险人生存至保险期间届满，我们按基本保险金额给付满期生存保险金， 本合同终止 。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.policy_term": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "本合同的保险期间自本合同生效日的零时起算，分为 6 年 和 8 年 两 种。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.death_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "被保险人于本合同生效之日起 180 日（含）内因疾病原因身故，我们按本合同实际交纳的保险费 给付身故保险金，本合同终止 。 被保险人 因意外伤害原因身故 ，或于本合同生效之日起 180 日（不含）后 因疾病原因 身故，我们按 被保险人身故时所处的以下不同情形给付身故保险金",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_policy_loan": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "经被保险人书面同意，您可申请使用保单贷款功能。 在本合同有效期内， 经我们审核同意后您可在犹豫期后办理保单贷款。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.policy_loan_max_percent": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "贷款金额不得超过申请贷款 时本合同现金价值的 80% 扣除各项欠款后的余额， 每次贷款期限最长不超过 6 个月",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.entry_age_summary": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "本合同接受的被保险人的投保年龄范围为 0 周岁（须出生满 28 日） 至 8 2 周岁， 且须符合投保当时我们的规定。 其中，最高投保年龄为男性 8 0 周岁、女性 8 2 周岁。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.highest_illustrated_return_multiple": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "4 0 周岁 男 性，为自己投保 聚福享 A 安悦版 两全保险， 一次交清 保险费 1 0 万 元， 保险期间为 6 年 ， 基本保险金额 111000 元 。",
+        "confidence": "medium",
+        "method": "agent_read",
+        "note": "brochure-calculated: 案例第6保单年度满期生存保险金111,000元 / 一次交清保费100,000元 = 1.11倍"
+      },
+      "compare_profile.illustrated_break_even_year": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "保单年度 当年保险费 累计保险费 满期生存保险金 身故保险金 现金价值",
+        "confidence": "medium",
+        "method": "agent_read",
+        "note": "brochure-calculated: 案例第4保单年度末现金价值104,720元首次超过累计保费100,000元（第3年为98,780元）"
+      },
+      "compare_profile.maturity_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "被保险人生存至保险期间届满，我们按基本保险金额给付满期生存保险金，本合同终止",
+        "confidence": "high"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T08:00:00Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "满期生存金",
+      "summary": "生存至6年或8年期满，按基本保险金额给付满期生存保险金。",
+      "category": "savings",
+      "priority": 1,
+      "source_tags": [
+        "maturity_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.has_maturity_benefit",
+        "compare_profile.maturity_benefit_summary"
+      ]
+    },
+    {
+      "title": "短期两全",
+      "summary": "保险期间6年或8年，一次性交费，兼顾储蓄与身故保障。",
+      "category": "savings",
+      "priority": 2,
+      "source_tags": [
+        "short_term_endowment"
+      ],
+      "source_paths": [
+        "compare_profile.policy_term",
+        "compare_profile.premium_terms"
+      ]
+    },
+    {
+      "title": "身故保障",
+      "summary": "身故按已交保费1.2-1.6倍或现金价值给付，180日内疾病身故退还保费。",
+      "category": "legacy",
+      "priority": 3,
+      "source_tags": [
+        "death_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.has_death_benefit",
+        "compare_profile.death_benefit_summary"
+      ]
+    },
+    {
+      "title": "保单贷款",
+      "summary": "最高可贷现金价值80%，每次最长6个月，便于资金周转。",
+      "category": "liquidity",
+      "priority": 4,
+      "source_tags": [
+        "policy_loan"
+      ],
+      "source_paths": [
+        "compare_profile.has_policy_loan",
+        "compare_profile.policy_loan_summary"
+      ]
+    },
+    {
+      "title": "演示回报",
+      "summary": "案例一次交10万元、6年期满金111,000元，演示约1.11倍。",
+      "category": "savings",
+      "priority": 5,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.highest_illustrated_return_multiple"
+      ]
+    }
+  ]
+}

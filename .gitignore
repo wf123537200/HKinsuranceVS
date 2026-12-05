@@ -128,3 +128,6 @@ dev.db-wal
 # backup
 dev.db.bak
 
+
+# PDF archives & audit artifacts (PDFs live only in R2)
+logs/

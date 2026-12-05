@@ -1,0 +1,23 @@
+{
+  "product_name_zh": "友邦优悦年金保险计划",
+  "product_name_zh_tw": "友邦優悅年金保險計劃",
+  "product_name_en": "EverBliss Annuity Insurance Plan",
+  "category": "savings",
+  "subcategory": "savings",
+  "summary_zh": "友邦香港终身分红年金计划，一次性缴费后可选择0年或5年累积期，按月派发保证及非保证入息，并提供额外入息、预支入息及身故赔偿分期安排。",
+  "summary_en": "A whole-life participating annuity plan from AIA Hong Kong that pays guaranteed and non-guaranteed monthly income after a single premium, with 0- or 5-year accumulation options, additional income for specified neurodegenerative conditions, advance income benefit and flexible death benefit payouts.",
+  "tags": [
+    "savings",
+    "annuity",
+    "retirement-income",
+    "monthly-income",
+    "participating",
+    "single-premium"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD"
+  ],
+  "brochure_filename": "aia-everbliss.pdf",
+  "summary_zh_tw": "友邦香港終身分紅年金計劃，一次性繳費後可選擇0年或5年累積期，按月派發保證及非保證入息，並提供額外入息、預支入息及身故賠償分期安排。"
+}

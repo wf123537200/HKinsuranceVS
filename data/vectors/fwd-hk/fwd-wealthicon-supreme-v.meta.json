@@ -1,0 +1,25 @@
+{
+  "product_name_zh": "智盈汇聚（优越版）V 保险计划",
+  "product_name_zh_tw": "智盈匯聚（優越版）V 保險計劃",
+  "product_name_en": "Wealth ICON Supreme V Insurance Plan",
+  "category": "savings",
+  "subcategory": "savings",
+  "summary_zh": "富卫一次性缴费分红储蓄计划，提供保证现金价值及归原、特别双重非保证红利，支持红利锁定、保单分拆、无限次更改被保人、富传家传承安排及5种身故权益支付选择。",
+  "summary_en": "FWD single-premium participating savings plan offering guaranteed cash value plus reversionary and special bonuses, with bonus lock-in, policy split, unlimited insured changes, legacy succession options and five death benefit payout choices.",
+  "tags": [
+    "储蓄保险",
+    "分红保单",
+    "一次性缴费",
+    "红利锁定",
+    "保单分拆",
+    "财富传承"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "HKD",
+    "USD",
+    "CNY"
+  ],
+  "brochure_filename": "fwd-wealthicon-supreme-v.pdf",
+  "summary_zh_tw": "富衛一次性繳費分紅儲蓄計劃，提供保證現金價值及歸原、特別雙重非保證紅利，支持紅利鎖定、保單分拆、無限次更改被保人、富傳家傳承安排及5種身故權益支付選擇。"
+}

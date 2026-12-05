@@ -1,0 +1,23 @@
+{
+  "product_name_zh": "诚誉财富保险计划",
+  "product_name_zh_tw": "誠譽財富保險計劃",
+  "product_name_en": "Prime Horizon Insurance Plan",
+  "category": "savings",
+  "subcategory": "whole_life_savings",
+  "summary_zh": "保诚香港2年缴费终身分红储蓄计划，提供保证现金价值及非保证终期红利，支持红利锁定/解锁、自主入息、保单分拆、更换受保人及灵活身故赔偿支付。",
+  "summary_en": "A two-year-premium whole-life participating savings plan from Prudential Hong Kong with guaranteed cash value and non-guaranteed terminal dividend, dividend lock-in/unlock, regular income withdrawal, policy splitting, change of insured and flexible death benefit payouts.",
+  "tags": [
+    "savings",
+    "whole-life",
+    "participating",
+    "short-premium-term",
+    "legacy-planning",
+    "income"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD"
+  ],
+  "brochure_filename": "pru-prime-horizon.pdf",
+  "summary_zh_tw": "保誠香港2年繳費終身分紅儲蓄計劃，提供保證現金價值及非保證終期紅利，支持紅利鎖定/解鎖、自主入息、保單分拆、更換受保人及靈活身故賠償支付。"
+}

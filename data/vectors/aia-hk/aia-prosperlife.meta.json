@@ -1,0 +1,23 @@
+{
+  "product_name_zh": "活然人生保险计划",
+  "product_name_zh_tw": "活然人生保險計劃",
+  "product_name_en": "ProsperLife Insurance Plan",
+  "category": "savings",
+  "subcategory": "savings",
+  "summary_zh": "友邦香港终身分红寿险计划，提供保证现金价值及非保证终期红利，身故赔偿取保额或已缴保费101%的较高者，并可选意外身故及免付保费附加契约。",
+  "summary_en": "A whole-life participating life plan from AIA Hong Kong offering guaranteed cash value, non-guaranteed terminal dividend and a death benefit equal to the higher of the sum assured or 101% of premiums paid, with optional accidental death and premium waiver riders.",
+  "tags": [
+    "savings",
+    "whole-life",
+    "participating",
+    "death-benefit",
+    "legacy-planning",
+    "policy-reverse-mortgage"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD"
+  ],
+  "brochure_filename": "aia-prosperlife.pdf",
+  "summary_zh_tw": "友邦香港終身分紅壽險計劃，提供保證現金價值及非保證終期紅利，身故賠償取保額或已繳保費101%的較高者，並可選意外身故及免付保費附加契約。"
+}

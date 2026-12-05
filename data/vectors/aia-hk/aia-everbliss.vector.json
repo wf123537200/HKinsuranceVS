@@ -1,0 +1,618 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "aia-everbliss",
+    "slug": "aia-everbliss",
+    "product_name": "友邦优悦年金保险计划",
+    "product_name_en": "EverBliss Annuity Insurance Plan",
+    "company_slug": "aia-hk",
+    "company_name": "友邦香港",
+    "region": "Hong Kong",
+    "category": "savings",
+    "category_zh": "储蓄险",
+    "subcategory": "savings",
+    "policy_currency": [
+      "USD"
+    ],
+    "policy_term": "终身",
+    "premium_term": [
+      "一次性"
+    ],
+    "entry_age": "40岁至75岁",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/aia-everbliss.pdf",
+    "source_pdf_filename": "aia-everbliss.pdf",
+    "is_hot_discussed": false,
+    "market_attention": null,
+    "product_name_zh_cn": "友邦优悦年金保险计划",
+    "product_name_zh_hk": "友邦優悅年金保險計劃",
+    "display_name": "友邦优悦年金保险计划"
+  },
+  "core": {
+    "critical_illness_core": null,
+    "savings_core": {
+      "has_guaranteed_cash_value": true,
+      "has_non_guaranteed_bonus": true,
+      "bonus_types": [
+        "终期红利"
+      ],
+      "highest_illustrated_irr": null,
+      "guaranteed_irr": null,
+      "highest_illustrated_return_multiple": 2.93,
+      "has_partial_withdrawal": true,
+      "has_policy_loan": true
+    }
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "终期红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": true,
+      "has_partial_withdrawal": true,
+      "has_regular_withdrawal": true
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "非保证每月入息及终期红利可能低于演示，甚至为零。",
+        "派发保证每月入息期间，保证现金价值会逐渐减少至零。",
+        "早年退保或部分退保可能大幅少于已缴保费。",
+        "保单货币非本地货币时须承受汇率风险。",
+        "预支入息期间暂停部分退保及入息调配申请。"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "savings",
+    "product_type": "savings",
+    "company_slug": "aia-hk",
+    "product_slug": "aia-everbliss",
+    "policy_term": "终身",
+    "premium_terms": [
+      "一次性"
+    ],
+    "entry_age_summary": "40至75岁",
+    "currencies": [
+      "USD"
+    ],
+    "minimum_premium_summary": "一次性保费25,000至4,000,000美元",
+    "minimum_sum_assured_summary": null,
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": 2.93,
+    "illustrated_break_even_year": 10,
+    "guaranteed_break_even_year": null,
+    "investment_allocation_summary": "债券及其他固定收入工具50%至100%，增长型资产0%至50%",
+    "equity_allocation_max_percent": 50,
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "终期红利"
+    ],
+    "bonus_type_summary": "非保证终期红利",
+    "bonus_declaration_summary": "由第3个保单年度完结后起，每保单年度至少公布一次非保证终期红利",
+    "has_bonus_lock_in": false,
+    "bonus_lock_in_summary": null,
+    "has_bonus_unlock": false,
+    "bonus_unlock_summary": null,
+    "has_value_protection_account": false,
+    "has_partial_withdrawal": true,
+    "partial_withdrawal_summary": "可申请部分退保；预支入息期间暂停接受部分退保申请",
+    "has_regular_withdrawal": true,
+    "regular_withdrawal_summary": "保证每月入息按月支付，可选择现金收取或累积生息",
+    "has_policy_loan": true,
+    "policy_loan_summary": "入息期开始前可申请保单贷款，上限为保证现金价值",
+    "policy_loan_max_percent": null,
+    "premium_discount_summary": null,
+    "supports_currency_switch": false,
+    "currency_switch_summary": null,
+    "supports_policy_split": false,
+    "policy_split_summary": null,
+    "supports_change_insured": false,
+    "change_insured_summary": null,
+    "supports_second_insured": false,
+    "second_insured_summary": null,
+    "supports_second_policyholder": false,
+    "second_policyholder_summary": null,
+    "has_death_benefit": true,
+    "death_benefit_summary": "取保证现金价值或已缴保费105%扣已付入息后的较高者，另加终期红利",
+    "death_benefit_percent": 105,
+    "death_benefit_premium_percent": 105,
+    "death_total_max_percent": 105,
+    "death_total_max_summary": "身故赔偿为已缴整付保费105%减去已付保证每月入息及预支入息后的余额",
+    "has_death_benefit_payment_option": true,
+    "death_benefit_payment_summary": "身故赔偿可分期支付，每年不少于赔偿2%，总额少于5万美元不适用",
+    "has_beneficiary_flexible_option": false,
+    "beneficiary_option_summary": null,
+    "has_terminal_illness_benefit": false,
+    "terminal_illness_summary": null,
+    "risk_summary": [
+      "非保证每月入息及终期红利可能低于演示，甚至为零。",
+      "保证现金价值于派发每月入息期间会逐渐减少至零。",
+      "早年退保或部分退保可能大幅少于已缴保费。",
+      "保单货币非本地货币时须承受汇率风险。"
+    ]
+  },
+  "product_features": [
+    {
+      "feature_id": "guaranteed_monthly_income",
+      "feature_name": "保证每月入息",
+      "category": "savings",
+      "feature_type": "income_benefit",
+      "availability": true,
+      "short_description": "由首次保证每月入息支付日起，按月支付固定的保证每月入息，金额按基本金额计算。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "regular_withdrawal",
+      "source_pages": [
+        5,
+        12
+      ],
+      "evidence_quote": "保證每月入息  保證每月入息款項由首次保證每月入息支 付日起直至入息期完結。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "non_guaranteed_monthly_income",
+      "feature_name": "非保证每月入息",
+      "category": "savings",
+      "feature_type": "income_benefit",
+      "availability": true,
+      "short_description": "由第85个保单周月起，可能获派非保证每月入息；金额由公司酌情厘定，可能波动甚至为零。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": false,
+      "display_priority": 2,
+      "compare_key": "has_non_guaranteed_bonus",
+      "source_pages": [
+        5,
+        12
+      ],
+      "evidence_quote": "非保證每月入息 （如有）  潛在每月入息款項由第 85 個保單週月日 起直至入息期完結。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "additional_income_benefit",
+      "feature_name": "额外入息利益",
+      "category": "special_option",
+      "feature_type": "income_benefit",
+      "availability": true,
+      "short_description": "第5个保单周年日后确诊阿尔兹海默氏病／脑退化疾病或柏金逊症，额外入息为每月保证入息的50%，最多120个月。",
+      "detail_description": null,
+      "trigger_condition": "受保人于第5个保单周年日或之后确诊指定脑退化疾病或柏金逊症并获批准",
+      "benefit_amount": "保证每月入息金额的50%",
+      "benefit_limit": "最多120个月",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "additional_income_benefit",
+      "source_pages": [
+        5,
+        13
+      ],
+      "evidence_quote": "如我們批准您的申請，我們將在受保人在生期間按月支付額外入息 ，最多 120 個月。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "advance_income_benefit",
+      "feature_name": "预支入息利益",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "发生子女结婚、升学、孙儿出生或家居维修等合资格事件，可提前收取最多24个月保证每月入息。",
+      "detail_description": null,
+      "trigger_condition": "入息期内发生指定合资格事件且保单无未偿还欠款",
+      "benefit_amount": null,
+      "benefit_limit": "最多24个月保证每月入息",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "advance_income_benefit",
+      "source_pages": [
+        8,
+        14
+      ],
+      "evidence_quote": "若您於第 5 個保單週年日當日或之後提交申請，您可申請提前獲支付 最多 24 個月的保證每月入息。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "income_redirection_option",
+      "feature_name": "入息调配选项",
+      "category": "flexibility",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "由第5个保单周年日起，可于指定期间将每月入息直接支付予指定款项收款人。",
+      "detail_description": null,
+      "trigger_condition": "第5个保单周年日起且保单无未偿还欠款",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "income_redirection_option",
+      "source_pages": [
+        8,
+        15
+      ],
+      "evidence_quote": "由第 5 個保單週年日起，您可向我們要求於您指定的期間內，將保單的每月入息款項直接支付予您指定的款項收款人",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "terminal_dividend",
+      "feature_name": "非保证终期红利",
+      "category": "savings",
+      "feature_type": "dividend",
+      "availability": true,
+      "short_description": "由第3个保单年度完结后起，每保单年度至少公布一次非保证终期红利，于退保或身故时派发。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": false,
+      "display_priority": 6,
+      "compare_key": "bonus_type_summary",
+      "source_pages": [
+        13
+      ],
+      "evidence_quote": "由第 3 個保單年度完結後起，我們可於每個保單年度就您的保單公佈至少一次非保證 終期紅利。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "death_benefit_payment_option",
+      "feature_name": "身故赔偿支付办法",
+      "category": "legacy_planning",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可安排受益人分期领取身故赔偿，每年领取不少于2%，并指定首次或最后领取日期。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受益人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 7,
+      "compare_key": "death_benefit_payment_option",
+      "source_pages": [
+        16
+      ],
+      "evidence_quote": "身故賠償支付辦法   •   於受保人在生時，您可選擇受益人於您所指明的一段時期內以分期方式定期領取 保單部分或全部身故賠償，惟每年領取的總額不得少於身故賠償的 2%。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "policy_loan",
+      "feature_name": "保单贷款",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "入息期开始前可申请保单贷款，金额不超过保证现金价值；贷款须付息并影响保单价值。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": "不超过申请时保单的保证现金价值",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 8,
+      "compare_key": "policy_loan",
+      "source_pages": [
+        16
+      ],
+      "evidence_quote": "於保單有效期間並在入息期開始前，您可申請保單貸款，金額不超過您申請貸款時保 單內的保證現金價值。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    }
+  ],
+  "feature_tags": [
+    "guaranteed_monthly_income",
+    "non_guaranteed_monthly_income",
+    "additional_income_benefit",
+    "advance_income_benefit",
+    "income_redirection_option",
+    "terminal_dividend",
+    "death_benefit_payment_option",
+    "policy_loan"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": true,
+    "has_regular_withdrawal": true,
+    "has_policy_loan": true,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": null,
+    "has_cancer_multiple_claims": null,
+    "has_heart_stroke_multiple_claims": null,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "aia-everbliss.pdf",
+    "source_pdf_path": "pdfs/aia-everbliss.pdf",
+    "source_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/zh-hk/everbliss-annuity-insurance-plan/EverBlissAnnuityInsurancePlan_tc.pdf.coredownload.inline.pdf",
+    "source_page_url": "",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "dfcc2434c0954f516f1f7a4152cae46efa234356ba814f3d3dc3718200c0164d",
+    "page_count": 22,
+    "text_length": 54210,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "compare_profile.has_guaranteed_cash_value": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "優悅年金保險計劃 亦提供保證現金價值。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "由第 3 個保單年度完結後起，我們可於每個保單年度公佈至少一次非保證終 期紅利",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_regular_withdrawal": {
+        "source": "local_pdf",
+        "pages": [
+          5,
+          12
+        ],
+        "quote": "保證每月入息  保證每月入息款項由首次保證每月入息支 付日起直至入息期完結。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_policy_loan": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "於保單有效期間並在入息期開始前，您可申請保單貸款，金額不超過您申請貸款時保 單內的保證現金價值。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_partial_withdrawal": {
+        "source": "local_pdf",
+        "pages": [
+          8
+        ],
+        "quote": "本公司不會接受任何保單部分退保的申請",
+        "confidence": "medium",
+        "method": "agent_read"
+      },
+      "compare_profile.death_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "已付整付保費的 105% 扣除我們已支付的所有保證每月入息及預支入息 （如有）",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.illustrated_break_even_year": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "預期於第10個保單年度完結時可回本：",
+        "confidence": "medium",
+        "note": "brochure-calculated",
+        "method": "agent_read_mupdf"
+      },
+      "compare_profile.highest_illustrated_return_multiple": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "2.93倍 相比已繳整付保費",
+        "confidence": "medium",
+        "note": "brochure-calculated",
+        "method": "agent_read_mupdf"
+      },
+      "compare_profile.equity_allocation_max_percent": {
+        "source": "local_pdf",
+        "pages": [
+          19
+        ],
+        "quote": "債券及 其他固定收入工具 增長型資產  50% 至 100% 0% 至 50%",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "base.entry_age": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "受保人投保時的年齡   40 歲至 75 歲",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.minimum_premium_summary": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "最低保費   25,000 美元  最高保費   4,000,000 美元",
+        "confidence": "high",
+        "method": "agent_read"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T00:00:00.000Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "终身每月入息",
+      "summary": "一次性缴费后，按0年或5年累积期开始收取保证每月入息。",
+      "category": "savings",
+      "priority": 1,
+      "source_tags": [
+        "guaranteed_monthly_income"
+      ],
+      "source_paths": [
+        "compare_profile.has_regular_withdrawal",
+        "compare_profile.regular_withdrawal_summary"
+      ]
+    },
+    {
+      "title": "双累积期选择",
+      "summary": "可选择0年或5年累积期，配合不同退休收入时间表。",
+      "category": "flexibility",
+      "priority": 2,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.premium_terms"
+      ]
+    },
+    {
+      "title": "脑退化额外入息",
+      "summary": "确诊指定脑退化疾病或柏金逊症，额外入息为每月保证入息50%，最多120个月。",
+      "category": "protection",
+      "priority": 3,
+      "source_tags": [
+        "additional_income_benefit"
+      ],
+      "source_paths": [
+        "product_features.additional_income_benefit"
+      ]
+    },
+    {
+      "title": "预支入息",
+      "summary": "子女结婚、升学、孙儿出生或家居维修时可预支最多24个月保证入息。",
+      "category": "liquidity",
+      "priority": 4,
+      "source_tags": [
+        "advance_income_benefit"
+      ],
+      "source_paths": [
+        "product_features.advance_income_benefit"
+      ]
+    },
+    {
+      "title": "入息调配",
+      "summary": "第5个保单周年日起，可将每月入息直接支付予指定收款人。",
+      "category": "flexibility",
+      "priority": 5,
+      "source_tags": [
+        "income_redirection_option"
+      ],
+      "source_paths": [
+        "product_features.income_redirection_option"
+      ]
+    },
+    {
+      "title": "身故赔偿分期",
+      "summary": "可安排受益人分期领取身故赔偿，并自定首次及最后领取日期。",
+      "category": "protection",
+      "priority": 6,
+      "source_tags": [
+        "death_benefit_payment_option"
+      ],
+      "source_paths": [
+        "compare_profile.has_death_benefit_payment_option"
+      ]
+    }
+  ]
+}

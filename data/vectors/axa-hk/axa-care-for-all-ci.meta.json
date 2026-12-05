@@ -1,0 +1,25 @@
+{
+  "product_name_zh": "盛满爱危疾保障",
+  "product_name_zh_tw": "盛滿愛危疾保障",
+  "product_name_en": "Care For All Critical Illness Protection",
+  "category": "critical_illness",
+  "subcategory": "critical_illness",
+  "summary_zh": "安盛纯危疾保障，简易核保无需验身，重点保障癌症、心脏病发作、中风及严重认知障碍症至100岁，保证续保，并提供健康奖赏及长期客户奖赏。",
+  "summary_en": "AXA pure critical illness plan with simplified underwriting and no medical exam, covering cancer, heart attack, stroke and severe cognitive impairment to age 100, with guaranteed renewal and wellness rewards.",
+  "tags": [
+    "重疾险",
+    "纯危疾",
+    "简易核保",
+    "保证续保",
+    "健康奖赏",
+    "癌症保障"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "HKD",
+    "MOP",
+    "USD"
+  ],
+  "brochure_filename": "axa-care-for-all-ci.pdf",
+  "summary_zh_tw": "安盛純危疾保障，簡易核保無需驗身，重點保障癌症、心臟病發作、中風及嚴重認知障礙症至100歲，保證續保，並提供健康獎賞及長期客戶獎賞。"
+}

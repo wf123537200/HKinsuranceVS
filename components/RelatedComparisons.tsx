@@ -23,6 +23,8 @@ export interface RelatedComparisonItem {
   otherCompanyName: string;
   /** Localized category label. */
   categoryLabel: string;
+  /** Localized "Discontinued" badge for the named product, when applicable. */
+  discontinuedLabel?: string | null;
 }
 
 interface Props {
@@ -44,7 +46,14 @@ export default function RelatedComparisons({ locale, items, title }: Props) {
             href={`${prefix}/compare/${it.slug}`}
             className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all"
           >
-            <p className="font-semibold text-gray-900">{it.anchor}</p>
+            <p className="font-semibold text-gray-900">
+              {it.anchor}
+              {it.discontinuedLabel && (
+                <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+                  {it.discontinuedLabel}
+                </span>
+              )}
+            </p>
             <p className="text-xs text-gray-500 mt-1">
               {it.otherCompanyName} · {it.categoryLabel}
             </p>

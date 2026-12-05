@@ -1,0 +1,946 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "pru-prime-horizon",
+    "slug": "pru-prime-horizon",
+    "product_name": "诚誉财富保险计划",
+    "product_name_en": "Prime Horizon Insurance Plan",
+    "company_slug": "prudential-hk",
+    "company_name": "保诚香港",
+    "region": "Hong Kong",
+    "category": "savings",
+    "category_zh": "储蓄险",
+    "subcategory": "whole_life_savings",
+    "policy_currency": [
+      "USD"
+    ],
+    "policy_term": "终身",
+    "premium_term": [
+      "2年"
+    ],
+    "entry_age": "投保年龄1至80岁（下次生日年龄）；签约时受保人须最少出生满15日；受保人76岁或以上须委任75岁或以下的后备受保人。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/pru-prime-horizon.pdf",
+    "source_pdf_filename": "pru-prime-horizon.pdf",
+    "is_hot_discussed": false,
+    "product_name_zh_cn": "诚誉财富保险计划",
+    "product_name_zh_hk": "誠譽財富保險計劃",
+    "display_name": "诚誉财富保险计划"
+  },
+  "core": {
+    "critical_illness_core": null,
+    "savings_core": {
+      "has_guaranteed_cash_value": true,
+      "has_non_guaranteed_bonus": true,
+      "bonus_types": [
+        "终期红利"
+      ],
+      "highest_illustrated_irr": 4.4,
+      "guaranteed_irr": null,
+      "highest_illustrated_return_multiple": 1.51,
+      "has_partial_withdrawal": true,
+      "has_policy_loan": true
+    }
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "终期红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": true,
+      "has_partial_withdrawal": true,
+      "has_regular_withdrawal": true
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": true,
+      "supports_change_insured": true,
+      "supports_second_insured": true,
+      "supports_second_policyholder": true
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "信贷风险",
+        "货币及汇率风险",
+        "资产分配风险",
+        "退保/提取流动性风险",
+        "通胀风险",
+        "欠缴保费风险"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "savings",
+    "product_type": "whole_life_savings",
+    "company_slug": "prudential-hk",
+    "product_slug": "pru-prime-horizon",
+    "policy_term": "终身",
+    "premium_terms": [
+      "2年"
+    ],
+    "entry_age_summary": "1至80岁（下次生日年龄），出生满15日；76岁或以上须委任后备受保人。",
+    "currencies": [
+      "USD"
+    ],
+    "risk_summary": [
+      "信贷风险：保险公司无力偿债可能损失保单价值",
+      "货币及汇率风险：兑换其他货币可能蒙受损失",
+      "资产分配风险：实际资产配置可能偏离目标",
+      "退保/提取流动性风险：早期退保可取金额可能远低于已缴保费",
+      "通胀风险：未来保障购买力可能下降",
+      "欠缴保费风险：保单可能因此终止"
+    ],
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "终期红利"
+    ],
+    "bonus_type_summary": "股东全资分红计划，派发一次性非保证终期红利。",
+    "has_bonus_lock_in": true,
+    "bonus_lock_in_summary": "第10个保单周年起可每年申请，将10%-75%终期红利锁定至红利锁定户口。",
+    "bonus_lock_in_percent_range": "10%-75%",
+    "bonus_lock_in_start_year": 10,
+    "has_bonus_unlock": true,
+    "bonus_unlock_summary": "红利锁定满1年后，可每年解锁10%-100%至非保证终期红利。",
+    "has_partial_withdrawal": true,
+    "partial_withdrawal_summary": "可透过红利锁定户口及/或部分退保提取保单价值。",
+    "has_regular_withdrawal": true,
+    "regular_withdrawal_summary": "第5个保单周年起可设自主入息指示，每年或每月自动提取。",
+    "has_policy_loan": true,
+    "policy_loan_summary": "最高可借保证现金价值的80%，利息按年复息计算。",
+    "policy_loan_max_percent": 80,
+    "supports_currency_switch": false,
+    "supports_policy_split": true,
+    "policy_split_summary": "第2个保单周年日前30日起可申请开枝散叶，分拆为多份保单。",
+    "policy_split_start_year": 2,
+    "supports_change_insured": true,
+    "change_insured_summary": "可由第1个保单周年起无限次更换受保人。",
+    "supports_second_insured": true,
+    "second_insured_summary": "可委任后备受保人，在受保人身故后接替成为新受保人。",
+    "supports_second_policyholder": true,
+    "second_policyholder_summary": "可委任后续持有人及保单暂托人，确保保单按意愿延续。",
+    "has_death_benefit": true,
+    "death_benefit_summary": "身故赔偿为保证现金价值加终期红利与已缴总保费100%的较高者。",
+    "death_benefit_premium_percent": 100,
+    "has_death_benefit_payment_option": true,
+    "death_benefit_payment_summary": "可一笔过、10/20/30/40年每月分期、综合或自主传承支付。",
+    "has_beneficiary_flexible_option": true,
+    "beneficiary_option_summary": "自主传承可按受益人的指定人生事件分期支付身故赔偿。",
+    "accidental_death_benefit_percent": 100,
+    "accidental_death_benefit_summary": "第5个保单周年日前意外身故，额外赔偿已缴总保费100%，上限12.5万美元。",
+    "has_terminal_illness_benefit": false,
+    "minimum_premium_summary": null,
+    "minimum_sum_assured_summary": "最低名义金额20,000美元（2年缴，美元保单）。",
+    "highest_illustrated_irr": 4.4,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": 1.51,
+    "illustrated_break_even_year": 5,
+    "guaranteed_break_even_year": null,
+    "investment_allocation_summary": "固定收益证券25%-100%，股票类别证券0%-75%。",
+    "equity_allocation_max_percent": 75
+  },
+  "product_features": [
+    {
+      "feature_id": "bonus_lock_in",
+      "feature_name": "红利锁定选项",
+      "category": "bonus_management",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "第10个保单周年起，可每年将10%-75%非保证终期红利锁定至红利锁定户口并赚取利息。",
+      "detail_description": null,
+      "trigger_condition": "第10个保单周年日起，每个保单周年日前30日内申请",
+      "benefit_amount": null,
+      "benefit_limit": "每次10%-75%，累计不超过75%",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "bonus_lock_in",
+      "source_pages": [
+        7,
+        22
+      ],
+      "evidence_quote": "由第10個保單周年日起，您可以將部分非保證終期紅利鎖定至紅利鎖定戶口。相關金額將會賺取利息（利率由我們不時釐定）。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "bonus_unlock",
+      "feature_name": "红利解锁选项",
+      "category": "bonus_management",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "红利锁定满1年后，可每年解锁10%-100%红利锁定户口价值，转为非保证终期红利。",
+      "detail_description": null,
+      "trigger_condition": "行使红利锁定选项1年后，每个保单周年日前30日内申请",
+      "benefit_amount": null,
+      "benefit_limit": "每次10%-100%",
+      "waiting_period": "红利锁定满1年",
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "bonus_unlock",
+      "source_pages": [
+        7,
+        23
+      ],
+      "evidence_quote": "由鎖定紅利的1年起後，您可以解鎖所有或部分紅利鎖定戶口內的最新價值，將其轉為非保證終期紅利，藉此把握增長潛力。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "regular_withdrawal",
+      "feature_name": "自主入息选项",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "第5个保单周年起，可设每年或每月自动提取指示，选择定额或每年递增1%-10%的款项。",
+      "detail_description": null,
+      "trigger_condition": "第5个保单周年日起设立1项自主入息指示",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "regular_withdrawal",
+      "source_pages": [
+        7,
+        23
+      ],
+      "evidence_quote": "由第5個保單周年日起，您可以在保單生效期間設立1項自主入息指示，以每年或每月形式從保單提取款項，並委任1名自主入息收款人，於您指定的支付期間自動收取有關款項。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "policy_loan",
+      "feature_name": "保单贷款",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可借入高达保证现金价值80%的款项，保单仍维持生效，利息按年复息计算。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": "保证现金价值的80%",
+      "benefit_limit": "保证现金价值的80%",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "policy_loan",
+      "source_pages": [
+        23,
+        24
+      ],
+      "evidence_quote": "在有需要時，為使您的財務更加靈活，您可借入高達本保單之保證現金價值的80%款項作為保單貸款，而保單仍可維持生效。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "policy_split",
+      "feature_name": "开枝散叶选项",
+      "category": "legacy_planning",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "第2个保单周年起，可将名义金额、总现金价值及红利锁定户口分拆为多份保单。",
+      "detail_description": null,
+      "trigger_condition": "第2个保单周年日前30日起申请",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "policy_split",
+      "source_pages": [
+        13,
+        35
+      ],
+      "evidence_quote": "由第2個保單周年日起，您可以透過「開枝散葉選項」將保單分拆成數份。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "change_insured",
+      "feature_name": "更换受保人",
+      "category": "legacy_planning",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "由第1个保单周年起，可在现有受保人在世时无限次更换受保人。",
+      "detail_description": null,
+      "trigger_condition": "第1个保单周年起，现有受保人在世时",
+      "benefit_amount": null,
+      "benefit_limit": "无限次",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 6,
+      "compare_key": "change_insured",
+      "source_pages": [
+        10,
+        13
+      ],
+      "evidence_quote": "您可以由第1個保單周年起，並在現有受保人在世時，無限次更換受保人。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "second_insured",
+      "feature_name": "后备受保人",
+      "category": "legacy_planning",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可委任后备受保人，若现有受保人不幸身故，后备受保人可成为新受保人，让财富无缝传承。",
+      "detail_description": null,
+      "trigger_condition": "现有受保人身故",
+      "benefit_amount": null,
+      "benefit_limit": "1名",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 7,
+      "compare_key": "second_insured",
+      "source_pages": [
+        10
+      ],
+      "evidence_quote": "您可在現有受保人在世時，選擇您的家人作為保單的後備受保人，確保您的財富能夠一直傳承下去。假如現有受保人不幸身故，後備受保人可成為新的受保人，讓您的財產無間傳承。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "second_policyholder",
+      "feature_name": "后续持有人",
+      "category": "legacy_planning",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可委任家人为后续持有人，保单持有人身故后由其成为新持有人并接管保单，避免遗产承办手续。",
+      "detail_description": null,
+      "trigger_condition": "保单持有人身故",
+      "benefit_amount": null,
+      "benefit_limit": "1名",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 8,
+      "compare_key": "second_policyholder",
+      "source_pages": [
+        10
+      ],
+      "evidence_quote": "保單一旦生效，您作為保單持有人，即可選擇家人為保單的後續持有人。假如您不幸身故，後續持有人將會成為新的保單持有人並接管保單，確保保單妥善延續，避免冗長的遺產承辦手續。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "policy_trustee",
+      "feature_name": "保单暂托人选项",
+      "category": "legacy_planning",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "若委任未成年子女为后续持有人，可委任1名保单暂托人，按指定有限权利暂时接管保单至子女成年。",
+      "detail_description": null,
+      "trigger_condition": "保单持有人身故或失去行为能力，而后续持有人/指定持有人未满18岁",
+      "benefit_amount": null,
+      "benefit_limit": "1名保单暂托人",
+      "waiting_period": null,
+      "age_limit": "子女达到指定日期、年龄或人生事件",
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 9,
+      "compare_key": "policy_trustee",
+      "source_pages": [
+        11
+      ],
+      "evidence_quote": "我們的「保單暫託人選項」可讓您委任1名保單暫託人，按您所指定的有限保單權利暫時接管保單。此舉可保障保單安全，直到子女足夠成熟並達到您指定的日期、年齡或人生事件，才接管您的資產。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "health_impairment_option",
+      "feature_name": "无行为能力选项",
+      "category": "special_option",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "受保人因受保疾病失去行为能力时，可选择支付指定比例退保价值，或转让保单权益予指定家人。",
+      "detail_description": null,
+      "trigger_condition": "受保人患上计划涵盖的受保疾病，导致精神或身体上无行为能力且无法管理保单",
+      "benefit_amount": "指定百分比的退保价值",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受保人",
+      "affects_cash_value": true,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": "选择保障支付后计划可能终止",
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 10,
+      "compare_key": "health_impairment_option",
+      "source_pages": [
+        11
+      ],
+      "evidence_quote": "假如您在保單生效期間不幸患上計劃涵蓋的任何受保疾病而導致在精神或身體上無行為能力，並因此無法管理保單，計劃的「無行為能力選項」能讓您的家人繼續支持您的生活與財務健康。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "death_benefit_payment_option",
+      "feature_name": "身故赔偿支付选择",
+      "category": "legacy_planning",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可自订一笔过、10/20/30/40年每月分期或综合方式支付身故赔偿，亦可按受益人生涯事件以自主传承支付。",
+      "detail_description": null,
+      "trigger_condition": "受保人身故",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "受益人",
+      "affects_cash_value": null,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 11,
+      "compare_key": "death_benefit_payment_option",
+      "source_pages": [
+        15,
+        16
+      ],
+      "evidence_quote": "您可自訂身故賠償款項的支付形式：一筆過支付、每月分期，或綜合2種形式，盡享靈活彈性。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "accidental_death_benefit",
+      "feature_name": "延伸意外身故保障",
+      "category": "life_protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "第5个保单周年日前意外身故，除身故赔偿外额外支付已缴总保费100%，上限12.5万美元。",
+      "detail_description": null,
+      "trigger_condition": "受保人于意外起90日内身故，且意外于第5个保单周年日前发生",
+      "benefit_amount": "到期及已缴总保费的100%",
+      "benefit_limit": "125,000美元",
+      "waiting_period": null,
+      "age_limit": "第5个保单周年日前",
+      "applicable_to": "受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 12,
+      "compare_key": "accidental_death_benefit",
+      "source_pages": [
+        17,
+        36
+      ],
+      "evidence_quote": "「延伸意外身故保障」的賠償金額相等於到期及已繳總保費的100%。保障的賠償上限為125,000美元，以同一受保人名下所有生效的保單計算，不論該等保單於何地簽發。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "policyholder_accidental_death_benefit",
+      "feature_name": "投保人意外身故保障",
+      "category": "life_protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "保单持有人于保费供款年期结束前意外身故，一笔过支付计划余下到期保费，上限12.5万美元。",
+      "detail_description": "赔偿金额存入保单的保费储蓄户口，作为缴付未来保费之用；如需要亦可从保费储蓄户口提取。",
+      "trigger_condition": "保单持有人于意外起90日内身故，且意外于保费供款年期结束前发生",
+      "benefit_amount": "计划余下的到期保费",
+      "benefit_limit": "125,000美元",
+      "waiting_period": null,
+      "age_limit": "保费供款年期结束前",
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 13,
+      "compare_key": "policyholder_accidental_death_benefit",
+      "source_pages": [
+        17,
+        36
+      ],
+      "evidence_quote": "假如保單持有人於意外發生起90日內因該意外身故，我們將支付此保障。該意外必須於保費供款年期結束前發生。此保障金額相等於保單持有人意外身故後的誠譽財富保險計劃所餘下之到期保費。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "simplified_underwriting",
+      "feature_name": "投保毋须身体检查",
+      "category": "underwriting",
+      "feature_type": "application_rule",
+      "availability": true,
+      "short_description": "投保诚誉财富保险计划时，毋须提供任何健康资料。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "保单持有人及受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 14,
+      "compare_key": "simplified_underwriting",
+      "source_pages": [
+        17
+      ],
+      "evidence_quote": "當投保誠譽財富保險計劃時，您毋須提供任何健康資料。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    }
+  ],
+  "feature_tags": [
+    "bonus_lock_in",
+    "bonus_unlock",
+    "regular_withdrawal",
+    "policy_loan",
+    "policy_split",
+    "change_insured",
+    "second_insured",
+    "second_policyholder",
+    "policy_trustee",
+    "health_impairment_option",
+    "death_benefit_payment_option",
+    "accidental_death_benefit",
+    "policyholder_accidental_death_benefit",
+    "simplified_underwriting"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": true,
+    "has_regular_withdrawal": true,
+    "has_policy_loan": true,
+    "supports_currency_switch": false,
+    "supports_policy_split": true,
+    "supports_change_insured": true,
+    "supports_second_insured": true,
+    "supports_second_policyholder": true,
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "pru-prime-horizon.pdf",
+    "source_pdf_path": "pdfs/pru-prime-horizon.pdf",
+    "source_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/phor-product-brochure.pdf",
+    "source_page_url": "https://www.prudential.com.hk/tc/products/save/savings/prime-horizon-insurance-plan/",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "cd4f280d5bb3db67d8e1c50a2e42d3219d31f293991d34aac75ef161b13c04a5",
+    "page_count": 44,
+    "text_length": 19323,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "compare_profile.has_guaranteed_cash_value": {
+        "source": "local_pdf",
+        "pages": [
+          20
+        ],
+        "quote": "退保價值，相等於：保證現金價值；加任何終期紅利；加紅利鎖定戶口內的任何款項（如適用）；減去任何未繳付之保費和未償還之貸款及利息。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          20
+        ],
+        "quote": "此為一次性非保證紅利。我們將由第2個保單周年日起公佈您的計劃下之紅利。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.highest_illustrated_irr": {
+        "source": "local_pdf",
+        "pages": [
+          19
+        ],
+        "quote": "第10個保單周年日的預期（非保證）總內部回報率 = 4.4%",
+        "confidence": "medium",
+        "note": "brochure-calculated",
+        "method": "agent_read"
+      },
+      "compare_profile.highest_illustrated_return_multiple": {
+        "source": "local_pdf",
+        "pages": [
+          19
+        ],
+        "quote": "151% 已繳總保費",
+        "confidence": "medium",
+        "note": "brochure-calculated",
+        "method": "agent_read"
+      },
+      "compare_profile.illustrated_break_even_year": {
+        "source": "local_pdf",
+        "pages": [
+          19
+        ],
+        "quote": "第5個保單周年日回本（繳付2年保費）",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.bonus_lock_in_start_year": {
+        "source": "local_pdf",
+        "pages": [
+          22
+        ],
+        "quote": "由第10個保單周年日起，您可於每個保單周年日前30日內申請行使紅利鎖定選項，而每個保單年度可申請行使此選項1次。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.bonus_lock_in_percent_range": {
+        "source": "local_pdf",
+        "pages": [
+          22
+        ],
+        "quote": "每次鎖定的百分比不可少於10%（受限於我們釐定的最低金額）或多於75%。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.has_bonus_unlock": {
+        "source": "local_pdf",
+        "pages": [
+          23
+        ],
+        "quote": "由行使紅利鎖定選項1年起後，您可於每個保單周年日前30日內申請行使紅利解鎖選項，而每個保單年度可申請行使此選項1次。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.regular_withdrawal_summary": {
+        "source": "local_pdf",
+        "pages": [
+          23
+        ],
+        "quote": "由第5個保單周年日起，您可以在保單生效期間設立1項自主入息指示，以每年或每月形式從保單提取款項",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.has_policy_loan": {
+        "source": "local_pdf",
+        "pages": [
+          24
+        ],
+        "quote": "在有需要時，為使您的財務更加靈活，您可借入高達本保單之保證現金價值的80%款項作為保單貸款，而保單仍可維持生效。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.policy_loan_max_percent": {
+        "source": "local_pdf",
+        "pages": [
+          24
+        ],
+        "quote": "您可借入高達本保單之保證現金價值的80%款項作為保單貸款",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.has_partial_withdrawal": {
+        "source": "local_pdf",
+        "pages": [
+          24
+        ],
+        "quote": "您可以選擇透過提取紅利鎖定戶口的款項及/或部分退保以提取保單價值。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.policy_split_start_year": {
+        "source": "local_pdf",
+        "pages": [
+          35
+        ],
+        "quote": "由第2個保單周年日前30日起，您可將您的名義金額、相應的總現金價值及紅利鎖定戶口內的款項（如適用），按您指定的比例轉移至1份或多份分拆保單",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.supports_change_insured": {
+        "source": "local_pdf",
+        "pages": [
+          13
+        ],
+        "quote": "您可以由第1個保單周年起，並在現有受保人在世時，無限次更換受保人。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.supports_second_insured": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "您可在現有受保人在世時，選擇您的家人作為保單的後備受保人，確保您的財富能夠一直傳承下去。假如現有受保人不幸身故，後備受保人可成為新的受保人，讓您的財產無間傳承。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.supports_second_policyholder": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "保單一旦生效，您作為保單持有人，即可選擇家人為保單的後續持有人。假如您不幸身故，後續持有人將會成為新的保單持有人並接管保單，確保保單妥善延續，避免冗長的遺產承辦手續。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.death_benefit_premium_percent": {
+        "source": "local_pdf",
+        "pages": [
+          15
+        ],
+        "quote": "此身故賠償至少相等於到期及已繳總保費的100%，惟需扣除任何未償還之貸款及利息。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.has_death_benefit_payment_option": {
+        "source": "local_pdf",
+        "pages": [
+          15
+        ],
+        "quote": "您可自訂身故賠償款項的支付形式：一筆過支付、每月分期，或綜合2種形式，盡享靈活彈性。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.accidental_death_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          17
+        ],
+        "quote": "「延伸意外身故保障」的賠償金額相等於到期及已繳總保費的100%。保障的賠償上限為125,000美元",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.equity_allocation_max_percent": {
+        "source": "local_pdf",
+        "pages": [
+          39
+        ],
+        "quote": "股票類別證券 0% – 75%",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.entry_age_summary": {
+        "source": "local_pdf",
+        "pages": [
+          20
+        ],
+        "quote": "1至80歲",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.minimum_sum_assured_summary": {
+        "source": "local_pdf",
+        "pages": [
+          20
+        ],
+        "quote": "最低名義金額 20,000",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T12:44:43Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]",
+    "note": "PDF 文本层大量图文排版导致抽取稀疏，已按 2.2 倍渲染逐页核对原文；IRR 4.4% 与回报倍数 151% 为手册案例演算值，已标注 brochure-calculated；回本年取自手册明示「第5个保单周年日回本」。"
+  },
+  "display_features": [
+    {
+      "title": "2年缴费快速回本",
+      "summary": "只需缴付2年保费，预期第5个保单周年日回本，长期财富增值潜力较高。",
+      "category": "savings",
+      "priority": 1,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.illustrated_break_even_year",
+        "compare_profile.premium_terms"
+      ]
+    },
+    {
+      "title": "保证+终期红利",
+      "summary": "提供保证现金价值及非保证终期红利，总现金价值随保单年度增长。",
+      "category": "savings",
+      "priority": 2,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.has_guaranteed_cash_value",
+        "compare_profile.has_non_guaranteed_bonus"
+      ]
+    },
+    {
+      "title": "红利锁定与解锁",
+      "summary": "第10年起可锁定10%-75%终期红利，锁定满1年后可解锁把握市场机遇。",
+      "category": "flexibility",
+      "priority": 3,
+      "source_tags": [
+        "bonus_lock_in",
+        "bonus_unlock"
+      ],
+      "source_paths": [
+        "compare_profile.has_bonus_lock_in",
+        "compare_profile.has_bonus_unlock"
+      ]
+    },
+    {
+      "title": "自主入息现金流",
+      "summary": "第5个保单周年起可设每年或每月自动提取，支援生活费、学费或旅游储备。",
+      "category": "savings",
+      "priority": 4,
+      "source_tags": [
+        "regular_withdrawal"
+      ],
+      "source_paths": [
+        "compare_profile.has_regular_withdrawal"
+      ]
+    },
+    {
+      "title": "全面传承工具",
+      "summary": "支持无限次更换受保人、后备受保人、保单暂托人及开枝散叶分拆保单。",
+      "category": "flexibility",
+      "priority": 5,
+      "source_tags": [
+        "change_insured",
+        "second_insured",
+        "second_policyholder",
+        "policy_trustee",
+        "policy_split"
+      ],
+      "source_paths": [
+        "compare_profile.supports_change_insured",
+        "compare_profile.supports_second_insured",
+        "compare_profile.supports_second_policyholder",
+        "compare_profile.supports_policy_split"
+      ]
+    },
+    {
+      "title": "灵活身故赔偿支付",
+      "summary": "可一笔过、10/20/30/40年每月分期、综合或按受益人生涯事件支付。",
+      "category": "flexibility",
+      "priority": 6,
+      "source_tags": [
+        "death_benefit_payment_option"
+      ],
+      "source_paths": [
+        "compare_profile.has_death_benefit_payment_option"
+      ]
+    },
+    {
+      "title": "意外身故延伸保障",
+      "summary": "第5个保单周年日前意外身故，额外赔偿已缴总保费100%，上限12.5万美元。",
+      "category": "protection",
+      "priority": 7,
+      "source_tags": [
+        "accidental_death_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.accidental_death_benefit_percent"
+      ]
+    }
+  ]
+}

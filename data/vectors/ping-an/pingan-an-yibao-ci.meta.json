@@ -1,0 +1,22 @@
+{
+  "product_name_zh": "平安附加安医保重大疾病保险",
+  "product_name_zh_tw": "平安附加安醫保重大疾病保險",
+  "product_name_en": "Ping An Additional Anyibao Critical Illness Insurance",
+  "category": "critical_illness",
+  "subcategory": "critical_illness",
+  "summary_zh": "平安附加安医保重大疾病保险为一年期附加重疾险，覆盖120种重大疾病，按基本保险金额100%一次给付，支持家庭保单投保。",
+  "summary_en": "Ping An Additional Anyibao is a one-year critical illness rider covering 120 major illnesses, paying 100% of the sum assured once, with family policy application available.",
+  "tags": [
+    "重疾险",
+    "附加险",
+    "一年期",
+    "家庭保单",
+    "不保证续保"
+  ],
+  "region": "Mainland China",
+  "policy_currency": [
+    "CNY"
+  ],
+  "brochure_filename": "pingan-an-yibao-ci.pdf",
+  "summary_zh_tw": "平安附加安醫保重大疾病保險為一年期附加重疾險，覆蓋120種重大疾病，按基本保險金額100%一次給付，支持家庭保單投保。"
+}

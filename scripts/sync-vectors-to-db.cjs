@@ -6,6 +6,10 @@
 // be a related-product row referenced by comparisons), and any vector
 // without a matching DB product is INSERTED.
 //
+// 用途：
+//   - 全量对账/补行
+//   - 重抽已有产品后的入库（保留原有 isPublished / dataStatus）
+//
 //   - Dry-run (default): print the plan, do nothing.
 //   - Apply:  node scripts/sync-vectors-to-db.cjs --apply
 //
@@ -16,7 +20,19 @@ const path = require("node:path");
 const Database = require("better-sqlite3");
 
 const vectorsDir = "data/vectors";
-const dbPath = process.env.DATABASE_PATH || "dev.db";
+
+function resolveDbPath() {
+  if (process.env.DATABASE_PATH) return process.env.DATABASE_PATH;
+  const candidates = [
+    path.join(process.cwd(), "prisma", "dev.db"),
+    path.join(process.cwd(), "dev.db"),
+    path.join(process.cwd(), "..", "prisma", "dev.db"),
+  ];
+  for (const c of candidates) if (fs.existsSync(c)) return c;
+  throw new Error("找不到 SQLite 数据库（prisma/dev.db）。请先 npx prisma db push。");
+}
+
+const dbPath = resolveDbPath();
 const apply = process.argv.includes("--apply");
 
 const db = new Database(dbPath);
@@ -71,7 +87,7 @@ function deriveCategoryEnum(vCat) {
 
 function displayNameForLocale(base, locale) {
   if (locale === "zh-CN" && base.product_name_zh_cn) return base.product_name_zh_cn;
-  if (locale === "zh-TW" && base.product_name_zh_tw) return base.product_name_zh_tw;
+  if (locale === "zh-TW" && base.product_name_zh_hk) return base.product_name_zh_hk;
   if (locale === "en" && base.product_name_en) return base.product_name_en;
   return base.product_name || base.slug;
 }
@@ -82,10 +98,12 @@ const insertCompany = db.prepare(
   "insert into companies (id, slug, name, displayName, region, country, createdAt, updatedAt) values (?, ?, ?, ?, ?, ?, ?, ?)"
 );
 const insertProduct = db.prepare(
-  "insert into products (id, companyId, slug, name, displayName, category, region, country, isPublished, dataStatus, sourceStatus, createdAt, updatedAt) values (?, ?, ?, ?, ?, ?, ?, ?, 1, 'verified', 'vector_sync', ?, ?)"
+  "insert into products (id, companyId, slug, name, displayName, category, region, country, isPublished, dataStatus, sourceStatus, createdAt, updatedAt) values (?, ?, ?, ?, ?, ?, ?, ?, 1, 'manual_verified', 'vector_sync', ?, ?)"
 );
+// 重抽已有产品时只更新向量能决定的字段；isPublished / dataStatus 保留原值，
+// 避免把已发布产品降级，或把 candidate 误改成别的状态。
 const updateProductFromVector = db.prepare(
-  "update products set companyId = ?, name = ?, displayName = ?, category = ?, region = ?, country = ?, isPublished = 1, dataStatus = 'verified', sourceStatus = 'vector_sync', updatedAt = ? where id = ?"
+  "update products set companyId = ?, name = ?, displayName = ?, category = ?, region = ?, country = ?, sourceStatus = 'vector_sync', updatedAt = ? where id = ?"
 );
 
 function cuid() {
@@ -127,7 +145,7 @@ const tx = db.transaction(() => {
         failed.push({ companySlug, slug, reason: "unknown category " + vCat });
         continue;
       }
-      const name = base.product_name || slug;
+      const name = base.product_name_zh_cn || base.product_name || slug;
       const displayName = name;
 
       seenVectorSlugs.add(slug);

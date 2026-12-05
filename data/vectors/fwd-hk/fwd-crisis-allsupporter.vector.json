@@ -1,0 +1,1144 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "fwd-crisis-allsupporter",
+    "slug": "fwd-crisis-allsupporter",
+    "product_name": "危疾全应援保险计划系列",
+    "product_name_en": "Crisis AllSupporter Insurance Plan Series",
+    "company_slug": "fwd-hk",
+    "company_name": "富卫香港",
+    "region": "Hong Kong",
+    "category": "critical_illness",
+    "category_zh": "重疾险",
+    "subcategory": "critical_illness",
+    "policy_currency": [
+      "USD"
+    ],
+    "policy_term": "至100岁",
+    "premium_term": [
+      "5年",
+      "10年",
+      "15年",
+      "20年",
+      "25年",
+      "30年"
+    ],
+    "entry_age": "投保年龄1至70岁，视保费供款年期而定。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/fwd-crisis-allsupporter.pdf",
+    "source_pdf_filename": "fwd-crisis-allsupporter.pdf",
+    "is_hot_discussed": false,
+    "market_attention": null,
+    "product_name_zh_cn": "危疾全应援保险计划系列",
+    "product_name_zh_hk": "危疾全應援保險計劃系列",
+    "display_name": "危疾全应援保险计划系列"
+  },
+  "core": {
+    "critical_illness_core": {
+      "major_illness_count": 62,
+      "early_stage_illness_count": 86,
+      "moderate_illness_count": null,
+      "child_illness_count": 28,
+      "has_multiple_claims": true,
+      "has_cancer_multiple_claims": true,
+      "has_heart_stroke_multiple_claims": true,
+      "has_icu_benefit": true,
+      "covered_illness_total": 148
+    },
+    "savings_core": null
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "特别红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": true,
+      "has_partial_withdrawal": true,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "信贷风险：须承受富卫无法履行保单财务责任的违约风险。",
+        "流动性风险：提早退保可取回金额可能大幅低于已缴保费。",
+        "外币汇率及货币风险：保单货币与本地货币不同时须承受汇率波动。",
+        "通胀风险：实际保单权益可能不足以应付未来保障需要。",
+        "不保证权益：归原红利及特别红利为非保证，可能为零。",
+        "保费调整：保费并非保证，富卫保留不时调整保费的权利。",
+        "理赔限制：须符合各权益定义、等候期及不保事项。"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "critical_illness",
+    "product_type": "critical_illness",
+    "company_slug": "fwd-hk",
+    "product_slug": "fwd-crisis-allsupporter",
+    "policy_term": "至100岁",
+    "premium_terms": [
+      "5年",
+      "10年",
+      "15年",
+      "20年",
+      "25年",
+      "30年"
+    ],
+    "entry_age_summary": "投保年龄1至70岁，视保费供款年期而定。",
+    "currencies": [
+      "USD"
+    ],
+    "minimum_sum_assured_summary": "最低原有投保额15,000美元（每保单计），最高150万美元。",
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "特别红利"
+    ],
+    "bonus_type_summary": "派发非保证特别红利，最少每年检讨一次。",
+    "has_partial_withdrawal": true,
+    "partial_withdrawal_summary": "可办理部分退保提取保单价值，非保证特别红利按比例调整。",
+    "has_regular_withdrawal": false,
+    "has_policy_loan": true,
+    "policy_loan_summary": "保单有可作贷款的现金价值时，可自动以贷款形式垫缴保费。",
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "covered_illness_total": 148,
+    "major_illness_count": 62,
+    "early_stage_illness_count": 86,
+    "moderate_illness_count": null,
+    "child_illness_count": 28,
+    "major_illness_payout_percent": 100,
+    "major_illness_payout_summary": "危疾权益按现有投保额100%赔付，另加特别红利（如有）。",
+    "early_stage_payout_percent": 20,
+    "early_stage_payout_summary": "特别疾病权益预支20%；严重高血压及静脉曲张手术10%，第二级儿童疾病5%。",
+    "early_stage_special_payout_percent": 10,
+    "early_stage_special_payout_summary": "严重高血压、须手术静脉曲张及第一级儿童特别疾病预支10%。",
+    "child_illness_payout_percent": 10,
+    "child_illness_payout_summary": "第一级儿童特别疾病预支10%（上限12,500美元），第二级5%（上限6,250美元）。",
+    "max_total_claim_percent": 1390,
+    "max_claim_count_summary": "危疾权益100%加多重权益额外1290%，合计最高1390%。",
+    "has_multiple_claims": true,
+    "multiple_claim_interval_years": 1,
+    "multiple_claim_waiting_period_summary": "后续索偿须与上次确诊相隔最少1年；持续或复发癌症须相隔3年。",
+    "multiple_claim_survival_period_required": true,
+    "multiple_claim_survival_period_days": 14,
+    "multiple_claim_age_limit_next_birthday": 86,
+    "multiple_claim_age_limit_summary": "多重权益须于被保人86岁或之前确诊，并生存至少14天。",
+    "multiple_claim_per_claim_percent": null,
+    "multiple_claim_per_claim_summary": "第1至2次各额外120%，第3至9次各额外150%。",
+    "multiple_claim_first_two_percent": 120,
+    "multiple_claim_later_percent": 150,
+    "multiple_claim_total_extra_percent": 1290,
+    "multiple_claim_total_extra_summary": "指定危疾多重权益最多9次：首2次各120%，第3至9次各150%，共额外1290%。",
+    "multiple_claim_group_limits_summary": "九次多重权益不设疾病分组上限，癌症及心脑血管等同用1290%总额。",
+    "major_extra_after_early_max_percent": null,
+    "premium_waiver_claim_threshold_percent": 100,
+    "has_cancer_multiple_claims": true,
+    "cancer_claim_count": null,
+    "cancer_claim_max_percent": null,
+    "cancer_claim_additional_percent": null,
+    "cancer_multiple_claim_interval_years": 1,
+    "cancer_claim_summary": "癌症纳入指定危疾多重权益，可多次索偿，不设单独癌症上限。",
+    "cancer_claim_cap_summary": "癌症索偿共用9次及额外1290%总额；持续或复发癌症须相隔3年。",
+    "cancer_treatment_extra_percent": 25,
+    "cancer_treatment_extra_condition_summary": "癌症、脑退化或柏金逊症确诊后，试验性药物实报实销上限25%（每宗5万美元）。",
+    "cancer_treatment_extra_claim_count_per_cancer_claim": null,
+    "cancer_treatment_extra_claim_total_count": 1,
+    "specified_cancer_extra_percent": null,
+    "specified_cancer_extra_summary": null,
+    "persistent_cancer_cash_summary": "癌症持续治疗每年5%（挚齐全10%），最多连续5年。",
+    "persistent_cancer_cash_monthly_percent": null,
+    "persistent_cancer_cash_annual_percent": 5,
+    "persistent_cancer_cash_annual_upgraded_percent": 10,
+    "immediate_cancer_cash_monthly_percent": null,
+    "immediate_cancer_cash_total_percent": null,
+    "terminal_cancer_treatment_summary": null,
+    "terminal_cancer_treatment_cap_percent": null,
+    "overseas_cancer_treatment_daily_percent": null,
+    "infertility_treatment_percent": 10,
+    "has_heart_stroke_multiple_claims": true,
+    "heart_stroke_claim_summary": "急性心肌梗塞及中风纳入多重权益，共用9次/1290%总额。",
+    "heart_stroke_claim_count_total": null,
+    "heart_stroke_claim_max_percent": null,
+    "heart_stroke_claim_additional_percent": null,
+    "heart_stroke_new_event_required": true,
+    "heart_stroke_new_event_summary": "后续心梗或中风须为新事件，并与上次确诊相隔最少1年。",
+    "heart_stroke_cash_summary": "急性心肌梗塞或中风每月1%，最多6个月（挚齐全12个月）。",
+    "heart_stroke_cash_monthly_percent": 1,
+    "stroke_rehab_cash_monthly_percent": null,
+    "has_icu_benefit": true,
+    "icu_benefit_summary": "因危疾入住ICU连续3天并使用侵入性维生支持，预支20%，每宗上限5万美元。",
+    "icu_benefit_percent": 20,
+    "icu_benefit_overseas_percent": null,
+    "icu_benefit_overseas_summary": null,
+    "icu_benefit_level1_percent": 50,
+    "icu_benefit_level2_percent": 100,
+    "life_guardian_benefit_summary": "生活守护：1项指定状况额外50%，2项或以上额外100%（所需全25%/50%）。",
+    "upgrade_benefit_percent": 75,
+    "upgrade_benefit_summary": "首15个保单年度内危疾或身故，投保年龄35岁或以下额外75%，以上60%。",
+    "upgrade_benefit_older_percent": 60,
+    "extra_benefit_percent": 75,
+    "extra_benefit_summary": "额外保障权益最高75%（所需全35%）。",
+    "extra_three_disease_benefit_percent": null,
+    "extra_three_disease_benefit_summary": null,
+    "triple_ci_guard_payout_percent": null,
+    "triple_ci_guard_summary": null,
+    "three_disease_extra_medical_cap_percent": null,
+    "major_medical_care_percent": 20,
+    "major_medical_care_summary": "重大医疗护理权益：ICU连续3天并使用侵入性维生支持，预支20%。",
+    "extended_major_medical_care_percent": 50,
+    "organ_function_claim_max_percent": null,
+    "other_disease_claim_max_percent": null,
+    "neurodegenerative_claim_max_percent": null,
+    "neurodegenerative_annuity_summary": "乐龄无忧：脑退化或柏金逊症每年6%终身年金，确诊1年后开始。",
+    "neurodegenerative_annuity_annual_percent": 6,
+    "neurodegenerative_annuity_start_after_years": 1,
+    "dementia_annuity_annual_percent": null,
+    "parent_child_guard_percent": 30,
+    "family_guard_parent_percent": 25,
+    "family_guard_summary": "家添守护：子女危疾30%（上限5万美元）、儿童疾病10%/5%，父母危疾25%。",
+    "benefit_restoration_percent": 100,
+    "benefit_restoration_summary": "特别疾病等预支赔偿后，其后危疾或身故赔偿可100%还原已预支金额。",
+    "daily_care_cash_percent": 0.1,
+    "daily_care_cash_daily_cap_usd": 125,
+    "daily_care_cash_max_days": 60,
+    "daily_care_cash_summary": "住院3天以上并接受手术，每日0.1%原有投保额（上限125美元），最多60天。",
+    "early_stage_premium_waiver": false,
+    "major_claim_premium_waiver": true,
+    "family_premium_waiver_summary": "可选父母/配偶身故保费豁免附约，生效2年后身故豁免余下保费。",
+    "post_claim_status_summary": "特别疾病等赔偿扣减现有投保额；总赔偿达100%后豁免余下保费。",
+    "survival_period_summary": "多重权益索偿须自确诊日起生存至少14天，持续癌症除外。",
+    "healthcare_service_summary": "臻一尊贵优才、养和跨境癌症管理、第二医疗意见及家庭关怀服务。",
+    "has_death_benefit": true,
+    "death_benefit_percent": 100,
+    "death_benefit_summary": "身故权益按现有投保额100%赔付，另加特别红利（如有）。",
+    "investment_allocation_summary": "固定收益类证券30%-100%，增长型资产0%-70%。",
+    "equity_allocation_max_percent": 70,
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": null,
+    "illustrated_break_even_year": null,
+    "guaranteed_break_even_year": null,
+    "risk_summary": [
+      "信贷风险：须承受富卫无法履行保单财务责任的违约风险。",
+      "流动性风险：提早退保可取回金额可能大幅低于已缴保费。",
+      "外币汇率及货币风险：保单货币与本地货币不同时须承受汇率波动。",
+      "通胀风险：实际保单权益可能不足以应付未来保障需要。",
+      "不保证权益：归原红利及特别红利为非保证，可能为零。",
+      "保费调整：保费并非保证，富卫保留不时调整保费的权利。",
+      "理赔限制：须符合各权益定义、等候期及不保事项。"
+    ]
+  },
+  "product_features": [
+    {
+      "feature_id": "multiple_claims",
+      "feature_name": "指定危疾多重权益",
+      "category": "protection",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "癌症、急性心肌梗塞、中风、脑退化、肾衰竭或柏金逊症可多次索偿，最多9次共额外1290%。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "须于86岁或之前确诊",
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 1,
+      "compare_key": "has_multiple_claims",
+      "source_pages": [
+        6,
+        11,
+        16
+      ],
+      "evidence_quote": "指定危疾之多重權益可支付高達 9 次，總額可達額外原有投保額 1290%。"
+    },
+    {
+      "feature_id": "persistent_cancer_cash",
+      "feature_name": "癌症持续现金权益",
+      "category": "protection",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "癌症确诊1年后仍接受积极治疗或晚期护理，每年支付5%（挚齐全10%），最多5年。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 2,
+      "compare_key": "persistent_cancer_cash",
+      "source_pages": [
+        7,
+        12
+      ],
+      "evidence_quote": "當癌症獲得危疾權益或指定危疾之多重權益賠償，而被保人於該已獲賠償癌症的診斷日期 1 年後，仍就同一癌症接受積極治療或晚期護理，更周全將每年支付原有投保額 5%（摯齊全為 10%），為期最長連續 5 年。"
+    },
+    {
+      "feature_id": "heart_stroke_cash",
+      "feature_name": "急性心肌梗塞或中风现金权益",
+      "category": "protection",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "急性心肌梗塞或中风获赔后，每月支付1%，最多6个月（挚齐全12个月）。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 3,
+      "compare_key": "heart_stroke_cash",
+      "source_pages": [
+        7,
+        12
+      ],
+      "evidence_quote": "對於急性心肌梗塞或中風的情況，若危疾權益或指定危疾之多重權益已經支付或應予支付，更周全將每月支付原有投保額 1% 之急性心肌梗塞或中風之 3 大疾病現金權益，為期最長連續 6 個月（摯齊全為期最長連續 12 個月）。"
+    },
+    {
+      "feature_id": "icu_benefit",
+      "feature_name": "重大医疗护理权益",
+      "category": "protection",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "因危疾入住深切治疗部连续3天并使用侵入性维生支持，预支20%，每宗上限5万美元。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 4,
+      "compare_key": "icu_benefit",
+      "source_pages": [
+        6,
+        11,
+        16
+      ],
+      "evidence_quote": "若被保人因醫療需要而須入住深切治療部連續 3 天或以上並須使用侵入性維生支持，富衛將支付重大醫療護理權益。"
+    },
+    {
+      "feature_id": "life_guardian",
+      "feature_name": "生活守护权益",
+      "category": "protection",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "同一病症于120日内入住ICU连续3天并符合指定状况，额外赔付50%或100%。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 5,
+      "compare_key": "life_guardian_benefit",
+      "source_pages": [
+        6,
+        12
+      ],
+      "evidence_quote": "若被保人於相同之 120 日期間內因同一病症或損傷入住深切治療部達連續 3 天或以上並須使用侵入性維生支持及引致指定狀況 1 項或以上"
+    },
+    {
+      "feature_id": "upgrade_benefit",
+      "feature_name": "首15年额外保障",
+      "category": "protection",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "首15个保单年度内确诊危疾或身故，额外赔付最高75%（所需全35%）。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 6,
+      "compare_key": "upgrade_benefit",
+      "source_pages": [
+        3,
+        11
+      ],
+      "evidence_quote": "如果被保人於首 15 個保單年度內不幸 (i) 確認患上任何受保危疾或去世，更周全及摯齊全會作出額外高達原有投保額 75% 之賠償（所需全為 35%）"
+    },
+    {
+      "feature_id": "benefit_restoration",
+      "feature_name": "保障复原权益",
+      "category": "protection",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "特别疾病等预支赔偿后，其后危疾或身故赔偿可100%还原已预支金额。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "须于86岁前支付危疾或身故权益",
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 7,
+      "compare_key": "benefit_restoration",
+      "source_pages": [
+        3,
+        12
+      ],
+      "evidence_quote": "如任何特別疾病權益、癌症及心臟早期守護權益及／或重大醫療護理權益已經支付，而隨後危疾權益或身故權益於被保人未滿 86 歲時應予支付，保障復原權益將 100% 還原過往所預支的累積保障金額。"
+    },
+    {
+      "feature_id": "family_guard",
+      "feature_name": "家添守护",
+      "category": "child_protection",
+      "feature_type": "rider",
+      "availability": true,
+      "short_description": "自选权益，为子女及父母提供危疾保障，毋须健康核保，不影响被保人保障。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "子女保障至18岁；父母保障56至85岁",
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 8,
+      "compare_key": "family_guard",
+      "source_pages": [
+        4,
+        13,
+        14
+      ],
+      "evidence_quote": "選擇家添守護（自選權益）就可為您現在甚至將來的兒女提供危疾及兒童特別疾病保障，不論有否先天性疾病，直至他們 18 歲"
+    },
+    {
+      "feature_id": "senior_care",
+      "feature_name": "乐龄无忧保障",
+      "category": "special_option",
+      "feature_type": "rider",
+      "availability": true,
+      "short_description": "自选权益，脑退化或柏金逊症每年6%终身年金，另有骨质疏松及照顾者支援。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 9,
+      "compare_key": "neurodegenerative_annuity",
+      "source_pages": [
+        5,
+        13
+      ],
+      "evidence_quote": "被保人每年可獲原有投保額 6% 的終身年金，直至保單終止。"
+    },
+    {
+      "feature_id": "infertility_treatment",
+      "feature_name": "不孕症治疗权益",
+      "category": "special_option",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "危疾获赔后因该危疾接受生育治疗，可获原有投保额10%赔偿。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "46岁前",
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 10,
+      "compare_key": "infertility_treatment",
+      "source_pages": [
+        6,
+        12,
+        16
+      ],
+      "evidence_quote": "可獲賠償相等於原有投保額 10% 之不孕症治療權益。"
+    },
+    {
+      "feature_id": "experimental_drug",
+      "feature_name": "指定危疾医疗增值权益",
+      "category": "health_service",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "挚齐全级别：癌症、脑退化或柏金逊症确诊后，试验性药物实报实销上限25%。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "86岁前",
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 11,
+      "compare_key": "cancer_treatment_extra",
+      "source_pages": [
+        7,
+        12
+      ],
+      "evidence_quote": "摯齊全將提供指定危疾之危疾醫療增值權益以實報實銷賠償該試驗性藥物合理及慣常之費用，上限為原有投保額 25%"
+    },
+    {
+      "feature_id": "extended_medical_care",
+      "feature_name": "延伸重大医疗护理权益",
+      "category": "protection",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "挚齐全级别：危疾获赔后1年内因同一危疾入住ICU连续3天，额外赔付50%。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 12,
+      "compare_key": "extended_major_medical_care",
+      "source_pages": [
+        7,
+        12
+      ],
+      "evidence_quote": "摯齊全將就該已索償危疾提供額外原有投保額 50% 之延伸重大醫療護理權益"
+    },
+    {
+      "feature_id": "daily_care_cash",
+      "feature_name": "每日护理现金权益",
+      "category": "health_service",
+      "feature_type": "benefit",
+      "availability": true,
+      "short_description": "住院连续3天以上并接受手术，每日0.1%原有投保额（上限125美元），每项伤病最多60天。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 13,
+      "compare_key": "daily_care_cash",
+      "source_pages": [
+        3,
+        12
+      ],
+      "evidence_quote": "若住院連續 3 天或以上並接受手術，每日可獲支付原有投保額的 0.1%（上限為 125 美元），就每項傷病之最高可支付上限為 60 天"
+    },
+    {
+      "feature_id": "healthcare_service",
+      "feature_name": "医疗支援服务",
+      "category": "health_service",
+      "feature_type": "value_added_service",
+      "availability": true,
+      "short_description": "提供臻一尊贵优才医护管理、养和跨境癌症管理、第二医疗意见及家庭关怀服务。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 14,
+      "compare_key": "healthcare_service",
+      "source_pages": [
+        8,
+        16
+      ],
+      "evidence_quote": "本系列讓您尊享危疾保障計劃–臻一尊貴優才醫護管理團隊（「臻一尊貴優才」）服務作為您的健康護衛"
+    },
+    {
+      "feature_id": "premium_waiver",
+      "feature_name": "父母/配偶身故保费豁免附约",
+      "category": "premium_payment",
+      "feature_type": "rider",
+      "availability": true,
+      "short_description": "自选附约，附约生效2年后父母或配偶身故，豁免基本计划及附约余下保费。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 15,
+      "compare_key": "premium_waiver",
+      "source_pages": [
+        8,
+        12,
+        17
+      ],
+      "evidence_quote": "當附約生效 2 年後，若被保兒童的父母（為保單權益人或父母後續權益人）或被保成人的配偶（為配偶權益人或配偶受益人）不幸身故，基本計劃及此附約將來的保費將可獲豁免"
+    }
+  ],
+  "feature_tags": [
+    "multiple_claims",
+    "persistent_cancer_cash",
+    "heart_stroke_cash",
+    "icu_benefit",
+    "life_guardian",
+    "upgrade_benefit",
+    "benefit_restoration",
+    "family_guard",
+    "senior_care",
+    "infertility_treatment",
+    "experimental_drug",
+    "extended_medical_care",
+    "daily_care_cash",
+    "healthcare_service",
+    "premium_waiver"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": true,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": true,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": true,
+    "has_cancer_multiple_claims": true,
+    "has_heart_stroke_multiple_claims": true,
+    "has_icu_benefit": true
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "fwd-crisis-allsupporter.pdf",
+    "source_pdf_path": "pdfs/fwd-crisis-allsupporter.pdf",
+    "source_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt5b54fd1b8ecab7b6/6afbeb34a2c08edcac706b19/FWD_Crisis_AllSupporter_TC_13Nov.pdf",
+    "source_page_url": "https://www.fwd.com.hk/zh/critical-illness/crisis-allsupporter-insurance-plan-series/",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "601b1d74bfe960e0ef4e312c2cbf68c043cf98e70cace537aa96514e6d9b3535",
+    "page_count": 23,
+    "text_length": 38670,
+    "extraction_confidence": "high",
+    "missing_fields": [
+      "irr",
+      "highest_illustrated_return_multiple",
+      "illustrated_break_even_year",
+      "guaranteed_break_even_year"
+    ],
+    "field_evidence": {
+      "compare_profile.covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "以涵蓋 62 種危疾之強大保障為基礎，並提供特定器官之原位癌或早期癌症及冠狀動脈成形術的基本保障。更周全及摯齊全則進一步擴展至涵蓋共 86 種特別疾病（當中包括 28 種為兒童而特設的疾病保障）。",
+        "confidence": "high"
+      },
+      "compare_profile.major_illness_count": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "以涵蓋 62 種危疾之強大保障為基礎",
+        "confidence": "high"
+      },
+      "compare_profile.early_stage_illness_count": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "擴展至涵蓋共 86 種特別疾病（當中包括 28 種為兒童而特設的疾病保障）",
+        "confidence": "high"
+      },
+      "compare_profile.child_illness_count": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "86 種特別疾病（當中包括 28 種為兒童而特設的疾病保障）",
+        "confidence": "high"
+      },
+      "compare_profile.has_multiple_claims": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "指定危疾之多重權益可支付高達 9 次，總額可達額外原有投保額 1290%。",
+        "confidence": "high"
+      },
+      "compare_profile.multiple_claim_total_extra_percent": {
+        "source": "local_pdf",
+        "pages": [
+          6,
+          11
+        ],
+        "quote": "第 1 及 2 次賠償分別為額外原有投保額的 120%，而第 3、4、5、6、7、8 及 9 次賠償分別為額外原有投保額的 150%。",
+        "confidence": "high"
+      },
+      "compare_profile.max_total_claim_percent": {
+        "source": "local_pdf",
+        "pages": [
+          6,
+          11
+        ],
+        "quote": "危疾權益 1,3 現有投保額的 100% + 特別紅利（如有）；指定危疾之多重權益可支付高達 9 次，總額可達額外原有投保額 1290%。",
+        "confidence": "medium",
+        "note": "derived"
+      },
+      "compare_profile.multiple_claim_survival_period_days": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "由被首次確認患上該癌症（持續癌症除外）、急性心肌梗塞或中風的日期起存活最少 14 天",
+        "confidence": "high"
+      },
+      "compare_profile.multiple_claim_interval_years": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "必須是在緊接上一次就本保單下已獲保險賠償的危疾權益或指定危疾之多重權益之首次確認診斷日期最少相隔 1 年",
+        "confidence": "high"
+      },
+      "compare_profile.multiple_claim_age_limit_next_birthday": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "被保人隨後於 86 歲或之前被首次確認診斷患上亞爾茲默氏病／不可還原之器質性腦退化疾病、腎衰竭或柏金遜症",
+        "confidence": "high"
+      },
+      "compare_profile.has_cancer_multiple_claims": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "若其後進行癌症索償的癌症為上次已獲保單賠償的持續癌症，該隨後賠償的癌症之確診日期，必須是在該先前已獲保險賠償的癌症之確診日期最少相隔 3 年且並無完全緩和，才會受到保障",
+        "confidence": "high"
+      },
+      "compare_profile.has_heart_stroke_multiple_claims": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "若在已達總和限額後，被保人隨後被診斷患上癌症、急性心肌梗塞或中風，並由被首次確認患上該癌症（持續癌症除外）、急性心肌梗塞或中風的日期起存活最少 14 天",
+        "confidence": "high"
+      },
+      "compare_profile.has_icu_benefit": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "若被保人因醫療需要而須入住深切治療部連續 3 天或以上並須使用侵入性維生支持，富衛將支付重大醫療護理權益。",
+        "confidence": "high"
+      },
+      "compare_profile.icu_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "重大醫療護理權益 1,12 預支原有投保額的 20%（每名被保人於所有本系列保單之每宗賠償上限為 50,000 美元）",
+        "confidence": "high"
+      },
+      "compare_profile.upgrade_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3,
+          11
+        ],
+        "quote": "如果被保人於首 15 個保單年度內不幸 (i) 確認患上任何受保危疾或去世，更周全及摯齊全會作出額外高達原有投保額 75% 之賠償（所需全為 35%）",
+        "confidence": "high",
+        "note": "表格排版导致PDF文本顺序错乱，引文已按第11页表格图像核对"
+      },
+      "compare_profile.upgrade_benefit_older_percent": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "35 歲以上 額外原有投保額的 60%",
+        "confidence": "high",
+        "note": "表格排版导致PDF文本顺序错乱，引文已按第11页表格图像核对"
+      },
+      "compare_profile.persistent_cancer_cash_annual_percent": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "更周全將每年支付原有投保額 5%（摯齊全為 10%），為期最長連續 5 年",
+        "confidence": "high"
+      },
+      "compare_profile.persistent_cancer_cash_annual_upgraded_percent": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "更周全將每年支付原有投保額 5%（摯齊全為 10%），為期最長連續 5 年",
+        "confidence": "high"
+      },
+      "compare_profile.heart_stroke_cash_monthly_percent": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "更周全將每月支付原有投保額 1% 之急性心肌梗塞或中風之 3 大疾病現金權益，為期最長連續 6 個月（摯齊全為期最長連續 12 個月）",
+        "confidence": "high"
+      },
+      "compare_profile.premium_waiver_claim_threshold_percent": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "如保單的危疾權益、特別疾病權益及／或重大醫療護理權益的總索償額達到原有投保額的 100%",
+        "confidence": "high"
+      },
+      "compare_profile.has_death_benefit": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "身故權益 1 現有投保額 + 特別紅利（如有）",
+        "confidence": "high"
+      },
+      "compare_profile.has_guaranteed_cash_value": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "退保價值／期滿權益 保證現金價值 + 特別紅利（如有）",
+        "confidence": "high"
+      },
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          17
+        ],
+        "quote": "由富衛發出的分紅保單設有保證權益（如保證現金價值及保證身故權益）及非保證紅利予保單持有人（「您」）包括歸原紅利、特別紅利、週年紅利、期滿紅利、非保證可支取現金及非保證年金金額。",
+        "confidence": "high"
+      },
+      "compare_profile.policy_term": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "保障年期 至緊接被保人 100 歲生日之前的一個保單週年日",
+        "confidence": "high"
+      },
+      "compare_profile.entry_age_summary": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "危疾全應援保險計劃投保年齡 1-70 1-60 1-55 1-50",
+        "confidence": "medium"
+      },
+      "compare_profile.minimum_sum_assured_summary": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "最低原有投保額 15,000 美元（每保單計） 最高原有投保額 1,500,000 美元（每被保人計）",
+        "confidence": "high"
+      },
+      "compare_profile.investment_allocation_summary": {
+        "source": "local_pdf",
+        "pages": [
+          18
+        ],
+        "quote": "固定收益類型證券 增長型資產 目標資產配置比重 （ % ） 30% - 100% 0% - 70%",
+        "confidence": "high"
+      },
+      "compare_profile.benefit_restoration_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "保障復原權益將 100% 還原過往所預支的累積保障金額",
+        "confidence": "high"
+      },
+      "compare_profile.daily_care_cash_percent": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "若住院連續 3 天或以上並接受手術，每日可獲支付原有投保額的 0.1%（上限為 125 美元），就每項傷病之最高可支付上限為 60 天",
+        "confidence": "high"
+      },
+      "compare_profile.infertility_treatment_percent": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "可獲賠償相等於原有投保額 10% 之不孕症治療權益",
+        "confidence": "high"
+      },
+      "compare_profile.neurodegenerative_annuity_annual_percent": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "被保人每年可獲原有投保額 6% 的終身年金，直至保單終止",
+        "confidence": "high"
+      },
+      "compare_profile.parent_child_guard_percent": {
+        "source": "local_pdf",
+        "pages": [
+          13
+        ],
+        "quote": "子女之家添守護（保障受保子女至 18 歲為止）危疾 每名受保子女最多可獲得一次原有投保額的 30% 的賠償",
+        "confidence": "high"
+      },
+      "compare_profile.life_guardian_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "更周全 及 摯齊全 將進一步提供高達額外原有投保額 100% （ 所需全 為 50% ） 之生活守護權益",
+        "confidence": "high"
+      },
+      "compare_profile.family_guard_parent_percent": {
+        "source": "local_pdf",
+        "pages": [
+          13
+        ],
+        "quote": "獲原有投保額的 25% （每名受保父母於所有本系列保單的每宗索償之上限為 50,000 美元）",
+        "confidence": "high"
+      },
+      "compare_profile.family_guard_summary": {
+        "source": "local_pdf",
+        "pages": [
+          13
+        ],
+        "quote": "子女之家添守護 （保障受保子女至 18 歲為止） 危疾 每名受保子女最多可獲得一次原有投保額的 30% 的賠償",
+        "confidence": "high"
+      },
+      "compare_profile.benefit_restoration_summary": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "保障復原權益將 100% 還原過往所預支的累積保障金額",
+        "confidence": "high"
+      },
+      "compare_profile.daily_care_cash_daily_cap_usd": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "若住院連續 3 天或以上並接受手術，每日可獲支付原有投保額的 0.1%（上限為 125 美元）",
+        "confidence": "high"
+      },
+      "compare_profile.daily_care_cash_max_days": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "就每項傷病之最高可支付上限為 60 天",
+        "confidence": "high"
+      },
+      "compare_profile.daily_care_cash_summary": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "若住院連續 3 天或以上並接受手術，每日可獲支付原有投保額的 0.1%（上限為 125 美元），就每項傷病之最高可支付上限為 60 天",
+        "confidence": "high"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T00:00:00Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "疾病覆盖广",
+      "summary": "覆盖148种疾病，含62种危疾及86种特别疾病（其中28种儿童疾病）。",
+      "category": "protection",
+      "priority": 1,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.covered_illness_total",
+        "compare_profile.major_illness_count",
+        "compare_profile.early_stage_illness_count"
+      ]
+    },
+    {
+      "title": "多次赔付",
+      "summary": "指定危疾最多赔付9次，合计额外1290%原有投保额。",
+      "category": "protection",
+      "priority": 2,
+      "source_tags": [
+        "multiple_claims"
+      ],
+      "source_paths": [
+        "compare_profile.has_multiple_claims",
+        "compare_profile.multiple_claim_total_extra_percent"
+      ]
+    },
+    {
+      "title": "癌症及心脑血管持续支援",
+      "summary": "癌症持续治疗每年5%至10%，心梗或中风每月1%，提供长期现金流。",
+      "category": "protection",
+      "priority": 3,
+      "source_tags": [
+        "persistent_cancer_cash",
+        "heart_stroke_cash"
+      ],
+      "source_paths": [
+        "compare_profile.persistent_cancer_cash_annual_percent",
+        "compare_profile.heart_stroke_cash_monthly_percent"
+      ]
+    },
+    {
+      "title": "ICU与未知疾病保障",
+      "summary": "入住ICU连续3天并使用侵入性维生支持，可获20%预支及额外生活守护赔偿。",
+      "category": "protection",
+      "priority": 4,
+      "source_tags": [
+        "icu_benefit",
+        "life_guardian"
+      ],
+      "source_paths": [
+        "compare_profile.has_icu_benefit",
+        "compare_profile.icu_benefit_percent"
+      ]
+    },
+    {
+      "title": "首15年额外保障",
+      "summary": "首15个保单年度内危疾或身故，额外赔付最高75%（所需全35%）。",
+      "category": "protection",
+      "priority": 5,
+      "source_tags": [
+        "upgrade_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.upgrade_benefit_percent",
+        "compare_profile.extra_benefit_percent"
+      ]
+    },
+    {
+      "title": "家庭守护",
+      "summary": "自选家添守护，为子女及父母提供危疾保障，毋须健康核保。",
+      "category": "protection",
+      "priority": 6,
+      "source_tags": [
+        "family_guard"
+      ],
+      "source_paths": [
+        "compare_profile.family_guard_summary"
+      ]
+    },
+    {
+      "title": "乐龄与医疗支援",
+      "summary": "自选乐龄无忧年金，并享臻一尊贵优才及养和跨境癌症管理等服务。",
+      "category": "medical_service",
+      "priority": 7,
+      "source_tags": [
+        "senior_care",
+        "healthcare_service"
+      ],
+      "source_paths": [
+        "compare_profile.neurodegenerative_annuity_annual_percent",
+        "compare_profile.healthcare_service_summary"
+      ]
+    }
+  ]
+}

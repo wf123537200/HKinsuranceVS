@@ -16,9 +16,8 @@ import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
 import { locales, type Locale } from "../i18n/config";
 import { compareIndexable, localizedUrl } from "../lib/seo";
-import { getAllProductVectors } from "../lib/product-vector-registry";
+import { getIndexableProductVectors } from "../lib/indexable-products";
 import type { ProductVectorV24 } from "../lib/product-vector-registry";
-import { getSiteProductSlugs } from "../lib/selected-products";
 import { loadProductVector } from "../lib/vectors/saveProductVector";
 
 const DEFAULT_LOCALE: Locale = "en"; // localePrefix: "as-needed" hides "en"
@@ -91,9 +90,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }));
   }
 
+  // ----- Products -----
+  // Indexable products are the ones with a vector, minus duplicate/mismatch/
+  // unpublished/source-failed slugs (lib/product-redirects.ts).
+  const indexableVectors = await getIndexableProductVectors();
+  const indexableSlugs = indexableVectors.map((v) => v.base.slug);
+
   // ----- Companies -----
+  // Only companies that still have at least one indexable product.
+  const companySlugs = Array.from(
+    new Set(indexableVectors.map((v) => v.base.company_slug).filter(Boolean))
+  );
   const companies = await prisma.company.findMany({
-    where: { products: { some: {} } },
+    where: { slug: { in: companySlugs } },
     select: { slug: true, updatedAt: true },
   });
   for (const c of companies) {
@@ -104,25 +113,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }));
   }
 
-  // ----- Products -----
-  // Only emit URLs for products that have a ProductVector v2.11. This
-  // mirrors Step 3's policy: thin / data-less products are noindex.
-  const siteSlugs = await getSiteProductSlugs();
-  const allVectors = await getAllProductVectors();
-  const vectorBySlug = new Map<string, ProductVectorV24>(
-    allVectors.map((v) => [v.base.slug, v])
-  );
-  // Also consult Prisma updatedAt so the timestamp is fresh.
+  // Consult Prisma updatedAt so the timestamp is fresh; vector-only products
+  // (new extractions not yet in DB) still get an entry.
   const dbProducts = await prisma.product.findMany({
-    where: { slug: { in: siteSlugs } },
-    select: { slug: true, updatedAt: true, company: { select: { slug: true } } },
+    where: { slug: { in: indexableSlugs } },
+    select: { slug: true, updatedAt: true },
   });
-  for (const p of dbProducts) {
-    if (!vectorBySlug.has(p.slug)) continue; // skip thin products
-    entries.push(...forAllLocales(`/product/${p.slug}`, {
+  const updatedBySlug = new Map(dbProducts.map((p) => [p.slug, p.updatedAt]));
+  for (const slug of indexableSlugs) {
+    entries.push(...forAllLocales(`/product/${slug}`, {
       priority: 0.8,
       changeFrequency: "weekly",
-      lastModified: p.updatedAt ?? now,
+      lastModified: updatedBySlug.get(slug) ?? now,
     }));
   }
 
@@ -154,6 +156,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   for (const c of comparisons) {
+    // A comparison is only indexable when both sides are indexable products.
+    if (!indexableSlugs.includes(c.productA.slug)) continue;
+    if (!indexableSlugs.includes(c.productB.slug)) continue;
     const keyA = `${c.productA.company?.slug || ""}::${c.productA.slug}`;
     const keyB = `${c.productB.company?.slug || ""}::${c.productB.slug}`;
     const va = vectorCache.get(keyA) || null;

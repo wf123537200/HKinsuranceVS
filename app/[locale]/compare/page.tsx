@@ -5,6 +5,7 @@ import { translateProduct, translateCompany, sortByTranslatedName } from "@/lib/
 import type { Locale } from "@/i18n/config";
 import CompareListWithSearch from "@/components/CompareListWithSearch";
 import QuickCompareSelector, { type QuickCompareProduct, type QuickCompareCategory } from "@/components/QuickCompareSelector";
+import { isDiscontinuedProduct } from "@/lib/product-sales-status";
 import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -45,6 +46,9 @@ export default async function ComparePage({ params }: Props) {
     return {
       ...comp,
       title: `${trA.displayName} vs ${trB.displayName}`,
+      hasDiscontinued:
+        isDiscontinuedProduct(comp.productA.slug) ||
+        isDiscontinuedProduct(comp.productB.slug),
       productA: { ...comp.productA, displayName: trA.displayName, company: { ...comp.productA.company, displayName: trA.company?.displayName || comp.productA.company.displayName } },
       productB: { ...comp.productB, displayName: trB.displayName, company: { ...comp.productB.company, displayName: trB.company?.displayName || comp.productB.company.displayName } },
     };
@@ -73,6 +77,7 @@ export default async function ComparePage({ params }: Props) {
       companySlug: a.company?.slug || "",
       companyName: a.company?.displayName || "",
       category: toCompareCategory((a as { category?: string | null }).category),
+      isDiscontinued: isDiscontinuedProduct(a.slug),
     });
     productMap.set(b.id, {
       slug: b.slug,
@@ -80,6 +85,7 @@ export default async function ComparePage({ params }: Props) {
       companySlug: b.company?.slug || "",
       companyName: b.company?.displayName || "",
       category: toCompareCategory((b as { category?: string | null }).category),
+      isDiscontinued: isDiscontinuedProduct(b.slug),
     });
   }
   const selectorProducts = Array.from(productMap.values());

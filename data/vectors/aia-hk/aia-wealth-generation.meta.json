@@ -1,0 +1,23 @@
+{
+  "product_name_zh": "财富源源储蓄保险计划",
+  "product_name_zh_tw": "財富源源儲蓄保險計劃",
+  "product_name_en": "Wealth Series – Wealth Generation Savings Insurance Plan (WG)",
+  "category": "savings",
+  "subcategory": "savings",
+  "summary_zh": "友邦香港财富系列终身分红储蓄计划，整付保费投保，提供保证现金价值及非保证终期红利，并设终期红利锁定、定期提取、保单分拆及多重受保人传承工具。",
+  "summary_en": "A single-premium whole-life participating savings plan under AIA Hong Kong's Wealth Series, offering guaranteed cash value, non-guaranteed terminal dividend, terminal dividend lock-in, regular withdrawals, policy split and multiple insured succession tools.",
+  "tags": [
+    "savings",
+    "whole-life",
+    "participating",
+    "single-premium",
+    "legacy-planning",
+    "bonus-lock-in"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD"
+  ],
+  "brochure_filename": "aia-wealth-generation.pdf",
+  "summary_zh_tw": "友邦香港財富系列終身分紅儲蓄計劃，整付保費投保，提供保證現金價值及非保證終期紅利，並設終期紅利鎖定、定期提取、保單分拆及多重受保人傳承工具。"
+}

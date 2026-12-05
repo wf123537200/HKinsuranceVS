@@ -27,6 +27,12 @@ import {
 } from "@/lib/compare-format-utils";
 import { getRegionLabel, getCompanyName, getUiLabel } from "@/lib/vector-i18n";
 import { buildMetadata, compareIndexable } from "@/lib/seo";
+import { isNonIndexableProduct } from "@/lib/product-redirects";
+import {
+  getProductSalesStatus,
+  salesStatusBadgeLabel,
+} from "@/lib/product-sales-status";
+import { CompareDiscontinuedNotice } from "@/components/DiscontinuedNotice";
 import { buildComparePairJsonLd, buildFaqPageJsonLd } from "@/lib/jsonld";
 import Breadcrumb from "@/components/Breadcrumb";
 import JsonLd from "@/components/JsonLd";
@@ -99,9 +105,13 @@ export async function generateMetadata({ params }: Props) {
     comparison.productB.slug
   )) as unknown as ProductVectorV24 | null;
   const indexability = compareIndexable(vectorA, vectorB);
-  const robots = indexability.indexable
-    ? undefined
-    : { index: false as const, follow: true as const };
+  const hasNonIndexableProduct =
+    isNonIndexableProduct(comparison.productA.slug) ||
+    isNonIndexableProduct(comparison.productB.slug);
+  const robots =
+    indexability.indexable && !hasNonIndexableProduct
+      ? undefined
+      : { index: false as const, follow: true as const };
 
   const trProductA = translateProduct(
     comparison.productA as Parameters<typeof translateProduct>[0],
@@ -113,10 +123,13 @@ export async function generateMetadata({ params }: Props) {
   );
   const a = trProductA.displayName;
   const b = trProductB.displayName;
+  const hasDiscontinued =
+    getProductSalesStatus(comparison.productA.slug) ||
+    getProductSalesStatus(comparison.productB.slug);
   return buildMetadata({
     path: `/compare/${slug}`,
     locale: localeTyped,
-    title: `${a} vs ${b}: Insurance Product Comparison`,
+    title: `${hasDiscontinued ? `${salesStatusBadgeLabel(localeTyped)} - ` : ""}${a} vs ${b}: Insurance Product Comparison`,
     description: `Compare ${a} and ${b} by company, region, product type, currency, premium term, guaranteed value, projected value, IRR, break-even year, and key policy features on Policy Vector.`,
     ogType: "article",
     robots,
@@ -373,7 +386,18 @@ export default async function CompareDetailPage({ params }: Props) {
       otherName: otherTranslated.displayName,
       otherCompanyName: getCompanyName(other.company.slug, localeTyped, other.company.name),
       categoryLabel,
+      discontinuedLabel: getProductSalesStatus(other.slug)
+        ? salesStatusBadgeLabel(localeTyped)
+        : null,
     };
+  });
+
+  const discontinuedItems = [
+    { slug: productA.slug, name: productA.displayName },
+    { slug: productB.slug, name: productB.displayName },
+  ].flatMap((item) => {
+    const status = getProductSalesStatus(item.slug);
+    return status ? [{ name: item.name, status }] : [];
   });
 
   return (
@@ -425,6 +449,8 @@ export default async function CompareDetailPage({ params }: Props) {
           { name: `${productA.displayName} vs ${productB.displayName}`, path: `/compare/${slug}` },
         ]}
       />
+
+      <CompareDiscontinuedNotice locale={localeTyped} items={discontinuedItems} />
 
       <div className="mb-8">
         <h1 className="text-3xl font-bold text-gray-900 mb-2">

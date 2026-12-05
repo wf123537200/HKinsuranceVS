@@ -17,6 +17,8 @@ export interface RelatedByCategoryItem {
   name: string;
   companyName: string;
   categoryLabel: string;
+  /** Localized "Discontinued" badge; null/undefined for on-sale products. */
+  discontinuedLabel?: string | null;
 }
 
 interface Props {
@@ -39,7 +41,14 @@ export default function RelatedProductsByCategory({ title, items, emptyText }: P
               href={`/product/${it.slug}`}
               className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all"
             >
-              <p className="font-semibold text-gray-900 mb-1">{it.name}</p>
+              <p className="font-semibold text-gray-900 mb-1">
+                {it.name}
+                {it.discontinuedLabel && (
+                  <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+                    {it.discontinuedLabel}
+                  </span>
+                )}
+              </p>
               <p className="text-xs text-gray-500">{it.companyName}</p>
               <span className="inline-block mt-2 px-2 py-0.5 text-xs bg-blue-50 text-blue-700 rounded">
                 {it.categoryLabel}

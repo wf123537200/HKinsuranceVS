@@ -1,0 +1,559 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "pingan-an-yibao-ci",
+    "slug": "pingan-an-yibao-ci",
+    "product_name": "平安附加安医保重大疾病保险",
+    "product_name_en": null,
+    "company_slug": "ping-an",
+    "company_name": "中国平安",
+    "region": "Mainland China",
+    "category": "critical_illness",
+    "category_zh": "重疾险",
+    "subcategory": "critical_illness",
+    "policy_currency": [
+      "CNY"
+    ],
+    "policy_term": "1年（不保证续保）",
+    "premium_term": [
+      "一次性"
+    ],
+    "entry_age": "0周岁（须出生满28日）至70周岁；71-100周岁符合条件可投保。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/pingan-an-yibao-ci.pdf",
+    "source_pdf_filename": "pingan-an-yibao-ci.pdf",
+    "is_hot_discussed": false,
+    "market_attention": null,
+    "product_name_zh_cn": "平安附加安医保重大疾病保险",
+    "product_name_zh_hk": "平安附加安医保重大疾病保险",
+    "display_name": "平安附加安医保重大疾病保险"
+  },
+  "core": {
+    "critical_illness_core": {
+      "covered_illness_total": 120,
+      "major_illness_count": 120,
+      "early_stage_illness_count": null,
+      "moderate_illness_count": null,
+      "child_illness_count": null,
+      "has_multiple_claims": false,
+      "has_cancer_multiple_claims": false,
+      "has_heart_stroke_multiple_claims": false,
+      "has_icu_benefit": false
+    },
+    "savings_core": null
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": false,
+      "bonus_types": null
+    },
+    "life_protection_module": {
+      "has_death_benefit": false
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": false,
+      "has_partial_withdrawal": false,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "保险期间1年，不保证续保",
+        "90天等待期内确诊不承担责任",
+        "主险合同终止则本附加险终止"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "critical_illness",
+    "product_type": "critical_illness",
+    "company_slug": "ping-an",
+    "product_slug": "pingan-an-yibao-ci",
+    "policy_term": "1年（不保证续保）",
+    "premium_terms": [
+      "一次性"
+    ],
+    "entry_age_summary": "0周岁（出生满28日）至70周岁；71-100周岁符合条件可投保。",
+    "currencies": [
+      "CNY"
+    ],
+    "risk_summary": [
+      "保险期间1年，不保证续保",
+      "90天等待期内确诊不承担责任",
+      "主险合同终止则本附加险终止"
+    ],
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": false,
+    "bonus_types": null,
+    "bonus_type_summary": null,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "covered_illness_total": 120,
+    "major_illness_count": 120,
+    "early_stage_illness_count": null,
+    "moderate_illness_count": null,
+    "child_illness_count": null,
+    "major_illness_payout_percent": 100,
+    "major_illness_payout_summary": "重大疾病保险金按基本保险金额100%给付，限1次。",
+    "has_multiple_claims": false,
+    "max_claim_count_summary": "重大疾病保险金给付以一次为限。",
+    "major_illness_claim_count": 1,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false,
+    "waiting_period_days": 90,
+    "waiting_period_summary": "合同生效起90日内确诊重疾不承担责任；意外、连续续保等情形无等待期。",
+    "renewal_summary": "保险期间1年，不保证续保，期满需重新申请并经审核。",
+    "renewal_application_window_days": 60,
+    "family_policy_summary": "支持家庭保单投保，按家庭费率因子计算保费。",
+    "initial_cash_value_percent": 65,
+    "post_claim_status_summary": "给付重疾保险金后合同终止。",
+    "has_death_benefit": false,
+    "death_benefit_summary": null,
+    "early_stage_premium_waiver": null,
+    "major_claim_premium_waiver": null,
+    "family_premium_waiver_summary": null,
+    "survival_period_summary": null,
+    "healthcare_service_summary": null,
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": null,
+    "illustrated_break_even_year": null,
+    "guaranteed_break_even_year": null
+  },
+  "product_features": [
+    {
+      "feature_id": "critical_illness_coverage",
+      "feature_name": "120种重大疾病保障",
+      "category": "protection",
+      "feature_type": "critical_illness_benefit",
+      "availability": true,
+      "short_description": "覆盖120种重大疾病，按合同基本保险金额给付，给付以一次为限。",
+      "detail_description": "被保险人经医院确诊初次发生合同定义的重大疾病，按基本保险金额给付重大疾病保险金，合同终止。",
+      "trigger_condition": "经医院确诊初次发生合同定义的重大疾病",
+      "benefit_amount": "基本保险金额的100%",
+      "benefit_limit": "给付以一次为限",
+      "waiting_period": "90日",
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": true,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "covered_illness_total",
+      "source_pages": [
+        1
+      ],
+      "evidence_quote": "我们按照合同的基本保险金额给付重大疾病保险金，合同终止。 重大疾病保险金给付以一次为限。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "annual_renewal",
+      "feature_name": "一年期不保证续保",
+      "category": "flexibility",
+      "feature_type": "policy_term",
+      "availability": true,
+      "short_description": "保险期间1年，不保证续保，期满需重新申请并经保险公司审核同意。",
+      "detail_description": "若保险期间届满时产品已停止销售，保险公司不再接受投保申请，但会提供投保其他产品的建议。",
+      "trigger_condition": "保险期间届满",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": true,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "policy_term",
+      "source_pages": [
+        7
+      ],
+      "evidence_quote": "合同 为不保证续保合同。 本产品保险期间为一年 ， 自 合同 生效时起算。 保险期间届满，您需要重新向我们申请投 保本产品，并经我们审核同意， 交纳保险费，获得新的保险合同。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "waiting_period",
+      "feature_name": "90天等待期",
+      "category": "protection",
+      "feature_type": "waiting_period",
+      "availability": true,
+      "short_description": "合同生效起90日内确诊重疾不承担保险责任；意外伤害等三种情形无等待期。",
+      "detail_description": "无等待期情形：意外伤害；不迟于上一保险期间届满后60日重新投保并经审核同意；已投保指定产品并在指定期限内首次投保并经审核同意。",
+      "trigger_condition": "合同生效或效力恢复起90日内",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": "90日",
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": true,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "waiting_period_days",
+      "source_pages": [
+        6
+      ],
+      "evidence_quote": "从合同生效 （ 或每次合同效力恢复 ） 当日起 （ 含当日 ） 90   日内 ， 被保险人经医院确诊为 合同 “ 6. 重大疾病释义 ” 所定义的 “ 重大疾病 ” ， 我们不承担保险责任 ， 将退还您所支付的合 同的保险费，合同终止，这   90   日的时间称为等待期。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "family_policy",
+      "feature_name": "家庭保单投保",
+      "category": "flexibility",
+      "feature_type": "application_option",
+      "availability": true,
+      "short_description": "支持以家庭保单形式投保，按家庭费率因子计算保险费。",
+      "detail_description": "家庭保单指一次投保行为中同时为家庭成员投保；家庭成员仅指投保人本人、配偶、父母及子女。",
+      "trigger_condition": "一次为多名家庭成员投保",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "投保人本人、配偶、父母及子女",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "family_policy_summary",
+      "source_pages": [
+        7,
+        8
+      ],
+      "evidence_quote": "您可以通过家庭保单的形式投保本产品。家庭保单指在一次投保行为中同时为家庭成员 投保的保单。前述家庭成员仅指投保人本人、投保时投保人的配偶、投保人的父母以及投保 人的子女。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "cash_value",
+      "feature_name": "现金价值计算",
+      "category": "liquidity",
+      "feature_type": "cash_value",
+      "availability": true,
+      "short_description": "保险经过天数不超过90天时，现金价值为保险费的65%。",
+      "detail_description": "超过90天后按经过天数比例递减；不迟于上一保险期间届满后60日重新投保的，按另一公式计算。",
+      "trigger_condition": "犹豫期后解除合同",
+      "benefit_amount": "保险费×（1-35%）及按经过天数计算的部分",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "has_guaranteed_cash_value",
+      "source_pages": [
+        6,
+        7
+      ],
+      "evidence_quote": "如果保险经过天数 ≤ 90   天，现金价值 = 保险费 × （ 1-35% ） ； 如果保险经过天数＞ 90   天，现金价值 = 保险费 × （ 1-35% ） × [1 － ( 保险经过天数 -90) / （保险期间的天数 -90 ） ]",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "single_premium",
+      "feature_name": "一次性交清保费",
+      "category": "flexibility",
+      "feature_type": "premium_payment",
+      "availability": true,
+      "short_description": "合同保险费需在投保时一次性交清。",
+      "detail_description": "保险费按被保险人年龄、性别及首次投保或重新投保等情形确定，具体见费率表。",
+      "trigger_condition": "投保时",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 6,
+      "compare_key": "premium_terms",
+      "source_pages": [
+        7
+      ],
+      "evidence_quote": "合同的保险费需要您在投保时一次性交清。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    }
+  ],
+  "feature_tags": [
+    "critical_illness_coverage",
+    "annual_renewal",
+    "waiting_period",
+    "family_policy",
+    "cash_value",
+    "single_premium"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": false,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "pingan-an-yibao-ci.pdf",
+    "source_pdf_path": "pdfs/pingan-an-yibao-ci.pdf",
+    "source_url": "https://life.pingan.com/ilife-home/product/getPlanClausePdf?planCode=2661&versionNo=2661-1&attachmentType=7",
+    "source_page_url": "https://life.pingan.com/",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "6ba23ba936eb006aba476eb5fac82ada61475f6b55da540dcd82e915f08db8da",
+    "page_count": 9,
+    "text_length": 6607,
+    "extraction_confidence": "high",
+    "missing_fields": [
+      "highest_illustrated_irr",
+      "guaranteed_irr"
+    ],
+    "field_evidence": {
+      "base.entry_age": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "合同接受的被保险人投保年龄为   0   周岁 ( 须出生满   28   日 ) 至   70   周岁，且须符合投保当时 我们的规定。 若您在被保险人   71   周岁至   100   周岁期间投保本产品的 ， 需要满足如下情形之一 ， 并经我 们审核同意",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "120   种 重大疾病保障 覆盖   120   种重大疾病，重大疾病保险金给付以一次为限",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.major_illness_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "我们按照合同的基本保险金额给付重大疾病保险金，合同终止。 重大疾病保险金给付以一次为限。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.policy_term": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "合同 为不保证续保合同。 本产品保险期间为一年 ， 自 合同 生效时起算。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.premium_terms": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "合同的保险费需要您在投保时一次性交清。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.waiting_period_days": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "从合同生效 （ 或每次合同效力恢复 ） 当日起 （ 含当日 ） 90   日内 ， 被保险人经医院确诊为 合同 “ 6. 重大疾病释义 ” 所定义的 “ 重大疾病 ” ， 我们不承担保险责任",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.renewal_summary": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "保险期间届满，您需要重新向我们申请投 保本产品，并经我们审核同意， 交纳保险费，获得新的保险合同。 若保险期间届满时，本产品已停止销售，我们不再接受投保申请",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.renewal_application_window_days": {
+        "source": "local_pdf",
+        "pages": [
+          6,
+          8
+        ],
+        "quote": "您在不迟于上一保险期间届满后   60   日重新投保本产品且经我们审核同意的；",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.family_policy_summary": {
+        "source": "local_pdf",
+        "pages": [
+          7,
+          8
+        ],
+        "quote": "您可以通过家庭保单的形式投保本产品。家庭保单指在一次投保行为中同时为家庭成员 投保的保单。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.initial_cash_value_percent": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "如果保险经过天数 ≤ 90   天，现金价值 = 保险费 × （ 1-35% ）",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_death_benefit": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "被保险人身故， 合同 效力终止，我们退还 合同 的现金价值",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.major_illness_claim_count": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "重大疾病保险金给付以一次为限",
+        "confidence": "high"
+      },
+      "compare_profile.waiting_period_summary": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "从合同生效 （ 或每次合同效力恢复 ） 当日起 （ 含当日 ） 90 日内 ， 被保险人经医院确诊为 合同 “ 6. 重大疾病释义 ” 所定义的 “ 重大疾病 ” ， 我们不承担保险责任",
+        "confidence": "high"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T00:00:00.000Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "120种重疾保障",
+      "summary": "覆盖120种重大疾病，重大疾病保险金给付以一次为限。",
+      "category": "protection",
+      "priority": 1,
+      "source_tags": [
+        "critical_illness_coverage"
+      ],
+      "source_paths": [
+        "compare_profile.covered_illness_total",
+        "compare_profile.major_illness_count"
+      ]
+    },
+    {
+      "title": "基本保额100%给付",
+      "summary": "确诊合同定义的重疾，按基本保险金额100%给付并终止合同。",
+      "category": "protection",
+      "priority": 2,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.major_illness_payout_percent"
+      ]
+    },
+    {
+      "title": "一年期不保证续保",
+      "summary": "保险期间1年，期满需重新申请并经审核同意，不保证续保。",
+      "category": "flexibility",
+      "priority": 3,
+      "source_tags": [
+        "annual_renewal"
+      ],
+      "source_paths": [
+        "compare_profile.policy_term",
+        "compare_profile.renewal_summary"
+      ]
+    },
+    {
+      "title": "90天等待期",
+      "summary": "合同生效起90日内确诊不承担责任；意外等三种情形无等待期。",
+      "category": "protection",
+      "priority": 4,
+      "source_tags": [
+        "waiting_period"
+      ],
+      "source_paths": [
+        "compare_profile.waiting_period_days"
+      ]
+    },
+    {
+      "title": "家庭保单",
+      "summary": "支持为本人、配偶、父母及子女一次投保，按家庭费率因子计费。",
+      "category": "flexibility",
+      "priority": 5,
+      "source_tags": [
+        "family_policy"
+      ],
+      "source_paths": [
+        "compare_profile.family_policy_summary"
+      ]
+    },
+    {
+      "title": "现金价值明确",
+      "summary": "90天内现金价值为保险费的65%，之后按经过天数比例递减。",
+      "category": "liquidity",
+      "priority": 6,
+      "source_tags": [
+        "cash_value"
+      ],
+      "source_paths": [
+        "compare_profile.initial_cash_value_percent"
+      ]
+    }
+  ]
+}

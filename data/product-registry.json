@@ -1,4 +1,236 @@
 {
   "version": "1.0",
-  "products": []
+  "products": [
+    {
+      "productSlug": "aia-everbliss",
+      "companySlug": "aia-hk",
+      "productNameZh": "友邦优悦年金保险计划",
+      "productNameEn": "EverBliss Annuity Insurance Plan",
+      "category": "savings",
+      "pdfPath": "/pdfs/aia-everbliss.pdf",
+      "vectorPath": "data/vectors/aia-hk/aia-everbliss.vector.json",
+      "addedAt": "2026-12-05T13:23:32.189Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "aia-prosperlife",
+      "companySlug": "aia-hk",
+      "productNameZh": "活然人生保险计划",
+      "productNameEn": "ProsperLife Insurance Plan",
+      "category": "savings",
+      "pdfPath": "/pdfs/aia-prosperlife.pdf",
+      "vectorPath": "data/vectors/aia-hk/aia-prosperlife.vector.json",
+      "addedAt": "2026-12-05T13:23:34.659Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "aia-wealth-elite-3",
+      "companySlug": "aia-hk",
+      "productNameZh": "财富恒裕人寿保险计划3",
+      "productNameEn": "Wealth Series – Wealth Elite Life Insurance Plan 3 (WE3)",
+      "category": "savings",
+      "pdfPath": "/pdfs/aia-wealth-elite-3.pdf",
+      "vectorPath": "data/vectors/aia-hk/aia-wealth-elite-3.vector.json",
+      "addedAt": "2026-12-05T13:23:37.864Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "aia-wealth-flexi",
+      "companySlug": "aia-hk",
+      "productNameZh": "财富盈活储蓄保险计划",
+      "productNameEn": "Wealth Flexi Savings Insurance Plan",
+      "category": "savings",
+      "pdfPath": "/pdfs/aia-wealth-flexi.pdf",
+      "vectorPath": "data/vectors/aia-hk/aia-wealth-flexi.vector.json",
+      "addedAt": "2026-12-05T13:23:40.741Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "aia-wealth-generation",
+      "companySlug": "aia-hk",
+      "productNameZh": "财富源源储蓄保险计划",
+      "productNameEn": "Wealth Series – Wealth Generation Savings Insurance Plan (WG)",
+      "category": "savings",
+      "pdfPath": "/pdfs/aia-wealth-generation.pdf",
+      "vectorPath": "data/vectors/aia-hk/aia-wealth-generation.vector.json",
+      "addedAt": "2026-12-05T13:23:43.298Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "axa-maxgoal-ii",
+      "companySlug": "axa-hk",
+      "productNameZh": "尊尚盈家II储蓄保险",
+      "productNameEn": "MaxGoal II Savings Insurance",
+      "category": "savings",
+      "pdfPath": "/pdfs/axa-maxgoal-ii.pdf",
+      "vectorPath": "data/vectors/axa-hk/axa-maxgoal-ii.vector.json",
+      "addedAt": "2026-12-05T13:23:45.604Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "fwd-crisis-allsupporter",
+      "companySlug": "fwd-hk",
+      "productNameZh": "危疾全应援保险计划系列",
+      "productNameEn": "Crisis AllSupporter Insurance Plan Series",
+      "category": "critical_illness",
+      "pdfPath": "/pdfs/fwd-crisis-allsupporter.pdf",
+      "vectorPath": "data/vectors/fwd-hk/fwd-crisis-allsupporter.vector.json",
+      "addedAt": "2026-12-05T13:23:48.750Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "pingan-yuxiang-xiyue",
+      "companySlug": "ping-an",
+      "productNameZh": "平安御享禧越终身寿险（分红型）",
+      "productNameEn": "Ping An Yuxiang Xiyue Whole Life Insurance (Participating)",
+      "category": "savings",
+      "pdfPath": "/pdfs/pingan-yuxiang-xiyue.pdf",
+      "vectorPath": "data/vectors/ping-an/pingan-yuxiang-xiyue.vector.json",
+      "addedAt": "2026-12-05T13:23:51.617Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "pingan-beiyoufu",
+      "companySlug": "ping-an",
+      "productNameZh": "平安倍佑福终身寿险（分红型）",
+      "productNameEn": "Ping An Beiyoufu Whole Life Insurance (Participating)",
+      "category": "savings",
+      "pdfPath": "/pdfs/pingan-beiyoufu.pdf",
+      "vectorPath": "data/vectors/ping-an/pingan-beiyoufu.vector.json",
+      "addedAt": "2026-12-05T13:23:54.375Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "pingan-beiyoufu-ci",
+      "companySlug": "ping-an",
+      "productNameZh": "平安附加倍佑福提前给付重大疾病保险",
+      "productNameEn": "Ping An Additional Beiyoufu Accelerated Critical Illness Insurance",
+      "category": "critical_illness",
+      "pdfPath": "/pdfs/pingan-beiyoufu-ci.pdf",
+      "vectorPath": "data/vectors/ping-an/pingan-beiyoufu-ci.vector.json",
+      "addedAt": "2026-12-05T13:23:56.774Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "pingan-an-yibao-ci",
+      "companySlug": "ping-an",
+      "productNameZh": "平安附加安医保重大疾病保险",
+      "productNameEn": "Ping An Additional Anyibao Critical Illness Insurance",
+      "category": "critical_illness",
+      "pdfPath": "/pdfs/pingan-an-yibao-ci.pdf",
+      "vectorPath": "data/vectors/ping-an/pingan-an-yibao-ci.vector.json",
+      "addedAt": "2026-12-05T13:23:59.893Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "taikang-xinxingshijia-2027-zunxiangban",
+      "companySlug": "taikang-life",
+      "productNameZh": "泰康鑫享世家2027（尊享版）终身寿险（分红型）",
+      "productNameEn": "Taikang Xinxiang Shijia 2027 (Zunxiang Edition) Participating Whole Life Insurance",
+      "category": "savings",
+      "pdfPath": "/pdfs/taikang-xinxingshijia-2027-zunxiangban.pdf",
+      "vectorPath": "data/vectors/taikang-life/taikang-xinxingshijia-2027-zunxiangban.vector.json",
+      "addedAt": "2026-12-05T13:24:02.840Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "new-china-life-jufuxiang-a",
+      "companySlug": "new-china-life",
+      "productNameZh": "聚福享A安悦版两全保险",
+      "productNameEn": "Jufuxiang A Anyue Edition Endowment Insurance",
+      "category": "savings",
+      "pdfPath": "/pdfs/new-china-life-jufuxiang-a.pdf",
+      "vectorPath": "data/vectors/new-china-life/new-china-life-jufuxiang-a.vector.json",
+      "addedAt": "2026-12-05T13:24:05.794Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "axa-care-for-all-ci",
+      "companySlug": "axa-hk",
+      "productNameZh": "盛满爱危疾保障",
+      "productNameEn": "Care For All Critical Illness Protection",
+      "category": "critical_illness",
+      "pdfPath": "/pdfs/axa-care-for-all-ci.pdf",
+      "vectorPath": "data/vectors/axa-hk/axa-care-for-all-ci.vector.json",
+      "addedAt": "2026-12-05T13:24:08.098Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "fwd-wealthicon-supreme-v",
+      "companySlug": "fwd-hk",
+      "productNameZh": "智盈汇聚（优越版）V 保险计划",
+      "productNameEn": "Wealth ICON Supreme V Insurance Plan",
+      "category": "savings",
+      "pdfPath": "/pdfs/fwd-wealthicon-supreme-v.pdf",
+      "vectorPath": "data/vectors/fwd-hk/fwd-wealthicon-supreme-v.vector.json",
+      "addedAt": "2026-12-05T13:24:11.557Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "manulife-future-assure",
+      "companySlug": "manulife-hk",
+      "productNameZh": "宏浚传承保险计划",
+      "productNameEn": "Future Assure Insurance Plan",
+      "category": "savings",
+      "pdfPath": "/pdfs/manulife-future-assure.pdf",
+      "vectorPath": "data/vectors/manulife-hk/manulife-future-assure.vector.json",
+      "addedAt": "2026-12-05T13:24:14.991Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "manulife-manuvital-care",
+      "companySlug": "manulife-hk",
+      "productNameZh": "悠然危疾保险计划",
+      "productNameEn": "ManuVital Care Insurance Plan",
+      "category": "critical_illness",
+      "pdfPath": "/pdfs/manulife-manuvital-care.pdf",
+      "vectorPath": "data/vectors/manulife-hk/manulife-manuvital-care.vector.json",
+      "addedAt": "2026-12-05T13:24:18.918Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "manulife-la-vie-2",
+      "companySlug": "manulife-hk",
+      "productNameZh": "赤霞珠终身寿险保险计划2",
+      "productNameEn": "La Vie 2 Insurance Plan",
+      "category": "savings",
+      "pdfPath": "/pdfs/manulife-la-vie-2.pdf",
+      "vectorPath": "data/vectors/manulife-hk/manulife-la-vie-2.vector.json",
+      "addedAt": "2026-12-05T13:24:22.263Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "pru-first-protect-ii",
+      "companySlug": "prudential-hk",
+      "productNameZh": "危疾首护保险计划 II",
+      "productNameEn": "Critical Illness First Protect II",
+      "category": "critical_illness",
+      "pdfPath": "/pdfs/pru-first-protect-ii.pdf",
+      "vectorPath": "data/vectors/prudential-hk/pru-first-protect-ii.vector.json",
+      "addedAt": "2026-12-05T13:24:25.581Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "pru-easywell-ci-protector",
+      "companySlug": "prudential-hk",
+      "productNameZh": "「自主健康」危疾保险计划",
+      "productNameEn": "EasyWell Critical Illness Protector",
+      "category": "critical_illness",
+      "pdfPath": "/pdfs/pru-easywell-ci-protector.pdf",
+      "vectorPath": "data/vectors/prudential-hk/pru-easywell-ci-protector.vector.json",
+      "addedAt": "2026-12-05T13:24:28.436Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    },
+    {
+      "productSlug": "pru-prime-horizon",
+      "companySlug": "prudential-hk",
+      "productNameZh": "诚誉财富保险计划",
+      "productNameEn": "Prime Horizon Insurance Plan",
+      "category": "savings",
+      "pdfPath": "/pdfs/pru-prime-horizon.pdf",
+      "vectorPath": "data/vectors/prudential-hk/pru-prime-horizon.vector.json",
+      "addedAt": "2026-12-05T13:24:31.603Z",
+      "addedBy": "add-product-from-vector (agent skill)"
+    }
+  ]
 }

@@ -14,6 +14,16 @@ import {
   type ProductVectorV24,
 } from "@/lib/product-vector-registry";
 import { formatVectorValue } from "@/lib/product-vector-formatters";
+import { isNonIndexableProduct } from "@/lib/product-redirects";
+import { isIndexableVector } from "@/lib/indexable-products";
+import {
+  getProductSalesStatus,
+  isDiscontinuedProduct,
+  salesStatusBadgeLabel,
+} from "@/lib/product-sales-status";
+import {
+  DiscontinuedBanner,
+} from "@/components/DiscontinuedNotice";
 import {
   getProductName,
   getCompanyName,
@@ -56,12 +66,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     localeTyped,
     vector.base.company_name
   );
+  const salesStatus = getProductSalesStatus(slug);
+  const statusPrefix = salesStatus
+    ? `${salesStatusBadgeLabel(localeTyped)} - `
+    : "";
   return buildMetadata({
     path: `/product/${slug}`,
     locale: localeTyped,
-    title: `${name} by ${companyName}: Features, Currency, Premium Term and Comparison`,
-    description: `Review ${name} by ${companyName}. See product type, region, currency, premium term, participating status, guaranteed value, projected value, break-even year, and comparable insurance products on Policy Vector.`,
+    title: `${statusPrefix}${name} by ${companyName}: Features, Currency, Premium Term and Comparison`,
+    description: salesStatus
+      ? `${salesStatusBadgeLabel(localeTyped)}. ${name} by ${companyName} is no longer for sale. This page is kept for historical reference.`
+      : `Review ${name} by ${companyName}. See product type, region, currency, premium term, participating status, guaranteed value, projected value, break-even year, and comparable insurance products on Policy Vector.`,
     ogType: "article",
+    robots: isNonIndexableProduct(slug)
+      ? { index: false, follow: true }
+      : undefined,
   });
 }
 
@@ -83,6 +102,8 @@ export default async function ProductDetailPage({ params }: Props) {
   // dbProduct may be null for newly vector-only entries; comparison sections handle it.
   const productName = getProductName(slug, localeTyped, pickBaseName(vector.base, localeTyped));
   const productNameEn = vector.base.product_name_en || "";
+  const salesStatus = getProductSalesStatus(slug);
+  const discontinuedBadge = salesStatusBadgeLabel(localeTyped);
   const companyName = getCompanyName(
     vector.base.company_slug,
     localeTyped,
@@ -92,7 +113,7 @@ export default async function ProductDetailPage({ params }: Props) {
   const isCI = vector.base.category === "critical_illness";
 
   const sameCompanyVectors = (await getProductVectorsByCompany(vector.base.company_slug)).filter(
-    (v) => v.base.slug !== vector.base.slug
+    (v) => v.base.slug !== vector.base.slug && isIndexableVector(v)
   );
 
   const risks: string[] = Array.isArray(vector.compare_profile?.risk_summary)
@@ -110,14 +131,22 @@ export default async function ProductDetailPage({ params }: Props) {
   const featureTags = (vector.feature_tags || []).map((tag) => getFeatureTag(tag, localeTyped));
 
   const comparisons = dbProduct
-    ? await prisma.comparison.findMany({
-        where: { OR: [{ productAId: dbProduct.id }, { productBId: dbProduct.id }] },
-        include: {
-          productA: { include: { company: true } },
-          productB: { include: { company: true } },
-        },
-        take: 6,
-      })
+    ? (
+        await prisma.comparison.findMany({
+          where: { OR: [{ productAId: dbProduct.id }, { productBId: dbProduct.id }] },
+          include: {
+            productA: { include: { company: true } },
+            productB: { include: { company: true } },
+          },
+          take: 20,
+        })
+      )
+        .filter(
+          (c) =>
+            !isNonIndexableProduct(c.productA.slug) &&
+            !isNonIndexableProduct(c.productB.slug)
+        )
+        .slice(0, 6)
     : [];
 
   const hotBadgeLabel = getUiLabel("hotBadge", localeTyped);
@@ -203,6 +232,8 @@ export default async function ProductDetailPage({ params }: Props) {
           { name: productName, path: `/product/${slug}` },
         ]}
       />
+
+      {salesStatus && <DiscontinuedBanner locale={localeTyped} status={salesStatus} />}
 
       <div className="mb-8">
         <div className="flex items-start gap-3 mb-2 flex-wrap">
@@ -335,7 +366,14 @@ export default async function ProductDetailPage({ params }: Props) {
               const c = getCategoryLabel(v.base.category, localeTyped);
               return (
                 <Link key={v.base.slug} href={`/product/${v.base.slug}`} className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all">
-                  <p className="font-semibold text-gray-900 mb-1">{n}</p>
+                  <p className="font-semibold text-gray-900 mb-1">
+                    {n}
+                    {isDiscontinuedProduct(v.base.slug) && (
+                      <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+                        {discontinuedBadge}
+                      </span>
+                    )}
+                  </p>
                   <p className="text-xs text-gray-500">{c}</p>
                 </Link>
               );
@@ -354,6 +392,11 @@ export default async function ProductDetailPage({ params }: Props) {
                 <Link key={comp.id} href={`/compare/${comp.slug}`} className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all">
                   <p className="text-sm font-semibold text-gray-900">
                     {productName} {tCommon("vs")} {getProductName(other.slug, localeTyped)}
+                    {isDiscontinuedProduct(other.slug) && (
+                      <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+                        {discontinuedBadge}
+                      </span>
+                    )}
                   </p>
                   <p className="text-xs text-gray-500 mt-1">
                     {getCompanyName(other.company.slug, localeTyped, other.company.name)}
@@ -384,6 +427,9 @@ export default async function ProductDetailPage({ params }: Props) {
             name: getProductName(v.base.slug, localeTyped, pickBaseName(v.base, localeTyped)),
             companyName: getCompanyName(v.base.company_slug, localeTyped, v.base.company_name),
             categoryLabel: getCategoryLabel(v.base.category, localeTyped),
+            discontinuedLabel: isDiscontinuedProduct(v.base.slug)
+              ? discontinuedBadge
+              : null,
           }));
         })()}
       />

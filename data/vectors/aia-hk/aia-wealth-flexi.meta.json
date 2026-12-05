@@ -1,0 +1,31 @@
+{
+  "product_name_zh": "财富盈活储蓄保险计划",
+  "product_name_zh_tw": "財富盈活儲蓄保險計劃",
+  "product_name_en": "Wealth Flexi Savings Insurance Plan",
+  "category": "savings",
+  "subcategory": "savings",
+  "summary_zh": "友邦香港终身分红储蓄计划，提供保证现金价值、非保证复归红利及终期分红，并支持9种货币转换、红利锁定与解锁、价值保障户口、保单分拆及多货币传承安排。",
+  "summary_en": "A whole-life participating savings plan from AIA Hong Kong offering guaranteed cash value, non-guaranteed reversionary and terminal bonuses, nine-currency switching, bonus lock-in and unlock, a value protection account, policy split and multi-generational legacy options.",
+  "tags": [
+    "savings",
+    "whole-life",
+    "participating",
+    "multi-currency",
+    "legacy-planning",
+    "policy-split"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD",
+    "HKD",
+    "CNY",
+    "GBP",
+    "CAD",
+    "AUD",
+    "EUR",
+    "SGD",
+    "MOP"
+  ],
+  "brochure_filename": "aia-wealth-flexi.pdf",
+  "summary_zh_tw": "友邦香港終身分紅儲蓄計劃，提供保證現金價值、非保證復歸紅利及終期分紅，並支持9種貨幣轉換、紅利鎖定與解鎖、價值保障戶口、保單分拆及多貨幣傳承安排。"
+}

@@ -1,7 +1,8 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/config";
 import ProductListWithSearch from "@/components/ProductListWithSearch";
-import { getAllProductVectors } from "@/lib/product-vector-registry";
+import { getIndexableProductVectors } from "@/lib/indexable-products";
+import { isDiscontinuedProduct } from "@/lib/product-sales-status";
 import {
   getProductName,
   getCompanyName,
@@ -31,7 +32,7 @@ export default async function ProductsPage({ params }: { params: Promise<{ local
   const tCommon = await getTranslations("common");
   const localeTyped = locale as Locale;
 
-  const vectors = await getAllProductVectors();
+  const vectors = await getIndexableProductVectors();
   const selectedSlugs = new Set((await import("@/data/hot-discussed-products")).selectedHotDiscussedInsuranceProducts
     .map((s) => s.db_slug)
     .filter((s): s is string => !!s && !s.startsWith("pending-")));
@@ -58,6 +59,7 @@ export default async function ProductsPage({ params }: { params: Promise<{ local
         region: getRegionLabel(region, localeTyped),
         summary: v.extraction_meta?.summary || null,
         isHot: selectedSlugs.has(v.base.slug) || v.base.is_hot_discussed === true,
+        isDiscontinued: isDiscontinuedProduct(v.base.slug),
         company: {
           displayName: getCompanyName(v.base.company_slug, localeTyped, v.base.company_name),
           slug: v.base.company_slug,

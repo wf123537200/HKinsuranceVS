@@ -1,0 +1,23 @@
+{
+  "product_name_zh": "聚福享A安悦版两全保险",
+  "product_name_zh_tw": "聚福享A安悅版兩全保險",
+  "product_name_en": "Jufuxiang A Anyue Edition Endowment Insurance",
+  "category": "savings",
+  "subcategory": "whole_life_savings",
+  "summary_zh": "新华两全保险，保险期间6年或8年，期满按基本保险金额给付满期金，兼顾身故保障与保单贷款。",
+  "summary_en": "An endowment plan with 6- or 8-year terms paying a maturity benefit equal to the sum assured, plus death cover and policy-loan liquidity.",
+  "tags": [
+    "储蓄险",
+    "两全保险",
+    "满期保险金",
+    "身故保障",
+    "保单贷款",
+    "短期储蓄"
+  ],
+  "region": "Mainland China",
+  "policy_currency": [
+    "CNY"
+  ],
+  "brochure_filename": "new-china-life-jufuxiang-a.pdf",
+  "summary_zh_tw": "新華兩全保險，保險期間6年或8年，期滿按基本保險金額給付滿期金，兼顧身故保障與保單貸款。"
+}

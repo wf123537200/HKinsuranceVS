@@ -7,6 +7,8 @@
 //      available in DB. The site-wide product list pulls from this pool so visitors can
 //      browse every product we have official documentation for.
 import { prisma } from "./prisma";
+import { getAllProductVectors } from "./product-vector-registry";
+import { isNonIndexableProduct } from "./product-redirects";
 import { selectedHotDiscussedInsuranceProducts, type SelectedProduct } from "../data/hot-discussed-products";
 
 export type SelectedCategory = "critical_illness" | "savings";
@@ -56,7 +58,15 @@ export async function getSiteProductSlugs(): Promise<string[]> {
     },
     select: { slug: true },
   });
-  return rows.map((r) => r.slug);
+  // A product without a vector has no product page; a blocklisted slug is a
+  // duplicate/mismatch or is intentionally noindex. Neither belongs in any
+  // listing or link set.
+  const vectorSlugs = new Set(
+    (await getAllProductVectors()).map((v) => v.base.slug)
+  );
+  return rows
+    .map((r) => r.slug)
+    .filter((slug) => vectorSlugs.has(slug) && !isNonIndexableProduct(slug));
 }
 
 /** Selected slugs grouped by category, for CI / Savings filter pages. */

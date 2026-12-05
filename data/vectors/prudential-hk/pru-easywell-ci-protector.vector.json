@@ -1,0 +1,495 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "pru-easywell-ci-protector",
+    "slug": "pru-easywell-ci-protector",
+    "product_name": "「自主健康」危疾保险计划",
+    "product_name_en": "EasyWell Critical Illness Protector",
+    "company_slug": "prudential-hk",
+    "company_name": "保诚香港",
+    "region": "Hong Kong",
+    "category": "critical_illness",
+    "category_zh": "重疾险",
+    "subcategory": "critical_illness",
+    "policy_currency": [
+      "HKD",
+      "USD"
+    ],
+    "policy_term": "至86岁或基本计划期满",
+    "premium_term": [
+      "每年续保"
+    ],
+    "entry_age": "投保年龄1至65岁（下次生日年龄）；签约时受保人须最少出生满15日。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/pru-easywell-ci-protector.pdf",
+    "source_pdf_filename": "pru-easywell-ci-protector.pdf",
+    "is_hot_discussed": false,
+    "product_name_zh_cn": "「自主健康」危疾保险计划",
+    "product_name_zh_hk": "「自主健康」危疾保險計劃",
+    "display_name": "「自主健康」危疾保险计划"
+  },
+  "core": {
+    "critical_illness_core": {
+      "covered_illness_total": 3,
+      "major_illness_count": 3,
+      "early_stage_illness_count": null,
+      "moderate_illness_count": null,
+      "child_illness_count": null,
+      "has_multiple_claims": true,
+      "has_cancer_multiple_claims": true,
+      "has_heart_stroke_multiple_claims": true,
+      "has_icu_benefit": false
+    },
+    "savings_core": null
+  },
+  "modules": {
+    "participating_savings_module": null,
+    "life_protection_module": null,
+    "policy_liquidity_module": {
+      "has_policy_loan": false,
+      "has_partial_withdrawal": false,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "信贷风险",
+        "货币及汇率风险",
+        "通胀风险",
+        "保费调整风险",
+        "基本计划终止导致附加保障终止的风险"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "critical_illness",
+    "product_type": "critical_illness",
+    "company_slug": "prudential-hk",
+    "product_slug": "pru-easywell-ci-protector",
+    "policy_term": "至86岁或基本计划期满",
+    "premium_terms": [
+      "每年续保"
+    ],
+    "entry_age_summary": "投保年龄1至65岁（下次生日年龄）；出生满15日。",
+    "currencies": [
+      "HKD",
+      "USD"
+    ],
+    "risk_summary": [
+      "信贷风险：保险公司无力偿债可能损失保单价值",
+      "货币及汇率风险：兑换其他货币可能蒙受损失",
+      "通胀风险：未来保障购买力可能下降",
+      "保费调整风险：续保保费率可按风险级别调整",
+      "基本计划终止会导致附加保障终止"
+    ],
+    "has_guaranteed_cash_value": false,
+    "has_non_guaranteed_bonus": false,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_death_benefit": false,
+    "covered_illness_total": 3,
+    "major_illness_count": 3,
+    "early_stage_illness_count": null,
+    "moderate_illness_count": null,
+    "child_illness_count": null,
+    "major_illness_payout_percent": 100,
+    "major_illness_payout_summary": "严重疾病延伸保障每次按保额100%赔付，癌症及心脏/中风各最多2次。",
+    "has_multiple_claims": true,
+    "multiple_claim_per_claim_percent": 100,
+    "multiple_claim_per_claim_summary": "每次严重疾病延伸保障赔付保额100%。",
+    "multiple_claim_interval_years": 1,
+    "cancer_multiple_claim_interval_years": 3,
+    "multiple_claim_survival_period_required": false,
+    "multiple_claim_survival_period_days": 0,
+    "survival_period_summary": "受保人须于诊断日存活，无额外存活期要求。",
+    "multiple_claim_age_limit_next_birthday": 86,
+    "multiple_claim_age_limit_summary": "保障至86岁（下次生日年龄）或基本计划保障年期完结。",
+    "has_cancer_multiple_claims": true,
+    "cancer_claim_count": 2,
+    "cancer_claim_max_percent": 200,
+    "cancer_claim_additional_percent": 100,
+    "cancer_claim_summary": "癌症最多2次索偿，每次100%保额；两次癌症诊断须相隔至少3年。",
+    "cancer_claim_cap_summary": "癌症2次、上限200%保额；与心脏/中风合计上限400%。",
+    "has_heart_stroke_multiple_claims": true,
+    "heart_stroke_claim_count_total": 2,
+    "heart_stroke_claim_max_percent": 200,
+    "heart_stroke_claim_additional_percent": 100,
+    "heart_stroke_claim_summary": "心脏病发作或中风合共最多2次，每次100%保额。",
+    "multiple_claim_total_extra_percent": 400,
+    "multiple_claim_total_extra_summary": "癌症、心脏病发作及中风多次索偿总额上限为保额400%。",
+    "max_total_claim_percent": 400,
+    "max_claim_count_summary": "最多4次索偿：癌症2次、心脏/中风2次，合计400%保额。",
+    "severe_cancer_payout_percent": 100,
+    "severe_cancer_claim_count": 1,
+    "has_icu_benefit": false,
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": null,
+    "illustrated_break_even_year": null,
+    "guaranteed_break_even_year": null
+  },
+  "product_features": [
+    {
+      "feature_id": "severe_cancer_benefit",
+      "feature_name": "严重癌症保障",
+      "category": "protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "确诊第3或第4期癌症，一笔过支付保额100%；严重癌症保障为「自主健康」严重癌症保的独立附加保障选项。",
+      "detail_description": null,
+      "trigger_condition": "确诊第3或第4期癌症（含指定第3/4级脑肿瘤及急性白血病等）",
+      "benefit_amount": "保额100%",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "保障至86岁（下次生日年龄）或基本计划期满",
+      "applicable_to": "受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": "支付严重癌症保障后该附加保障终止",
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "severe_cancer_benefit",
+      "source_pages": [
+        3,
+        5,
+        13
+      ],
+      "evidence_quote": "就嚴重癌症（即第3或第4期的癌症）提供保額100%的一筆過賠償，保費相宜",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "multiple_ci_benefit",
+      "feature_name": "危疾多重保障",
+      "category": "protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "就癌症、心脏病发作及中风提供多次索偿，最多2次癌症加2次心脏/中风，每次保额100%，总额上限400%。",
+      "detail_description": "癌症索偿涵盖新病发或原有癌症的延续，包括复发、转移或持续癌症；71岁（下次生日年龄）以上因持续前列腺癌索偿，须证明已接受或正接受积极治疗，激素治疗除外。",
+      "trigger_condition": "基本危疾保障计划支付严重疾病保障后，确诊癌症、心脏病发作或中风",
+      "benefit_amount": "每次保额100%",
+      "benefit_limit": "保额400%",
+      "waiting_period": "两次诊断相隔最少1年；两次癌症诊断相隔最少3年",
+      "age_limit": "保障至86岁（下次生日年龄）或基本计划期满",
+      "applicable_to": "受保人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": "支付4次严重疾病延伸保障后该附加保障终止",
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "multiple_claim_total_extra_percent",
+      "source_pages": [
+        3,
+        7,
+        8
+      ],
+      "evidence_quote": "您可作出多次索償：最多2次癌症索償以及就心臟病發作或中風合共最多2次索償。在我們按所附之基本危疾保障計劃支付嚴重疾病保障後，我們將就「自主健康」危疾多重保每次向您支付保額的100%作為嚴重疾病延伸保障，上限為保額的400%。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "guaranteed_renewal",
+      "feature_name": "保证每年续保",
+      "category": "flexibility",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "保证可于每个保单周年日续保，直至保障年期完结，续保保费按当时费率及风险级别厘定。",
+      "detail_description": null,
+      "trigger_condition": "每个保单周年日",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "至86岁（下次生日年龄）或基本计划期满",
+      "applicable_to": "保单持有人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": true,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "guaranteed_renewal",
+      "source_pages": [
+        3,
+        12
+      ],
+      "evidence_quote": "我們保證您可於每個保單周年日續保，直至保障年期完結，並受限於當時的保費率。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "health_impairment_option",
+      "feature_name": "「智安排」预设保单服务",
+      "category": "special_option",
+      "feature_type": "value_added_service",
+      "availability": true,
+      "short_description": "可预先设定指示，让指定家人于受保人精神上失去行为能力时，代其申请及领取理赔。",
+      "detail_description": null,
+      "trigger_condition": "受保人精神上失去行为能力，并由指定人士凭2位注册医生报告申请",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "指定人士须年满18岁",
+      "applicable_to": "保单持有人及受保人须为同一人",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "health_impairment_option",
+      "source_pages": [
+        3,
+        10,
+        12
+      ],
+      "evidence_quote": "「智安排」預設保單服務 — 您可預先設定指示，讓指定家人於您不幸精神上失去行為能力時，代您申請及領取理賠",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    }
+  ],
+  "feature_tags": [
+    "severe_cancer_benefit",
+    "multiple_ci_benefit",
+    "guaranteed_renewal",
+    "health_impairment_option"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": false,
+    "has_non_guaranteed_bonus": false,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": true,
+    "has_cancer_multiple_claims": true,
+    "has_heart_stroke_multiple_claims": true,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "pru-easywell-ci-protector.pdf",
+    "source_pdf_path": "pdfs/pru-easywell-ci-protector.pdf",
+    "source_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/product-ecs-ecm-product-brochure.pdf",
+    "source_page_url": "https://www.prudential.com.hk/tc/products/health/critical-illness/easywell-critical-illness-protector/",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "5c3030cc2287e2b89140f87042cbe49973a3aff97718280e81365cce6ae8bef9",
+    "page_count": 17,
+    "text_length": 19385,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "compare_profile.covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "「自主健康」危疾多重保在基本危疾保障計劃外為您亦即受保人提供額外保障，涵蓋癌症、心臟病發作和中風。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.major_illness_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "我們將就「自主健康」危疾多重保每次向您支付保額的100%作為嚴重疾病延伸保障，上限為保額的400%。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.cancer_claim_count": {
+        "source": "local_pdf",
+        "pages": [
+          7,
+          8
+        ],
+        "quote": "最多2次癌症索償以及就心臟病發作或中風合共最多2次索償",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      },
+      "compare_profile.severe_cancer_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          5
+        ],
+        "quote": "假如您不幸確診第3或第4期癌症，我們將一筆過支付保額100%的金額作為",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本含脚注符号/断行，引文取原文可连续匹配部分"
+      },
+      "compare_profile.severe_cancer_claim_count": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "當我們已支付或應支付嚴重癌症保障（只適用於",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本含脚注符号/断行，引文取原文可连续匹配部分"
+      },
+      "compare_profile.cancer_multiple_claim_interval_years": {
+        "source": "local_pdf",
+        "pages": [
+          13
+        ],
+        "quote": "在任何2次診斷之間相隔最少1年",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本含脚注符号/断行，引文取原文可连续匹配部分"
+      },
+      "compare_profile.multiple_claim_total_extra_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "就癌症、心臟病發作和中風提供多次索償保障，賠償總額高達保額的400%，保費相宜",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.multiple_claim_survival_period_required": {
+        "source": "local_pdf",
+        "pages": [
+          13
+        ],
+        "quote": "如要索償嚴重疾病延伸保障，受保人必須於癌症、心臟病發作或中風診斷日期存活。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.policy_term": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "所附之基本計劃的保障年期或直至86歲（下次生日年齡），以較先者為準。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.entry_age_summary": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "1至65歲 港元／美元",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_multiple_claims": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "您可作出多次索償：最多2次癌症索償以及就心臟病發作或中風合共最多2次索償。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "PDF文本层断行或缺字，引文按页面图像核对"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T12:44:43Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]",
+    "note": "PDF 为「自主健康」附加保障系列小册子，涵盖「自主健康」严重癌症保及「自主健康」危疾多重保两项附加保障；产品名沿用来源产品页。PDF 文本层大量字词缺失，已按 2.2 倍渲染页面核对原文。"
+  },
+  "display_features": [
+    {
+      "title": "严重癌症100%",
+      "summary": "确诊第3或第4期癌症，一笔过支付保额100%，保费相宜。",
+      "category": "protection",
+      "priority": 1,
+      "source_tags": [
+        "severe_cancer_benefit"
+      ],
+      "source_paths": [
+        "product_features.severe_cancer_benefit"
+      ]
+    },
+    {
+      "title": "多重危疾400%",
+      "summary": "癌症、心脏病发作及中风多次索偿，赔偿总额高达保额400%。",
+      "category": "protection",
+      "priority": 2,
+      "source_tags": [
+        "multiple_ci_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.multiple_claim_total_extra_percent",
+        "compare_profile.max_total_claim_percent"
+      ]
+    },
+    {
+      "title": "癌症2次+心脏/中风2次",
+      "summary": "最多2次癌症索偿及2次心脏病发作或中风索偿，每次保额100%。",
+      "category": "protection",
+      "priority": 3,
+      "source_tags": [
+        "multiple_ci_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.cancer_claim_count",
+        "compare_profile.heart_stroke_claim_count_total"
+      ]
+    },
+    {
+      "title": "保证每年续保",
+      "summary": "保证可于每个保单周年日续保，保障至86岁或基本计划期满。",
+      "category": "flexibility",
+      "priority": 4,
+      "source_tags": [
+        "guaranteed_renewal"
+      ],
+      "source_paths": [
+        "compare_profile.policy_term"
+      ]
+    },
+    {
+      "title": "智安排预设服务",
+      "summary": "可预设指示，让指定家人于受保人失去行为能力时代办理赔。",
+      "category": "flexibility",
+      "priority": 5,
+      "source_tags": [
+        "health_impairment_option"
+      ],
+      "source_paths": [
+        "product_features.health_impairment_option"
+      ]
+    },
+    {
+      "title": "自选附加保障",
+      "summary": "可按需要选择严重癌症保或危疾多重保，补充现有危疾保障缺口。",
+      "category": "protection",
+      "priority": 6,
+      "source_tags": [],
+      "source_paths": []
+    }
+  ]
+}

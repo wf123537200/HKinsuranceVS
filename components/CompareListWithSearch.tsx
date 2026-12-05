@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import type { Locale } from "@/i18n/config";
+import { salesStatusBadgeLabel } from "@/lib/product-sales-status";
 import InlineSearch from "./InlineSearch";
 import QuickCompareSelector, { type QuickCompareProduct } from "./QuickCompareSelector";
 
@@ -12,6 +14,7 @@ interface Comparison {
   title: string;
   productA: { displayName: string; company: { displayName: string } };
   productB: { displayName: string; company: { displayName: string } };
+  hasDiscontinued?: boolean;
 }
 
 interface Props {
@@ -28,6 +31,8 @@ export default function CompareListWithSearch({
   selectorBasePath,
 }: Props) {
   const tc = useTranslations("common");
+  const locale = useLocale() as Locale;
+  const discontinuedLabel = salesStatusBadgeLabel(locale);
   const [filtered, setFiltered] = useState(comparisons);
 
   // Adapt comparisons to work with InlineSearch
@@ -64,7 +69,14 @@ export default function CompareListWithSearch({
               href={`/compare/${comp.slug}`}
               className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all"
             >
-              <h3 className="font-semibold text-gray-900 text-sm mb-1">{comp.title}</h3>
+              <h3 className="font-semibold text-gray-900 text-sm mb-1">
+                {comp.title}
+                {comp.hasDiscontinued && (
+                  <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+                    {discontinuedLabel}
+                  </span>
+                )}
+              </h3>
               <p className="text-xs text-gray-500">{comp.productA.displayName} {tc("vs")} {comp.productB.displayName}</p>
             </Link>
           ))}

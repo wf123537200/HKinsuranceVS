@@ -1,0 +1,645 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "pingan-yuxiang-xiyue",
+    "slug": "pingan-yuxiang-xiyue",
+    "product_name": "平安御享禧越终身寿险（分红型）",
+    "product_name_en": null,
+    "company_slug": "ping-an",
+    "company_name": "中国平安",
+    "region": "Mainland China",
+    "category": "savings",
+    "category_zh": "储蓄险",
+    "subcategory": "whole_life_savings",
+    "policy_currency": [
+      "CNY"
+    ],
+    "policy_term": "终身",
+    "premium_term": null,
+    "entry_age": "0周岁（须出生满28日）至70周岁；可同时为两名被保险人投保。",
+    "payment_mode": null,
+    "local_pdf_path": "/pdfs/pingan-yuxiang-xiyue.pdf",
+    "source_pdf_filename": "pingan-yuxiang-xiyue.pdf",
+    "is_hot_discussed": false,
+    "market_attention": null,
+    "product_name_zh_cn": "平安御享禧越终身寿险（分红型）",
+    "product_name_zh_hk": "平安御享禧越终身寿险（分红型）",
+    "display_name": "平安御享禧越终身寿险（分红型）"
+  },
+  "core": {
+    "critical_illness_core": null,
+    "savings_core": {
+      "has_guaranteed_cash_value": true,
+      "has_non_guaranteed_bonus": true,
+      "bonus_types": [
+        "现金红利"
+      ],
+      "highest_illustrated_irr": null,
+      "guaranteed_irr": null,
+      "highest_illustrated_return_multiple": 5.38,
+      "has_partial_withdrawal": true,
+      "has_policy_loan": true
+    }
+  },
+  "modules": {
+    "participating_savings_module": {
+      "available": true,
+      "bonus_types": [
+        "现金红利"
+      ]
+    },
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": true,
+      "has_partial_withdrawal": true,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": true,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "红利非保证，某些年度可能为零",
+        "犹豫期后退保可能遭受损失",
+        "保单贷款未偿还会影响合同效力"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "savings",
+    "product_type": "whole_life_savings",
+    "company_slug": "ping-an",
+    "product_slug": "pingan-yuxiang-xiyue",
+    "policy_term": "终身",
+    "premium_terms": null,
+    "entry_age_summary": "0周岁（须出生满28日）至70周岁。",
+    "currencies": [
+      "CNY"
+    ],
+    "risk_summary": [
+      "红利非保证，某些年度可能为零",
+      "犹豫期后退保可能遭受损失",
+      "保单贷款未偿还会影响合同效力"
+    ],
+    "minimum_premium_summary": null,
+    "minimum_sum_assured_summary": null,
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "bonus_types": [
+      "现金红利"
+    ],
+    "bonus_type_summary": "现金红利（非保证），红利来源于死差益与利差益。",
+    "bonus_declaration_summary": "每年根据分红保险业务实际经营状况确定红利分配方案，红利不保证。",
+    "has_bonus_lock_in": false,
+    "bonus_lock_in_summary": null,
+    "has_bonus_unlock": false,
+    "bonus_unlock_summary": null,
+    "has_value_protection_account": false,
+    "value_protection_account_summary": null,
+    "has_partial_withdrawal": true,
+    "partial_withdrawal_summary": "可申请减少累积交清增额基本保险金额，领取对应现金价值。",
+    "has_regular_withdrawal": false,
+    "regular_withdrawal_summary": null,
+    "has_policy_loan": true,
+    "policy_loan_summary": "最高可贷现金价值扣除欠款后的80%，每次最长6个月。",
+    "policy_loan_max_percent": 80,
+    "policy_loan_term_months": 6,
+    "premium_discount_summary": null,
+    "supports_currency_switch": false,
+    "currency_switch_summary": null,
+    "currency_switch_start_year": null,
+    "supports_policy_split": false,
+    "policy_split_summary": null,
+    "policy_split_start_year": null,
+    "supports_change_insured": false,
+    "change_insured_summary": null,
+    "supports_second_insured": true,
+    "second_insured_summary": "投保时可设两名被保险人；第5个保单周年日后可申请减少一名。",
+    "second_insured_count_max": 2,
+    "second_insured_reduction_start_year": 5,
+    "supports_second_policyholder": false,
+    "second_policyholder_summary": null,
+    "has_death_benefit": true,
+    "death_benefit_summary": "按年龄给付所交保费的160%/140%/120%；当年度保额年复利递增1.75%。",
+    "death_benefit_premium_percent": 160,
+    "death_benefit_premium_percent_18_40": 160,
+    "death_benefit_premium_percent_41_60": 140,
+    "death_benefit_premium_percent_61_plus": 120,
+    "sum_assured_growth_percent": 1.75,
+    "sum_assured_growth_summary": "当年度保额=基本保险金额×(1+1.75%)^(n-1)，n为保单年度数。",
+    "has_death_benefit_payment_option": false,
+    "death_benefit_payment_summary": null,
+    "has_beneficiary_flexible_option": true,
+    "beneficiary_option_summary": "身故金可给付指定受益人，实现定向传承。",
+    "has_terminal_illness_benefit": false,
+    "terminal_illness_summary": null,
+    "highest_illustrated_irr": null,
+    "guaranteed_irr": null,
+    "highest_illustrated_return_multiple": 5.38,
+    "illustrated_break_even_year": 8,
+    "guaranteed_break_even_year": 10,
+    "investment_allocation_summary": "投资于流动性、固定收益、权益、不动产及其他金融资产。",
+    "equity_allocation_max_percent": null,
+    "covered_illness_total": null,
+    "major_illness_count": null,
+    "early_stage_illness_count": null,
+    "moderate_illness_count": null,
+    "child_illness_count": null,
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false
+  },
+  "product_features": [
+    {
+      "feature_id": "death_benefit",
+      "feature_name": "终身身故保障与定向传承",
+      "category": "protection",
+      "feature_type": "death_benefit",
+      "availability": true,
+      "short_description": "终身享有身故保障，身故金可给付指定受益人，延续对家人的关爱。",
+      "detail_description": "身故保险金按被保险人身故时到达年龄给付所交保险费的160%/140%/120%，当年度保额按基本保险金额每年复利1.75%递增。",
+      "trigger_condition": "被保险人身故",
+      "benefit_amount": "所交保费的160%/140%/120%与当年度保额等合同约定利益",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 1,
+      "compare_key": "death_benefit",
+      "source_pages": [
+        1,
+        2
+      ],
+      "evidence_quote": "终身享有身故保障，身故金可给付指定受益人，延续对家人的关爱。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "participating_dividend",
+      "feature_name": "保单分红",
+      "category": "savings",
+      "feature_type": "participating_dividend",
+      "availability": true,
+      "short_description": "在确定利益基础上，享有参与分配分红保险业务可分配盈余的权利。",
+      "detail_description": "红利分配方式为现金红利，来源于死差益和利差益；每年根据实际经营状况确定分配方案，红利不保证。",
+      "trigger_condition": "保险公司每年确定红利分配方案",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "has_non_guaranteed_bonus",
+      "source_pages": [
+        1,
+        5
+      ],
+      "evidence_quote": "在合同保险期间内，我们每年根据分红保险业务的实际经营状况确定红利分配方案。 保单红利是不保证的。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "dual_insured",
+      "feature_name": "双被保人设计",
+      "category": "flexibility",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "一张保单可同时设置两名被保险人，延长当年度保额及现金价值的增长周期。",
+      "detail_description": "投保时可同时为两名被保险人投保；第5个保单周年日后，两名被保险人均生存时可申请减少一名被保险人。两人同时身故或无法确定先后顺序时，按约定分别计算身故保险金并取较大值给付，并按规定比例分配。",
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "投保人可为本人及家庭成员投保",
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "supports_second_insured",
+      "source_pages": [
+        1,
+        7
+      ],
+      "evidence_quote": "一张保单可同时设置两名被保险人，若父母之一和孩子同为被保人，可延长当年度保额 及现金价值的增长周期。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "paid_up_addition",
+      "feature_name": "红利购买交清增额保险",
+      "category": "savings",
+      "feature_type": "dividend_option",
+      "availability": true,
+      "short_description": "可选择以红利作为一次交清净保费购买交清增额保险，增加累积交清增额基本保险金额。",
+      "detail_description": "红利领取方式可选累积生息或购买交清增额保险；交清增额保险对应身故保险金按合同约定计算。",
+      "trigger_condition": "投保时选择购买交清增额保险且产生红利",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "has_non_guaranteed_bonus",
+      "source_pages": [
+        5,
+        6
+      ],
+      "evidence_quote": "购买交清增额保险：依据被保险人当时的年龄，以红利作为一次交清的净保险费购买交清增额保险，增加合同的累积交清增额基本保险金额。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "policy_loan",
+      "feature_name": "保单贷款",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "支持保单贷款，贷款金额不超过现金价值扣除欠款后的80%，每次最长6个月。",
+      "detail_description": null,
+      "trigger_condition": "经保险公司审核同意",
+      "benefit_amount": null,
+      "benefit_limit": "现金价值扣除各项欠款后的80%",
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": true,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "policy_loan",
+      "source_pages": [
+        3
+      ],
+      "evidence_quote": "保单贷款： 经我们审核同意后您可办理保单贷款。贷款金额不超过申请贷款时保险合同现金价值 的 80% 扣除各项欠款后的余额 ， 每次贷款期限最长不超过 6 个月",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    },
+    {
+      "feature_id": "partial_withdrawal",
+      "feature_name": "减保领取现金价值",
+      "category": "liquidity",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可申请减少累积交清增额基本保险金额，保险公司给付减少部分对应的现金价值。",
+      "detail_description": null,
+      "trigger_condition": "投保人申请减少累积交清增额基本保险金额",
+      "benefit_amount": "减少部分对应的现金价值",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": true,
+      "affects_death_benefit": true,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 6,
+      "compare_key": "partial_withdrawal",
+      "source_pages": [
+        6
+      ],
+      "evidence_quote": "若您申请减少累积交清增额基本保险金额 ， 我 们将给付累积交清增额基本保险金额减少部分对应的现金价值。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete_sentence"
+      }
+    }
+  ],
+  "feature_tags": [
+    "death_benefit",
+    "participating_dividend",
+    "dual_insured",
+    "paid_up_addition",
+    "policy_loan",
+    "partial_withdrawal"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": true,
+    "has_non_guaranteed_bonus": true,
+    "has_partial_withdrawal": true,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": true,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": true,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "pingan-yuxiang-xiyue.pdf",
+    "source_pdf_path": "pdfs/pingan-yuxiang-xiyue.pdf",
+    "source_url": "https://life.pingan.com/ilife-home/product/getPlanClausePdf?planCode=1858&versionNo=1858-1&attachmentType=7",
+    "source_page_url": "https://life.pingan.com/",
+    "source_kind": "official-link",
+    "source_pdf_sha256": "2a72dbe96b3cb2efd9cd6f9d77e2188459d8e3a77486e06b3fbeb1dede604154",
+    "page_count": 10,
+    "text_length": 9106,
+    "extraction_confidence": "high",
+    "missing_fields": [
+      "premium_terms",
+      "highest_illustrated_irr",
+      "guaranteed_irr",
+      "equity_allocation_max_percent"
+    ],
+    "field_evidence": {
+      "base.entry_age": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "投保范围 0 周岁（须出生满 28 日） -70 周岁； 投保时您可以为一名被保险人投保合同，也可以同时为两名被保险人投保合同",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_non_guaranteed_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          1,
+          5
+        ],
+        "quote": "本产品为分红保险，保单持有人可以保单红利的形式享有保险公司 分红型保险产品的盈余分配权，未来的保单红利为非保证利益",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.death_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "所交保险费的一定比例 ： 根据被保 险 人身故当时到达年龄 ， 18 周岁 （ 含 ） -40 周岁 （ 含 ） /41 周岁（含） -60 周岁（含） /61 周岁及以上，分别为所交保险费的 160%/140%/120% 。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.sum_assured_growth_percent": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "当年度保额 = 被保险人身故当时合同的基本保险金额 × （ 1+1.75% ） (n-1) ,n 为被保险人 身故当时的保单年度数。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_policy_loan": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "保单贷款： 经我们审核同意后您可办理保单贷款。贷款金额不超过申请贷款时保险合同现金价值 的 80% 扣除各项欠款后的余额 ， 每次贷款期限最长不超过 6 个月",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.policy_loan_max_percent": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "贷款金额不超过申请贷款时保险合同现金价值 的 80% 扣除各项欠款后的余额 ， 每次贷款期限最长不超过 6 个月",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.supports_second_insured": {
+        "source": "local_pdf",
+        "pages": [
+          1,
+          7
+        ],
+        "quote": "一张保单可同时设置两名被保险人，若父母之一和孩子同为被保人，可延长当年度保额 及现金价值的增长周期。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.second_insured_reduction_start_year": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "若合同被保险人为两人， 在合同第   5   个保单周年日后，当两名被保险人均生存时，您可 以向我们申请减少一名被保险人",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_partial_withdrawal": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "若您申请减少累积交清增额基本保险金额 ， 我 们将给付累积交清增额基本保险金额减少部分对应的现金价值。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.highest_illustrated_return_multiple": {
+        "source": "local_pdf",
+        "pages": [
+          9,
+          10
+        ],
+        "quote": "王先生 （ 4 0 周岁 ） 为自己投保 平安御享禧越终身寿险 （ 分红型 ） ， 交费期 8 年 ， 年交保 费 5 万元 ， 基 本保险金额约为 33.62 万元",
+        "confidence": "medium",
+        "method": "agent_read",
+        "note": "brochure-calculated",
+        "calculation": "第65保单年度生存总利益2,152,444元÷累计保费400,000元=5.38倍"
+      },
+      "compare_profile.illustrated_break_even_year": {
+        "source": "local_pdf",
+        "pages": [
+          9,
+          10
+        ],
+        "quote": "王先生 （ 4 0 周岁 ） 为自己投保 平安御享禧越终身寿险 （ 分红型 ） ， 交费期 8 年 ， 年交保 费 5 万元 ， 基 本保险金额约为 33.62 万元 , 红利领取方式为购买交清增额保险 。",
+        "confidence": "medium",
+        "method": "agent_read",
+        "note": "brochure-calculated",
+        "calculation": "含分红生存总利益第8保单年度408,623元首次超过累计保费400,000元"
+      },
+      "compare_profile.guaranteed_break_even_year": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "10   0   400000   432715   592446   4372   27508   400269   560000   0   0",
+        "confidence": "medium",
+        "method": "agent_read",
+        "note": "brochure-calculated",
+        "calculation": "保证生存总利益第10保单年度400,269元首次超过累计保费400,000元"
+      },
+      "compare_profile.investment_allocation_summary": {
+        "source": "local_pdf",
+        "pages": [
+          9
+        ],
+        "quote": "投资工具 ： 包括流动性资产 、 固定收益类资产 、 权益类资产 、 不动产类资产和其他金 融资产。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.policy_loan_term_months": {
+        "source": "local_pdf",
+        "pages": [
+          3
+        ],
+        "quote": "每次贷款期限最长不超过 6 个月",
+        "confidence": "high"
+      },
+      "compare_profile.second_insured_count_max": {
+        "source": "local_pdf",
+        "pages": [
+          1
+        ],
+        "quote": "一张保单可同时设置两名被保险人",
+        "confidence": "high"
+      },
+      "compare_profile.death_benefit_premium_percent_18_40": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "18 周岁 （ 含 ） -40 周岁 （ 含 ）  /41 周岁（含） -60 周岁（含） /61 周岁及以上，分别为所交保险费的 160%/140%/120%",
+        "confidence": "high"
+      },
+      "compare_profile.death_benefit_premium_percent_41_60": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "18 周岁 （ 含 ） -40 周岁 （ 含 ）  /41 周岁（含） -60 周岁（含） /61 周岁及以上，分别为所交保险费的 160%/140%/120%",
+        "confidence": "high"
+      },
+      "compare_profile.death_benefit_premium_percent_61_plus": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "18 周岁 （ 含 ） -40 周岁 （ 含 ）  /41 周岁（含） -60 周岁（含） /61 周岁及以上，分别为所交保险费的 160%/140%/120%",
+        "confidence": "high"
+      },
+      "compare_profile.sum_assured_growth_summary": {
+        "source": "local_pdf",
+        "pages": [
+          2
+        ],
+        "quote": "当年度保额 = 被保险人身故当时合同的基本保险金额 × （ 1+1.75% ） (n-1)",
+        "confidence": "high"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T00:00:00.000Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "终身身故保障",
+      "summary": "终身享有身故保障，身故金可给付指定受益人，实现定向传承。",
+      "category": "protection",
+      "priority": 1,
+      "source_tags": [
+        "death_benefit"
+      ],
+      "source_paths": [
+        "compare_profile.has_death_benefit",
+        "compare_profile.death_benefit_summary"
+      ]
+    },
+    {
+      "title": "保单分红",
+      "summary": "在确定利益基础上分享分红保险业务可分配盈余，红利非保证。",
+      "category": "savings",
+      "priority": 2,
+      "source_tags": [
+        "participating_dividend"
+      ],
+      "source_paths": [
+        "compare_profile.has_non_guaranteed_bonus",
+        "compare_profile.bonus_type_summary"
+      ]
+    },
+    {
+      "title": "双被保人设计",
+      "summary": "一张保单可设两名被保险人，延长保额与现金价值增长周期。",
+      "category": "flexibility",
+      "priority": 3,
+      "source_tags": [
+        "dual_insured"
+      ],
+      "source_paths": [
+        "compare_profile.supports_second_insured"
+      ]
+    },
+    {
+      "title": "保额复利递增",
+      "summary": "当年度保额按基本保险金额每年复利1.75%递增。",
+      "category": "savings",
+      "priority": 4,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.sum_assured_growth_percent"
+      ]
+    },
+    {
+      "title": "红利领取灵活",
+      "summary": "可选累积生息或购买交清增额保险，增加累积交清增额基本保险金额。",
+      "category": "flexibility",
+      "priority": 5,
+      "source_tags": [
+        "paid_up_addition"
+      ],
+      "source_paths": [
+        "compare_profile.has_partial_withdrawal"
+      ]
+    },
+    {
+      "title": "保单贷款",
+      "summary": "最高可贷现金价值的80%，每次贷款期限最长6个月。",
+      "category": "liquidity",
+      "priority": 6,
+      "source_tags": [
+        "policy_loan"
+      ],
+      "source_paths": [
+        "compare_profile.has_policy_loan",
+        "compare_profile.policy_loan_max_percent"
+      ]
+    }
+  ]
+}

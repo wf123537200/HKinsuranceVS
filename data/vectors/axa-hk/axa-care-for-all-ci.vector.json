@@ -1,0 +1,694 @@
+{
+  "product_vector_version": "2.18",
+  "base": {
+    "product_id": "axa-care-for-all-ci",
+    "slug": "axa-care-for-all-ci",
+    "product_name": "盛满爱危疾保障",
+    "product_name_en": "Care For All Critical Illness Protection",
+    "company_slug": "axa-hk",
+    "company_name": "安盛香港",
+    "region": "Hong Kong",
+    "category": "critical_illness",
+    "category_zh": "重疾险",
+    "subcategory": "critical_illness",
+    "policy_currency": [
+      "HKD",
+      "MOP",
+      "USD"
+    ],
+    "policy_term": "每年续保或10年续保，保障至100岁",
+    "premium_term": [
+      "每年续保",
+      "10年续保"
+    ],
+    "entry_age": "投保年龄18至80岁。",
+    "payment_mode": {
+      "modes": [
+        "月缴",
+        "半年缴",
+        "年缴"
+      ]
+    },
+    "local_pdf_path": "/pdfs/axa-care-for-all-ci.pdf",
+    "source_pdf_filename": "axa-care-for-all-ci.pdf",
+    "is_hot_discussed": false,
+    "product_name_zh_cn": "盛满爱危疾保障",
+    "product_name_zh_hk": "盛滿愛危疾保障",
+    "display_name": "盛满爱危疾保障"
+  },
+  "core": {
+    "critical_illness_core": {
+      "covered_illness_total": 4,
+      "major_illness_count": 4,
+      "early_stage_illness_count": 0,
+      "moderate_illness_count": null,
+      "child_illness_count": null,
+      "has_multiple_claims": false,
+      "has_cancer_multiple_claims": false,
+      "has_heart_stroke_multiple_claims": false,
+      "has_icu_benefit": false
+    },
+    "savings_core": null
+  },
+  "modules": {
+    "participating_savings_module": null,
+    "life_protection_module": {
+      "has_death_benefit": true
+    },
+    "policy_liquidity_module": {
+      "has_policy_loan": false,
+      "has_partial_withdrawal": false,
+      "has_regular_withdrawal": false
+    },
+    "policy_flexibility_module": {
+      "supports_currency_switch": false,
+      "supports_policy_split": false,
+      "supports_change_insured": false,
+      "supports_second_insured": false,
+      "supports_second_policyholder": false
+    },
+    "use_case_module": null,
+    "risk_module": {
+      "risk_summary": [
+        "纯危疾保险无储蓄成分，保费不累积现金价值",
+        "保费率并非保证，续保时按年龄调整",
+        "等候期内出现病征或确诊不获赔偿",
+        "外币保单须承受汇率风险"
+      ]
+    }
+  },
+  "compare_profile": {
+    "product_category": "critical_illness",
+    "product_type": "critical_illness",
+    "company_slug": "axa-hk",
+    "product_slug": "axa-care-for-all-ci",
+    "policy_term": "每年续保或10年续保，保障至100岁",
+    "premium_terms": [
+      "每年续保",
+      "10年续保"
+    ],
+    "entry_age_summary": "投保年龄18至80岁。",
+    "currencies": [
+      "HKD",
+      "MOP",
+      "USD"
+    ],
+    "minimum_sum_assured_summary": "最低保额120,000港元/120,000澳门元/15,000美元。",
+    "has_guaranteed_cash_value": false,
+    "has_non_guaranteed_bonus": false,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "covered_illness_total": 4,
+    "major_illness_count": 4,
+    "early_stage_illness_count": 0,
+    "moderate_illness_count": null,
+    "child_illness_count": null,
+    "major_illness_payout_percent": 100,
+    "major_illness_payout_summary": "受保严重疾病赔付保额100%，首个保单年度为50%。",
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false,
+    "max_total_claim_percent": 150,
+    "max_claim_count_summary": "严重疾病最多索偿1次；挚守护第10个保单周年日后及75岁起额外50%。",
+    "death_benefit_percent": 100,
+    "death_benefit_summary": "挚守护身故100%保额，首年50%、意外100%；其他级别恩恤金10,000港元/10,000澳门元/1,250美元。",
+    "post_claim_status_summary": "严重疾病保险赔偿最多索偿一次，赔偿支付后身故保障自动终止。",
+    "extra_benefit_percent": 50,
+    "extra_benefit_summary": "挚守护于第10个保单周年日后及75岁起，严重疾病或身故赔偿额外50%。",
+    "healthcare_service_summary": "提供一站式支援服务，涵盖日常不适及突发紧急情况。",
+    "risk_summary": [
+      "纯危疾保险无储蓄成分，保费不累积现金价值。",
+      "保费率并非保证，续保时按被保人年龄调整。",
+      "等候期内出现病征、接受治疗或确诊不获赔偿。",
+      "保单货币非本地货币时须承受汇率风险。"
+    ]
+  },
+  "product_features": [
+    {
+      "feature_id": "simplified_underwriting",
+      "feature_name": "简易核保",
+      "category": "underwriting",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "只需回答过去两年健康状况的几条问题，无需验身，可承保投保前已存在的情况。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": null,
+      "display_priority": 1,
+      "compare_key": "simplified_underwriting",
+      "source_pages": [
+        2,
+        3
+      ],
+      "evidence_quote": "「 盛滿愛 」 同時適合有健康風險的人士，設計簡單易明及具透明度。計劃不僅承保 受保前已存在的情況，即使有過往病歷，我們都有機會為您提供合適的保障級別。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "guaranteed_renewal",
+      "feature_name": "保证续保",
+      "category": "renewal",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "选择每年或10年续保后，不论健康状况如何变化，均可保证续保至100岁。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "100岁",
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 2,
+      "compare_key": "guaranteed_renewal",
+      "source_pages": [
+        7
+      ],
+      "evidence_quote": "當 您 在 投 保 時 選 擇 了保 單 年 期 - 每 年 續 保 或 ��年續保，無論您的健康狀況隨後有任何變化， 您 都享有保證 續 保的權利   直至被保 人�� �歲",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "extra_benefit",
+      "feature_name": "挚守护额外保障",
+      "category": "protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "挚守护客户于第10个保单周年日后及75岁起，严重疾病或身故赔偿可获额外50%保额。",
+      "detail_description": null,
+      "trigger_condition": "第10个保单周年日后及被保人75岁起（以较后者为准），支付严重疾病或身故赔偿时",
+      "benefit_amount": "保额50%",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": "75岁起",
+      "applicable_to": "盛满爱-挚守护",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": true,
+      "is_contractual": true,
+      "display_priority": 3,
+      "compare_key": "extra_benefit",
+      "source_pages": [
+        9,
+        12
+      ],
+      "evidence_quote": "在第��個保單週年日後及 於被保人��歲   �   起 （以日期較後者為準） ，當嚴重疾病保險賠償或身故保險賠償 （視乎情況而定） 應予支付時，您將 可獲得相當於保額 ��% 的額外保險賠償。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "loyalty_bonus",
+      "feature_name": "长期客户奖赏",
+      "category": "premium_payment",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "由第10个保单周年日起，每个保单周年日可获相当于年度化保费20%的奖赏。",
+      "detail_description": null,
+      "trigger_condition": "第10个保单周年日起及其后每个保单周年日",
+      "benefit_amount": "年度化保费20%",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": "所有保障级别",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": "奖赏存入保费储备金户口，用作抵销日后保费",
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 4,
+      "compare_key": "loyalty_bonus",
+      "source_pages": [
+        9,
+        12,
+        16
+      ],
+      "evidence_quote": "由第��個保單週年日起及其後 每個保單週年日，您將獲得相等於��%年度化保費   的獎賞，作為您對我們堅定支持的回報。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "premium_rebate",
+      "feature_name": "健康奖赏及保费回赠",
+      "category": "health_service",
+      "feature_type": "value_added_service",
+      "availability": true,
+      "short_description": "第1、3、5个保单年度完成免费体检可获10%保费回赠；AXA Goal Lite达标可再获10%。",
+      "detail_description": null,
+      "trigger_condition": "指定换领期内完成免费身体检查；每个会籍年度达到最少125日达标日数（每日步行10,000步或以上）",
+      "benefit_amount": "每年最高20%，连同长期客户奖赏最高30%",
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": "保费回赠用作支付日后保费",
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 5,
+      "compare_key": "premium_rebate",
+      "source_pages": [
+        8,
+        10
+      ],
+      "evidence_quote": "在第1、第3及第5個保單年度， 如果 您 每 次 完 成 免 費 身 體 檢查，您將獲得額外��% 的 保 費 回 贈。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "plan_upgrade_option",
+      "feature_name": "保障升级选项",
+      "category": "flexibility",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "心意保及癌症保客户可于第3或第5个保单周年日，经重新核保升级至全守护。",
+      "detail_description": null,
+      "trigger_condition": "免费或自费身体检查结果满意，并于第3或第5个保单周年日前30日内申请",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": "更改计划日期起90日等候期",
+      "age_limit": null,
+      "applicable_to": "盛满爱-心意保、盛满爱-癌症保",
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": true,
+      "display_priority": 6,
+      "compare_key": "plan_upgrade_option",
+      "source_pages": [
+        4,
+        8,
+        16
+      ],
+      "evidence_quote": "如果在身體檢查中得到滿意的 結果，於第�個或第�個保單 週 年 日 ， 您可申請透過重新核保 升級 保障至 「盛滿愛 - 全守護」",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "health_impairment_option",
+      "feature_name": "指定代领人申请",
+      "category": "special_option",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "可预先委任指定代领人，在被保人精神上失去行为能力时代为申索及领取严重疾病赔偿。",
+      "detail_description": "指定代领人只可代为申请及领取严重疾病赔偿，不可行使其他保单权利。",
+      "trigger_condition": "被保人于精神上失去行为能力或丧失独立生活能力",
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 7,
+      "compare_key": "health_impairment_option",
+      "source_pages": [
+        7
+      ],
+      "evidence_quote": "「 盛滿愛 」 特設 「指定代領人申請」 ，您可預先委任 一 位 指 定 人 士 (「指 定代 領 人 」 )   作 為 嚴 重 疾 病 保險賠償的代領人 。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "healthcare_service",
+      "feature_name": "一站式支援服务",
+      "category": "health_service",
+      "feature_type": "value_added_service",
+      "availability": true,
+      "short_description": "提供一站式支援服务，涵盖日常不适及突发紧急情况。",
+      "detail_description": null,
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": null,
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": false,
+      "is_contractual": false,
+      "display_priority": 8,
+      "compare_key": "healthcare_service",
+      "source_pages": [
+        10
+      ],
+      "evidence_quote": "無論是日常的小不適還是突發的緊急情況，我們的一站式支援服務將隨時伸出援手，為您提供周全的照顧和可靠的支援。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    },
+    {
+      "feature_id": "waiting_period",
+      "feature_name": "90日等候期",
+      "category": "protection",
+      "feature_type": "policy_option",
+      "availability": true,
+      "short_description": "保单生效或更改计划日期起设90日等候期，期内出现病征或确诊不获严重疾病赔偿。",
+      "detail_description": "因意外直接导致的严重疾病不受等候期限制；全守护原有计划下已受保的严重疾病亦不受限。",
+      "trigger_condition": null,
+      "benefit_amount": null,
+      "benefit_limit": null,
+      "waiting_period": "90日",
+      "age_limit": null,
+      "applicable_to": null,
+      "affects_cash_value": null,
+      "affects_death_benefit": null,
+      "affects_premium": null,
+      "affects_policy_status": null,
+      "is_guaranteed": null,
+      "is_contractual": true,
+      "display_priority": 9,
+      "compare_key": "waiting_period",
+      "source_pages": [
+        11,
+        14
+      ],
+      "evidence_quote": "自 「 盛滿愛 - 摯守護 」 、 「 盛滿愛 - 心意保 」 及 「 盛滿愛 - 癌症保 」 的生效日期起或自 「 盛滿愛 - 全守護 」 的更改計劃日期起 （視情況而定） 設有90天等候期。",
+      "extraction_quality": {
+        "short_description_status": "normalized_complete"
+      }
+    }
+  ],
+  "feature_tags": [
+    "simplified_underwriting",
+    "guaranteed_renewal",
+    "extra_benefit",
+    "loyalty_bonus",
+    "premium_rebate",
+    "plan_upgrade_option",
+    "health_impairment_option",
+    "healthcare_service",
+    "waiting_period"
+  ],
+  "comparison_flags": {
+    "has_guaranteed_cash_value": false,
+    "has_non_guaranteed_bonus": false,
+    "has_partial_withdrawal": false,
+    "has_regular_withdrawal": false,
+    "has_policy_loan": false,
+    "supports_currency_switch": false,
+    "supports_policy_split": false,
+    "supports_change_insured": false,
+    "supports_second_insured": false,
+    "supports_second_policyholder": false,
+    "has_multiple_claims": false,
+    "has_cancer_multiple_claims": false,
+    "has_heart_stroke_multiple_claims": false,
+    "has_icu_benefit": false
+  },
+  "source_trace": {
+    "source_type": "official_pdf",
+    "source_pdf": "axa-care-for-all-ci.pdf",
+    "source_pdf_path": "pdfs/axa-care-for-all-ci.pdf",
+    "source_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/rhdAinxjqQ3K6PeT_LPPM889-2608CCareForAllCriticalIllnessPlanProductbrochure_HK%26MA-Chi-.pdf",
+    "source_page_url": "https://www.axa.com.hk/zh/care-for-all-critical-illness-plan",
+    "source_kind": "official-pdf",
+    "source_pdf_sha256": "94da7d3396ce9d973eea89e34c51c4c5049c01466de5057c4caa7b0c6a84fc1a",
+    "page_count": 19,
+    "text_length": 13544,
+    "extraction_confidence": "high",
+    "missing_fields": [],
+    "field_evidence": {
+      "compare_profile.covered_illness_total": {
+        "source": "local_pdf",
+        "pages": [
+          4,
+          6
+        ],
+        "quote": "提供多種保障級別，重點保障癌症   � 、心臟病發作、中風及嚴重認知障礙症",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.major_illness_payout_percent": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "若被保人患上任何一項受保嚴重疾病，將支付���%   �   保額 (a)   的賠償",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为100%"
+      },
+      "compare_profile.has_multiple_claims": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "在嚴重疾病保險賠償下，您最多只可提出一次索償。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.has_guaranteed_cash_value": {
+        "source": "local_pdf",
+        "pages": [
+          6
+        ],
+        "quote": "由於 「 盛滿愛 」 這種純危疾保險並沒有儲蓄成份，會收取 相對較低保費",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.death_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "將支付���%保額 (b)  的身故保險賠償",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为100%"
+      },
+      "compare_profile.extra_benefit_percent": {
+        "source": "local_pdf",
+        "pages": [
+          9,
+          12
+        ],
+        "quote": "在第��個保單週年日後及 於被保人��歲   �   起 （以日期較後者為準） ，當嚴重疾病保險賠償或身故保險賠償 （視乎情況而定） 應予支付時，您將 可獲得相當於保額 ��% 的額外保險賠償。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为第10个保单周年日、75岁及50%"
+      },
+      "compare_profile.death_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          12
+        ],
+        "quote": "將支付���%保額 (b)  的身故保險賠償   �,� 將支付��,���港元 / ��,���澳門元 +   / �,���美元的 恩恤身故賠償",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对：挚守护身故100%保额，首年非意外50%、意外100%；恩恤金10,000港元/10,000澳门元/1,250美元"
+      },
+      "compare_profile.post_claim_status_summary": {
+        "source": "local_pdf",
+        "pages": [
+          16
+        ],
+        "quote": "當嚴重疾病保險賠償再無保險賠償應予支付時，身故保險賠償或恩恤身故賠償將自動終止。",
+        "confidence": "high",
+        "method": "agent_read"
+      },
+      "compare_profile.max_total_claim_percent": {
+        "source": "local_pdf",
+        "pages": [
+          9,
+          12
+        ],
+        "quote": "嚴重疾病保險賠償100%保額，另於第10個保單周年日後及75歲起額外50%保額",
+        "confidence": "medium",
+        "method": "agent_read",
+        "note": "derived：由100%严重疾病赔偿与50%额外保障相加得出；文本层缺字，按页面图像核对"
+      },
+      "compare_profile.minimum_sum_assured_summary": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "最低 保額   ���,���港元 / ���,���澳門元 / ��,���美元",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为120,000港元/120,000澳门元/15,000美元"
+      },
+      "compare_profile.policy_term": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "保險保障期 / 保費繳付年期   直至���歲",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为直至100岁"
+      },
+      "base.entry_age": {
+        "source": "local_pdf",
+        "pages": [
+          11
+        ],
+        "quote": "繕發年齡   �� ‒ ��歲",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为18至80岁"
+      },
+      "compare_profile.healthcare_service_summary": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "無論是日常的小不適還是突發的緊急情況，我們的一站式支援服務將隨時伸出援手，為您提供周全的照顧和可靠的支援。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字与断行，引文按第10页页面图像核对"
+      },
+      "product_features.guaranteed_renewal": {
+        "source": "local_pdf",
+        "pages": [
+          7
+        ],
+        "quote": "當 您 在 投 保 時 選 擇 了保 單 年 期 - 每 年 續 保 或 ��年續保，無論您的健康狀況隨後有任何變化， 您 都享有保證 續 保的權利   直至被保 人�� �歲",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为10年续保及100岁"
+      },
+      "product_features.loyalty_bonus": {
+        "source": "local_pdf",
+        "pages": [
+          9,
+          16
+        ],
+        "quote": "由第��個保單週年日起及其後 每個保單週年日，您將獲得相等於��%年度化保費   的獎賞",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为第10个保单周年日及20%"
+      },
+      "product_features.premium_rebate": {
+        "source": "local_pdf",
+        "pages": [
+          8,
+          10
+        ],
+        "quote": "在第1、第3及第5個保單年度， 如果 您 每 次 完 成 免 費 身 體 檢查，您將獲得額外��% 的 保 費 回 贈。",
+        "confidence": "high",
+        "method": "agent_read",
+        "note": "文本层缺字，按页面图像核对为额外10%、每年最高20%及最高30%"
+      }
+    }
+  },
+  "extraction_meta": {
+    "extracted_at": "2026-12-05T00:00:00Z",
+    "method": "agent_skill_v2.18: agent 按官方手册逐页阅读并结构化抽取",
+    "schema_policy": "core comparable fields in compare_profile; special features in product_features[] and feature_tags[]"
+  },
+  "display_features": [
+    {
+      "title": "投保简单无需验身",
+      "summary": "只需回答过去两年健康状况的几条问题，无需验身，可承保已存在病症。",
+      "category": "protection",
+      "priority": 1,
+      "source_tags": [
+        "simplified_underwriting"
+      ],
+      "source_paths": [
+        "product_features.simplified_underwriting"
+      ]
+    },
+    {
+      "title": "四大严重疾病保障",
+      "summary": "重点保障癌症、心脏病发作、中风及严重认知障碍症，保障至100岁。",
+      "category": "protection",
+      "priority": 2,
+      "source_tags": [],
+      "source_paths": [
+        "compare_profile.covered_illness_total",
+        "compare_profile.major_illness_payout_percent"
+      ]
+    },
+    {
+      "title": "保证续保至100岁",
+      "summary": "选择每年或10年续保，不论健康状况变化均保证续保。",
+      "category": "protection",
+      "priority": 3,
+      "source_tags": [
+        "guaranteed_renewal"
+      ],
+      "source_paths": [
+        "product_features.guaranteed_renewal"
+      ]
+    },
+    {
+      "title": "健康奖赏保费回赠",
+      "summary": "完成免费体检及AXA Goal Lite步行目标，每年保费回赠最高20%。",
+      "category": "savings",
+      "priority": 4,
+      "source_tags": [
+        "premium_rebate"
+      ],
+      "source_paths": [
+        "product_features.premium_rebate"
+      ]
+    },
+    {
+      "title": "长期客户奖赏",
+      "summary": "第10个保单周年日起，每年获年度化保费20%的奖赏。",
+      "category": "savings",
+      "priority": 5,
+      "source_tags": [
+        "loyalty_bonus"
+      ],
+      "source_paths": [
+        "product_features.loyalty_bonus"
+      ]
+    },
+    {
+      "title": "保障升级机会",
+      "summary": "心意保或癌症保客户可于第3或第5个保单周年日升级至全守护。",
+      "category": "flexibility",
+      "priority": 6,
+      "source_tags": [
+        "plan_upgrade_option"
+      ],
+      "source_paths": [
+        "product_features.plan_upgrade_option"
+      ]
+    }
+  ]
+}

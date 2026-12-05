@@ -9,9 +9,9 @@ import CompanyProductFilter from "@/components/CompanyProductFilter";
 import Breadcrumb from "@/components/Breadcrumb";
 import GeoBlocks from "@/components/GeoBlocks";
 import { selectedHotDiscussedInsuranceProducts } from "@/data/hot-discussed-products";
-import {
-  getProductVectorsByCompany,
-} from "@/lib/product-vector-registry";
+import { getProductVectorsByCompany } from "@/lib/product-vector-registry";
+import { isIndexableVector } from "@/lib/indexable-products";
+import { isDiscontinuedProduct } from "@/lib/product-sales-status";
 import {
   getProductName,
   getCompanyName,
@@ -56,7 +56,7 @@ export default async function CompanyDetailPage({ params }: Props) {
   const company = translateCompany(rawCompany, localeTyped);
 
   // Vectors are the source of truth for products (task 12: "必须从 ProductVector 自动计算")
-  const vectors = await getProductVectorsByCompany(slug);
+  const vectors = (await getProductVectorsByCompany(slug)).filter(isIndexableVector);
 
   // Build tag translation map for client component
   const allTags = new Set<string>();
@@ -85,6 +85,7 @@ export default async function CompanyDetailPage({ params }: Props) {
       summary: v.extraction_meta?.summary || null,
       tags: (v.feature_tags || []).map((t) => getFeatureTag(t, localeTyped)),
       isSelected: selectedSlugSet.has(v.base.slug),
+      isDiscontinued: isDiscontinuedProduct(v.base.slug),
     };
   });
 

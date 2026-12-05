@@ -1,0 +1,24 @@
+{
+  "product_name_zh": "赤霞珠终身寿险保险计划2",
+  "product_name_zh_tw": "赤霞珠終身壽險保險計劃2",
+  "product_name_en": "La Vie 2 Insurance Plan",
+  "category": "savings",
+  "subcategory": "savings",
+  "summary_zh": "宏利香港终身分红储蓄寿险，由第1个保单周年日起每年派名义金额5%保证现金储备，并提供非保证终期红利及红利锁定。",
+  "summary_en": "A whole-life participating savings plan from Manulife Hong Kong paying a guaranteed cash reserve of 5% of the nominal amount each year from the first policy anniversary, plus non-guaranteed terminal dividends and bonus lock-in.",
+  "tags": [
+    "savings",
+    "whole-life",
+    "participating",
+    "guaranteed-cash-reserve",
+    "terminal-dividend",
+    "legacy-planning"
+  ],
+  "region": "Hong Kong",
+  "policy_currency": [
+    "USD",
+    "HKD"
+  ],
+  "brochure_filename": "manulife-la-vie-2.pdf",
+  "summary_zh_tw": "宏利香港終身分紅儲蓄壽險，由第1個保單周年日起每年派名義金額5%保證現金儲備，並提供非保證終期紅利及紅利鎖定。"
+}

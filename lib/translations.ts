@@ -145,6 +145,47 @@ const productNames: Record<string, Record<Locale, string>> = {
   "cpic-jinshengwuyou-2024-kids": { en: "CPIC Jinsheng Wuyou 2024 (Kids) Critical Illness Insurance", "zh-CN": "太保金生无忧2024（少儿版）重大疾病保险", "zh-TW": "太保金生無憂2024（少兒版）重大疾病保險" },
   "taikang-xinxingshijia-2026-qingdianban": { en: "Taikang Xinxing Shijia 2026 (Qingdian Ban) Whole Life (Dividend)", "zh-CN": "鑫享世家2026（庆典版）终身寿险（分红型）", "zh-TW": "鑫享世家2026（慶典版）終身壽險（分紅型）" },
 "taikang-xinxingshijia-2026-zunxiangban-b": { en: "Taikang Xinxing Shijia 2026 (Zunxiang Ban B) Whole Life (Dividend)", "zh-CN": "鑫享世家2026（尊享版 B 款）终身寿险（分红型）", "zh-TW": "鑫享世家2026（尊享版 B 款）終身壽險（分紅型）" },
+  "aia-everbliss": { en: "EverBliss Annuity Insurance Plan", "zh-CN": "友邦优悦年金保险计划", "zh-TW": "友邦優悅年金保險計劃" },
+
+  "aia-prosperlife": { en: "ProsperLife Insurance Plan", "zh-CN": "活然人生保险计划", "zh-TW": "活然人生保險計劃" },
+
+  "aia-wealth-elite-3": { en: "Wealth Series – Wealth Elite Life Insurance Plan 3 (WE3)", "zh-CN": "财富恒裕人寿保险计划3", "zh-TW": "財富恆裕人壽保險計劃3" },
+
+  "aia-wealth-flexi": { en: "Wealth Flexi Savings Insurance Plan", "zh-CN": "财富盈活储蓄保险计划", "zh-TW": "財富盈活儲蓄保險計劃" },
+
+  "aia-wealth-generation": { en: "Wealth Series – Wealth Generation Savings Insurance Plan (WG)", "zh-CN": "财富源源储蓄保险计划", "zh-TW": "財富源源儲蓄保險計劃" },
+
+  "axa-maxgoal-ii": { en: "MaxGoal II Savings Insurance", "zh-CN": "尊尚盈家II储蓄保险", "zh-TW": "尊尚盈家II儲蓄保險" },
+
+  "fwd-crisis-allsupporter": { en: "Crisis AllSupporter Insurance Plan Series", "zh-CN": "危疾全应援保险计划系列", "zh-TW": "危疾全應援保險計劃系列" },
+
+  "pingan-yuxiang-xiyue": { en: "Ping An Yuxiang Xiyue Whole Life Insurance (Participating)", "zh-CN": "平安御享禧越终身寿险（分红型）", "zh-TW": "平安御享禧越終身壽險（分紅型）" },
+
+  "pingan-beiyoufu": { en: "Ping An Beiyoufu Whole Life Insurance (Participating)", "zh-CN": "平安倍佑福终身寿险（分红型）", "zh-TW": "平安倍佑福終身壽險（分紅型）" },
+
+  "pingan-beiyoufu-ci": { en: "Ping An Additional Beiyoufu Accelerated Critical Illness Insurance", "zh-CN": "平安附加倍佑福提前给付重大疾病保险", "zh-TW": "平安附加倍佑福提前給付重大疾病保險" },
+
+  "pingan-an-yibao-ci": { en: "Ping An Additional Anyibao Critical Illness Insurance", "zh-CN": "平安附加安医保重大疾病保险", "zh-TW": "平安附加安醫保重大疾病保險" },
+
+  "taikang-xinxingshijia-2027-zunxiangban": { en: "Taikang Xinxiang Shijia 2027 (Zunxiang Edition) Participating Whole Life Insurance", "zh-CN": "泰康鑫享世家2027（尊享版）终身寿险（分红型）", "zh-TW": "泰康鑫享世家2027（尊享版）終身壽險（分紅型）" },
+
+  "new-china-life-jufuxiang-a": { en: "Jufuxiang A Anyue Edition Endowment Insurance", "zh-CN": "聚福享A安悦版两全保险", "zh-TW": "聚福享A安悅版兩全保險" },
+
+  "axa-care-for-all-ci": { en: "Care For All Critical Illness Protection", "zh-CN": "盛满爱危疾保障", "zh-TW": "盛滿愛危疾保障" },
+
+  "fwd-wealthicon-supreme-v": { en: "Wealth ICON Supreme V Insurance Plan", "zh-CN": "智盈汇聚（优越版）V 保险计划", "zh-TW": "智盈匯聚（優越版）V 保險計劃" },
+
+  "manulife-future-assure": { en: "Future Assure Insurance Plan", "zh-CN": "宏浚传承保险计划", "zh-TW": "宏浚傳承保險計劃" },
+
+  "manulife-manuvital-care": { en: "ManuVital Care Insurance Plan", "zh-CN": "悠然危疾保险计划", "zh-TW": "悠然危疾保險計劃" },
+
+  "manulife-la-vie-2": { en: "La Vie 2 Insurance Plan", "zh-CN": "赤霞珠终身寿险保险计划2", "zh-TW": "赤霞珠終身壽險保險計劃2" },
+
+  "pru-first-protect-ii": { en: "Critical Illness First Protect II", "zh-CN": "危疾首护保险计划 II", "zh-TW": "危疾首護保險計劃II" },
+
+  "pru-easywell-ci-protector": { en: "EasyWell Critical Illness Protector", "zh-CN": "「自主健康」危疾保险计划", "zh-TW": "「自主健康」危疾保險計劃" },
+
+  "pru-prime-horizon": { en: "Prime Horizon Insurance Plan", "zh-CN": "诚誉财富保险计划", "zh-TW": "誠譽財富保險計劃" },
 };
 
 // Stroke count for Chinese characters (common characters used in company/product names)
@@ -314,6 +355,47 @@ const productSummaries: Record<string, Record<Locale, string>> = {
   "axa-loving-care-ci-enhanced": { en: "Comprehensive critical illness protection plan from AXA Hong Kong.", "zh-CN": "安盛全面重疾保障计划。", "zh-TW": "安盛全面重疾保障計劃。" },
   "axa-wealth-advance-savings-ii-ultimate": { en: "Premium savings plan from AXA Hong Kong for wealth accumulation.", "zh-CN": "安盛高端储蓄计划，适合财富积累。", "zh-TW": "安盛高端儲蓄計劃，適合財富累積。" },
 
+  "aia-everbliss": { en: "A whole-life participating annuity plan from AIA Hong Kong that pays guaranteed and non-guaranteed monthly income after a single premium, with 0- or 5-year accumulation options, additional income for specified neurodegenerative conditions, advance income benefit and flexible death benefit payouts.", "zh-CN": "友邦香港终身分红年金计划，一次性缴费后可选择0年或5年累积期，按月派发保证及非保证入息，并提供额外入息、预支入息及身故赔偿分期安排。", "zh-TW": "友邦香港終身分紅年金計劃，一次性繳費後可選擇0年或5年累積期，按月派發保證及非保證入息，並提供額外入息、預支入息及身故賠償分期安排。" },
+
+  "aia-prosperlife": { en: "A whole-life participating life plan from AIA Hong Kong offering guaranteed cash value, non-guaranteed terminal dividend and a death benefit equal to the higher of the sum assured or 101% of premiums paid, with optional accidental death and premium waiver riders.", "zh-CN": "友邦香港终身分红寿险计划，提供保证现金价值及非保证终期红利，身故赔偿取保额或已缴保费101%的较高者，并可选意外身故及免付保费附加契约。", "zh-TW": "友邦香港終身分紅壽險計劃，提供保證現金價值及非保證終期紅利，身故賠償取保額或已繳保費101%的較高者，並可選意外身故及免付保費附加契約。" },
+
+  "aia-wealth-elite-3": { en: "A single-premium whole-life participating plan under AIA Hong Kong's Wealth Series, with guaranteed cash value at issue equal to 85% of premium, non-guaranteed terminal dividend, policy split and second policyholder arrangements.", "zh-CN": "友邦香港财富系列终身分红寿险计划，整付保费投保，保单缮发时保证现金价值为已付保费85%，并提供非保证终期红利、保单分拆及第二持有人等传承安排。", "zh-TW": "友邦香港財富系列終身分紅壽險計劃，整付保費投保，保單繕發時保證現金價值為已付保費85%，並提供非保證終期紅利、保單分拆及第二持有人等傳承安排。" },
+
+  "aia-wealth-flexi": { en: "A whole-life participating savings plan from AIA Hong Kong offering guaranteed cash value, non-guaranteed reversionary and terminal bonuses, nine-currency switching, bonus lock-in and unlock, a value protection account, policy split and multi-generational legacy options.", "zh-CN": "友邦香港终身分红储蓄计划，提供保证现金价值、非保证复归红利及终期分红，并支持9种货币转换、红利锁定与解锁、价值保障户口、保单分拆及多货币传承安排。", "zh-TW": "友邦香港終身分紅儲蓄計劃，提供保證現金價值、非保證復歸紅利及終期分紅，並支持9種貨幣轉換、紅利鎖定與解鎖、價值保障戶口、保單分拆及多貨幣傳承安排。" },
+
+  "aia-wealth-generation": { en: "A single-premium whole-life participating savings plan under AIA Hong Kong's Wealth Series, offering guaranteed cash value, non-guaranteed terminal dividend, terminal dividend lock-in, regular withdrawals, policy split and multiple insured succession tools.", "zh-CN": "友邦香港财富系列终身分红储蓄计划，整付保费投保，提供保证现金价值及非保证终期红利，并设终期红利锁定、定期提取、保单分拆及多重受保人传承工具。", "zh-TW": "友邦香港財富系列終身分紅儲蓄計劃，整付保費投保，提供保證現金價值及非保證終期紅利，並設終期紅利鎖定、定期提取、保單分拆及多重受保人傳承工具。" },
+
+  "axa-maxgoal-ii": { en: "AXA participating savings plan with a single premium, offering guaranteed cash value, non-guaranteed terminal bonus, bonus lock-in, policy split and multiple legacy planning tools.", "zh-CN": "安盛分红型储蓄保险，一笔过缴费，提供保证现金价值、非保证终期红利、红利锁定、保单分拆及多项财富传承工具。", "zh-TW": "安盛分紅型儲蓄保險，一筆過繳費，提供保證現金價值、非保證終期紅利、紅利鎖定、保單分拆及多項財富傳承工具。" },
+
+  "fwd-crisis-allsupporter": { en: "FWD participating critical illness series covering 62 critical illnesses and 86 special diseases, with up to 9 multiple claims totalling 1290%, ICU and persistent cancer support, plus optional family and senior care riders.", "zh-CN": "富卫分红型重疾系列，覆盖62种危疾及86种特别疾病，提供指定危疾最多9次共1290%多重赔付、ICU及癌症持续支援，并可自选家添守护及乐龄无忧保障。", "zh-TW": "富衛分紅型重疾系列，覆蓋62種危疾及86種特別疾病，提供指定危疾最多9次共1290%多重賠付、ICU及癌症持續支援，並可自選家添守護及樂齡無憂保障。" },
+
+  "pingan-yuxiang-xiyue": { en: "Ping An Yuxiang Xiyue is a participating whole life insurance plan offering lifetime death benefit, cash dividends, dual-insured design, policy loans and paid-up additions funded by dividends.", "zh-CN": "平安御享禧越终身寿险（分红型）提供终身身故保障与现金红利，支持双被保人设计、保单贷款及红利购买交清增额保险。", "zh-TW": "平安御享禧越終身壽險（分紅型）提供終身身故保障與現金紅利，支持雙被保人設計、保單貸款及紅利購買交清增額保險。" },
+
+  "pingan-beiyoufu": { en: "Ping An Beiyoufu is a participating whole life insurance plan offering lifetime death benefit, cash dividends, policy loans and paid-up additions, with an optional accelerated critical illness rider.", "zh-CN": "平安倍佑福终身寿险（分红型）提供终身身故保障与现金红利，支持保单贷款及红利购买交清增额保险，并可附加提前给付型重疾险。", "zh-TW": "平安倍佑福終身壽險（分紅型）提供終身身故保障與現金紅利，支持保單貸款及紅利購買交清增額保險，並可附加提前給付型重疾險。" },
+
+  "pingan-beiyoufu-ci": { en: "Ping An Additional Beiyoufu is an accelerated critical illness rider covering 120 major illnesses with a 2x-4x sum-assured multiplier by issue age; Plan 2 adds 40 minor and 20 moderate conditions, each claimable up to five times.", "zh-CN": "平安附加倍佑福提前给付重大疾病保险覆盖120种重疾，重疾保额按投保年龄为基本保额的2-4倍；计划二另含40种轻症和20种中症，各最多赔5次。", "zh-TW": "平安附加倍佑福提前給付重大疾病保險覆蓋120種重疾，重疾保額按投保年齡為基本保額的2-4倍；計劃二另含40種輕症和20種中症，各最多賠5次。" },
+
+  "pingan-an-yibao-ci": { en: "Ping An Additional Anyibao is a one-year critical illness rider covering 120 major illnesses, paying 100% of the sum assured once, with family policy application available.", "zh-CN": "平安附加安医保重大疾病保险为一年期附加重疾险，覆盖120种重大疾病，按基本保险金额100%一次给付，支持家庭保单投保。", "zh-TW": "平安附加安醫保重大疾病保險為一年期附加重疾險，覆蓋120種重大疾病，按基本保險金額100%一次給付，支持家庭保單投保。" },
+
+  "taikang-xinxingshijia-2027-zunxiangban": { en: "A participating whole-life plan whose effective sum assured grows 1.75% annually, with partial surrender and flexible cash-dividend options.", "zh-CN": "分红型终身寿险，有效保额每年按1.75%复利递增，支持减保及现金红利多种领取方式。", "zh-TW": "分紅型終身壽險，有效保額每年按1.75%複利遞增，支持減保及現金紅利多種領取方式。" },
+
+  "new-china-life-jufuxiang-a": { en: "An endowment plan with 6- or 8-year terms paying a maturity benefit equal to the sum assured, plus death cover and policy-loan liquidity.", "zh-CN": "新华两全保险，保险期间6年或8年，期满按基本保险金额给付满期金，兼顾身故保障与保单贷款。", "zh-TW": "新華兩全保險，保險期間6年或8年，期滿按基本保險金額給付滿期金，兼顧身故保障與保單貸款。" },
+
+  "axa-care-for-all-ci": { en: "AXA pure critical illness plan with simplified underwriting and no medical exam, covering cancer, heart attack, stroke and severe cognitive impairment to age 100, with guaranteed renewal and wellness rewards.", "zh-CN": "安盛纯危疾保障，简易核保无需验身，重点保障癌症、心脏病发作、中风及严重认知障碍症至100岁，保证续保，并提供健康奖赏及长期客户奖赏。", "zh-TW": "安盛純危疾保障，簡易核保無需驗身，重點保障癌症、心臟病發作、中風及嚴重認知障礙症至100歲，保證續保，並提供健康獎賞及長期客戶獎賞。" },
+
+  "fwd-wealthicon-supreme-v": { en: "FWD single-premium participating savings plan offering guaranteed cash value plus reversionary and special bonuses, with bonus lock-in, policy split, unlimited insured changes, legacy succession options and five death benefit payout choices.", "zh-CN": "富卫一次性缴费分红储蓄计划，提供保证现金价值及归原、特别双重非保证红利，支持红利锁定、保单分拆、无限次更改被保人、富传家传承安排及5种身故权益支付选择。", "zh-TW": "富衛一次性繳費分紅儲蓄計劃，提供保證現金價值及歸原、特別雙重非保證紅利，支持紅利鎖定、保單分拆、無限次更改被保人、富傳家傳承安排及5種身故權益支付選擇。" },
+
+  "manulife-future-assure": { en: "A whole-life participating savings plan from Manulife Hong Kong offering guaranteed cash value, guaranteed cash reserves and non-guaranteed terminal dividends, with bonus lock-in, change of insured and policy split for legacy planning.", "zh-CN": "宏利香港终身分红储蓄寿险，提供保证现金价值、保证现金储备及非保证终期红利，并支持红利锁定、更改受保人与保单分拆等传承安排。", "zh-TW": "宏利香港終身分紅儲蓄壽險，提供保證現金價值、保證現金儲備及非保證終期紅利，並支持紅利鎖定、更改受保人與保單分拆等傳承安排。" },
+
+  "manulife-manuvital-care": { en: "A participating critical illness plan from Manulife Hong Kong covering 112 conditions (60 severe, 44 early-stage, 8 child illnesses), with guaranteed premiums, a one-time plan conversion option and inflation protection.", "zh-CN": "宏利香港分红型危疾保险，覆盖112种疾病（60种严重、44种早期、8种儿童），提供保证保费、计划转换及通胀加保选项。", "zh-TW": "宏利香港分紅型危疾保險，覆蓋112種疾病（60種嚴重、44種早期、8種兒童），提供保證保費、計劃轉換及通脹加保選項。" },
+
+  "manulife-la-vie-2": { en: "A whole-life participating savings plan from Manulife Hong Kong paying a guaranteed cash reserve of 5% of the nominal amount each year from the first policy anniversary, plus non-guaranteed terminal dividends and bonus lock-in.", "zh-CN": "宏利香港终身分红储蓄寿险，由第1个保单周年日起每年派名义金额5%保证现金储备，并提供非保证终期红利及红利锁定。", "zh-TW": "宏利香港終身分紅儲蓄壽險，由第1個保單周年日起每年派名義金額5%保證現金儲備，並提供非保證終期紅利及紅利鎖定。" },
+
+  "pru-first-protect-ii": { en: "A whole-life participating critical illness plan from Prudential Hong Kong covering 74 conditions, with 100% major illness payout, up to three early-stage claims, 20% intensive care benefit and an extra 50% benefit in the first 10 years.", "zh-CN": "保诚香港终身分红危疾计划，覆盖74种病况，提供严重疾病100%赔付、早期疾病最多3次赔偿、深切治疗20%保障及首10年额外50%保障。", "zh-TW": "保誠香港終身分紅危疾計劃，覆蓋74種病況，提供嚴重疾病100%賠償、早期疾病最多3次賠償、深切治療20%保障及首10年額外50%保障。" },
+
+  "pru-easywell-ci-protector": { en: "Prudential Hong Kong's EasyWell critical illness rider series, offering 100% for stage 3 or 4 cancer and a multiple-claim benefit of up to four claims (two cancer, two heart attack/stroke) totalling 400% of the sum assured.", "zh-CN": "保诚香港「自主健康」附加危疾保障系列，包含严重癌症保（第3/4期癌症赔100%）及危疾多重保（癌症、心脏病发作、中风最多4次索偿，总额400%）。", "zh-TW": "保誠香港「自主健康」附加危疾保障系列，包含嚴重癌症保（第3/4期癌症賠100%）及危疾多重保（癌症、心臟病發作、中風最多4次索償，總額400%）。" },
+
+  "pru-prime-horizon": { en: "A two-year-premium whole-life participating savings plan from Prudential Hong Kong with guaranteed cash value and non-guaranteed terminal dividend, dividend lock-in/unlock, regular income withdrawal, policy splitting, change of insured and flexible death benefit payouts.", "zh-CN": "保诚香港2年缴费终身分红储蓄计划，提供保证现金价值及非保证终期红利，支持红利锁定/解锁、自主入息、保单分拆、更换受保人及灵活身故赔偿支付。", "zh-TW": "保誠香港2年繳費終身分紅儲蓄計劃，提供保證現金價值及非保證終期紅利，支持紅利鎖定/解鎖、自主入息、保單分拆、更換受保人及靈活身故賠償支付。" },
 };
 
 export function translateProductSummary(slug: string, locale: Locale): string {

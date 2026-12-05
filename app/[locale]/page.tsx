@@ -8,6 +8,11 @@ import ProductCard from "@/components/ProductCard";
 import CompanyLogo from "@/components/CompanyLogo";
 import { getSiteProductSlugs, getSelectedDbSlugs } from "@/lib/selected-products";
 import { getHotProductVectors, getAllProductVectors } from "@/lib/product-vector-registry";
+import { isIndexableVector } from "@/lib/indexable-products";
+import {
+  isDiscontinuedProduct,
+  salesStatusBadgeLabel,
+} from "@/lib/product-sales-status";
 import { getProductName, getCompanyName, getRegionLabel, getCompareDescription, pickBaseName } from "@/lib/vector-i18n";
 import { getProductCatalog, productCatalogStats } from "@/lib/pdf-catalog";
 import { buildMetadata } from "@/lib/seo";
@@ -75,7 +80,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     }),
     // Hot products come from ProductVector v2.4 — primary source per Phase 5.
     // Logo URL is looked up from Prisma by company slug.
-    getHotProductVectors().then((v) => v.slice(0, 8).map((vec) => ({
+    getHotProductVectors().then((v) => v.filter(isIndexableVector).slice(0, 8).map((vec) => ({
       id: vec.base.slug,
       slug: vec.base.slug,
       displayName: getProductName(vec.base.slug, locale as Locale, pickBaseName(vec.base, locale as Locale)),
@@ -128,7 +133,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   // Build slug -> vector base map so comparison/product cards can resolve the
   // locale-correct Chinese name (zh-CN / zh-TW / en) from the ProductVector,
   // not from the single-locale Prisma `displayName` column.
-  const hotVectors = await getHotProductVectors();
+  const hotVectors = (await getHotProductVectors()).filter(isIndexableVector);
   const baseBySlug = new Map(hotVectors.map((v) => [v.base.slug, v.base]));
   const allVectors = await getAllProductVectors();
   for (const v of allVectors) {
@@ -144,6 +149,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const homeSources = Array.isArray(homeSourcesRaw)
     ? homeSourcesRaw.map((s: { label: string; url: string }) => ({ label: s.label, url: s.url }))
     : [];
+  const discontinuedLabel = salesStatusBadgeLabel(locale as Locale);
 
   return (
     <div>
@@ -222,6 +228,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                     companySlug: product.company.slug,
                     companyLogoUrl: product.company.logoUrl,
                     isHot: selectedSlugSet.has(product.slug),
+                    isDiscontinued: isDiscontinuedProduct(product.slug),
+                    discontinuedLabel,
                     categoryLabel:
                       product.category === "CRITICAL_ILLNESS" ? tc("criticalIllness") : tc("savings"),
                   }}
@@ -260,7 +268,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   : rawSummary;
                 return (
                   <Link key={comp.id} href={`/compare/${comp.slug}`} className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all">
-                    <h3 className="font-semibold text-gray-900 text-sm mb-1">{aName} {tCommon("vs")} {bName}</h3>
+                    <h3 className="font-semibold text-gray-900 text-sm mb-1">
+                      {aName} {tCommon("vs")} {bName}
+                      {(isDiscontinuedProduct(comp.productA.slug) ||
+                        isDiscontinuedProduct(comp.productB.slug)) && (
+                        <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+                          {discontinuedLabel}
+                        </span>
+                      )}
+                    </h3>
                     <p className="text-xs text-gray-500">{description}</p>
                   </Link>
                 );

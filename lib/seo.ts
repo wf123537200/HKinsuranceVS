@@ -33,7 +33,10 @@ export function localizedUrl(locale: Locale, path: string): string {
   const base = siteUrl();
   const cleanPath = path.startsWith("/") ? path : `/${path}`;
   if (locale === "en") return `${base}${cleanPath}`;
-  return `${base}/${locale}${cleanPath}`;
+  // Home is "/zh-CN", not "/zh-CN/" — the trailing-slash form 308-redirects.
+  return cleanPath === "/"
+    ? `${base}/${locale}`
+    : `${base}/${locale}${cleanPath}`;
 }
 
 /** Map project locale -> OGP locale string (zh_CN etc.) used by Facebook/LinkedIn. */

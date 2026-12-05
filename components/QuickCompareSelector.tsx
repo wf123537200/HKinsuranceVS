@@ -4,6 +4,7 @@ import { useState, useMemo } from "react";
 import { useRouter } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import type { Locale } from "@/i18n/config";
+import { salesStatusBadgeLabel } from "@/lib/product-sales-status";
 
 export type QuickCompareCategory = "critical_illness" | "savings";
 
@@ -13,6 +14,7 @@ export interface QuickCompareProduct {
   companySlug: string;
   companyName: string;
   category: QuickCompareCategory;
+  isDiscontinued?: boolean;
 }
 
 interface Props {
@@ -34,6 +36,7 @@ export default function QuickCompareSelector({
   const router = useRouter();
   const t = useTranslations("compare");
   const locale = useLocale() as Locale;
+  const discontinuedLabel = salesStatusBadgeLabel(locale);
   const [leftCompany, setLeftCompany] = useState("");
   const [leftProduct, setLeftProduct] = useState("");
   const [rightCompany, setRightCompany] = useState("");
@@ -210,7 +213,9 @@ export default function QuickCompareSelector({
             </option>
             {leftOptions.map((p) => (
               <option key={p.slug} value={p.slug}>
-                {p.displayName}
+                {p.isDiscontinued
+                  ? `${p.displayName} · ${discontinuedLabel}`
+                  : p.displayName}
               </option>
             ))}
           </select>
@@ -261,7 +266,9 @@ export default function QuickCompareSelector({
             </option>
             {rightOptions.map((p) => (
               <option key={p.slug} value={p.slug}>
-                {p.displayName}
+                {p.isDiscontinued
+                  ? `${p.displayName} · ${discontinuedLabel}`
+                  : p.displayName}
               </option>
             ))}
           </select>
