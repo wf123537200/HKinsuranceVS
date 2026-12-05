@@ -12,7 +12,7 @@ const intl = createMiddleware({
 // default-locale version of unprefixed URLs (e.g. "/") without a 307.
 // We rewrite internally to /<defaultLocale>/<path> so the [locale] page
 // handler receives the correct locale param without a visible redirect.
-const BOT_PATTERN = /(googlebot|bingbot|slurp|duckduckbot|baiduspider|yandexbot|sogou|exabot|facebot|ia_archiver)/i;
+const BOT_PATTERN = /(googlebot|bingbot|slurp|duckduckbot|baiduspider|yandexbot|sogou|exabot|facebot|ia_archiver|gptbot|oai-searchbot|chatgpt-user|claudebot|claude-user|claude-searchbot|perplexitybot|perplexity-user|google-extended|applebot-extended|ccbot|meta-externalagent)/i;
 
 export default function middleware(request: NextRequest) {
   const ua = request.headers.get("user-agent") || "";

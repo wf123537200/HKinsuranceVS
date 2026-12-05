@@ -23,6 +23,9 @@ export type ProductVectorV24 = {
     slug: string;
     product_name: string;
     product_name_en?: string | null;
+    product_name_zh_cn?: string | null;
+    product_name_zh_hk?: string | null;
+    display_name?: string | null;
     company_slug: string;
     company_name: string;
     region?: string;

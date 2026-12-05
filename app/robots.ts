@@ -24,21 +24,53 @@ const DISALLOW_PATHS = [
   "/_next/",
 ];
 
+// Explicitly welcome AI answer engines and assistants. The wildcard rule
+// already allows them, but naming them documents the intent and keeps the
+// admin/login/api exclusions in one place.
+const AI_CRAWLERS = [
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "ClaudeBot",
+  "Claude-User",
+  "Claude-SearchBot",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Google-Extended",
+  "Applebot-Extended",
+  "CCBot",
+  "cohere-ai",
+  "Meta-ExternalAgent",
+  "Amazonbot",
+];
+
+function disallowForLocale(locale: string): string[] {
+  return DISALLOW_PATHS.map((p) =>
+    locale === DEFAULT_LOCALE ? p : `/${locale}${p}`
+  );
+}
+
 function buildRules(): MetadataRoute.Robots {
   const rules: MetadataRoute.Robots["rules"] = [];
+  const allDisallow = new Set<string>();
 
   for (const locale of locales) {
-    const userAgentRules: string[] = [];
-
-    for (const p of DISALLOW_PATHS) {
-      const fullPath = locale === DEFAULT_LOCALE ? p : `/${locale}${p}`;
-      userAgentRules.push(fullPath);
-    }
+    const userAgentRules = disallowForLocale(locale);
+    for (const p of userAgentRules) allDisallow.add(p);
 
     rules.push({
       userAgent: "*",
       allow: locale === DEFAULT_LOCALE ? "/" : `/${locale}/`,
       disallow: userAgentRules,
+    });
+  }
+
+  const aiDisallow = [...allDisallow];
+  for (const userAgent of AI_CRAWLERS) {
+    rules.push({
+      userAgent,
+      allow: ["/", "/zh-CN/", "/zh-TW/"],
+      disallow: aiDisallow,
     });
   }
 
