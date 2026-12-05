@@ -229,7 +229,15 @@
     "views": "次浏览",
     "mostViewed": "最多浏览产品",
     "mostCompared": "最多对比产品",
-    "compares": "次对比"
+    "compares": "次对比",
+    "unavailable": "该功能正在调整中，暂未上线。",
+    "allProducts": "产品列表",
+    "allComparisons": "产品对比",
+    "criticalIllnessList": "重疾险列表",
+    "criticalIllnessCompare": "重疾险对比",
+    "savingsList": "储蓄险列表",
+    "savingsCompare": "储蓄险对比",
+    "hidden": "已隐藏"
   },
   "glossary": {
     "title": "保险术语",

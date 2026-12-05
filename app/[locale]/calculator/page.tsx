@@ -1,15 +1,18 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import IRRCalculatorClient from "@/components/IRRCalculatorClient";
+import { buildMetadata } from "@/lib/seo";
+import type { Locale } from "@/i18n/config";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "IRRPage" });
-  return {
+  const localeTyped = locale as Locale;
+  const t = await getTranslations({ locale: localeTyped, namespace: "IRRPage" });
+  return buildMetadata({
+    path: "/calculator",
+    locale: localeTyped,
     title: t("title"),
     description: t("subtitle"),
-    alternates: { canonical: `/${locale}/calculator` },
-    keywords: ["irr calculator", "insurance irr calculator", "policy irr calculator", "cash value life insurance return calculator", "保险 irr 计算器", "保险 irr 計算器"],
-  };
+  });
 }
 
 export default async function CalculatorPage({ params }: { params: Promise<{ locale: string }> }) {

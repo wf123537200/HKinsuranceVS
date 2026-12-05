@@ -229,7 +229,15 @@
     "views": "views",
     "mostViewed": "Most Viewed Products",
     "mostCompared": "Most Compared Products",
-    "compares": "compares"
+    "compares": "compares",
+    "unavailable": "This section is being updated and is not available yet.",
+    "allProducts": "All products",
+    "allComparisons": "Comparisons",
+    "criticalIllnessList": "Critical illness products",
+    "criticalIllnessCompare": "Critical illness comparisons",
+    "savingsList": "Savings products",
+    "savingsCompare": "Savings comparisons",
+    "hidden": "Hidden"
   },
   "glossary": {
     "title": "Insurance Glossary",

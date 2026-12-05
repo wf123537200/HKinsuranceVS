@@ -229,7 +229,15 @@
     "views": "次瀏覽",
     "mostViewed": "最多瀏覽產品",
     "mostCompared": "最多對比產品",
-    "compares": "次對比"
+    "compares": "次對比",
+    "unavailable": "該功能正在調整中，暫未上線。",
+    "allProducts": "產品列表",
+    "allComparisons": "產品對比",
+    "criticalIllnessList": "重疾險列表",
+    "criticalIllnessCompare": "重疾險對比",
+    "savingsList": "儲蓄險列表",
+    "savingsCompare": "儲蓄險對比",
+    "hidden": "已隱藏"
   },
   "glossary": {
     "title": "保險術語",

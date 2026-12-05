@@ -1,34 +1,54 @@
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { buildMetadata } from "@/lib/seo";
+import { Link } from "@/i18n/navigation";
+import type { Locale } from "@/i18n/config";
 
-export const metadata: Metadata = buildMetadata({
-  path: "/rankings",
-  locale: "en",
-  title: "Insurance Product Rankings",
-  description: "Explore insurance product rankings on Policy Vector.",
-  robots: { index: false, follow: false },
-});
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const localeTyped = locale as Locale;
+  const t = await getTranslations({ locale: localeTyped, namespace: "rankings" });
+  return buildMetadata({
+    path: "/rankings",
+    locale: localeTyped,
+    title: t("title"),
+    description: t("description"),
+    robots: { index: false, follow: false },
+  });
+}
 
-export default function RankingsIndexPage() {
+export default async function RankingsIndexPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  const t = await getTranslations({
+    locale: locale as Locale,
+    namespace: "rankings",
+  });
   return (
     <div className="max-w-3xl mx-auto px-4 py-24 text-center">
       <p className="text-xs uppercase tracking-wider text-gray-400 mb-2">
-        Product Rankings
+        {t("title")}
       </p>
-      <h1 className="text-3xl font-bold text-gray-900 mb-3">产品排名 - 暂不可用</h1>
+      <h1 className="text-3xl font-bold text-gray-900 mb-3">{t("title")}</h1>
       <p className="text-gray-600 mb-6">
-        该功能正在调整中，暂未上线。请通过
-        <a href="/products" className="text-blue-600 hover:text-blue-700 mx-1">
-          全部产品
-        </a>
+        {t("unavailable")}{" "}
+        <Link href="/products" className="text-blue-600 hover:text-blue-700 mx-1">
+          {t("allProducts")}
+        </Link>
         /
-        <a href="/compare" className="text-blue-600 hover:text-blue-700 mx-1">
-          对比
-        </a>
-        浏览。
+        <Link href="/compare" className="text-blue-600 hover:text-blue-700 mx-1">
+          {t("allComparisons")}
+        </Link>
       </p>
       <div className="inline-block px-3 py-1 text-xs rounded-full bg-gray-100 text-gray-500">
-        已隐藏
+        {t("hidden")}
       </div>
     </div>
   );

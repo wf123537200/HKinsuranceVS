@@ -1,19 +1,26 @@
-// filepath: app/[locale]/register/layout.tsx
-//
-// Per-route layout for /register that adds noindex metadata. The page
-// is a client component so it cannot export metadata itself.
-
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { getTranslations } from "next-intl/server";
+import { buildMetadata } from "@/lib/seo";
+import type { Locale } from "@/i18n/config";
 
-export const metadata: Metadata = {
-  title: "Create Account",
-  robots: { index: false, follow: false },
-};
-
-export default function RegisterLayout({
-  children,
+export async function generateMetadata({
+  params,
 }: {
-  children: React.ReactNode;
-}) {
-  return <>{children}</>;
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const localeTyped = locale as Locale;
+  const t = await getTranslations({ locale: localeTyped, namespace: "register" });
+  return buildMetadata({
+    path: "/register",
+    locale: localeTyped,
+    title: t("title"),
+    description: t("description"),
+    robots: { index: false, follow: false },
+  });
+}
+
+export default function RegisterLayout({ children }: { children: ReactNode }) {
+  return children;
 }
