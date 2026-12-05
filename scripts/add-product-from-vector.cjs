@@ -176,12 +176,18 @@ try {
   }
   console.log('✅ 详情摘要行已插入');
 
-  // ---------- 4. comparisons（同类别、已发布/人工核实） ----------
-  const peers = db.prepare(`
-    select id, slug, displayName from products
-    where category = ? and id != ? and isPublished = 1
-      and dataStatus in ('published', 'manual_verified')
+  // ---------- 4. comparisons（同类别、已发布且有向量） ----------
+  // dataStatus 在不同库中可能是 verified / manual_verified；真正的上下线开关是
+  // isPublished。比较页两侧都必须有向量，否则链接会 404，所以按向量文件过滤。
+  const peerRows = db.prepare(`
+    select p.id, p.slug, p.displayName, c.slug as companySlug
+    from products p
+    join companies c on c.id = p.companyId
+    where p.category = ? and p.id != ? and p.isPublished = 1
   `).all(dbCategory, productId);
+  const peers = peerRows.filter((p) =>
+    fs.existsSync(path.join(process.cwd(), 'data', 'vectors', p.companySlug, `${p.slug}.vector.json`))
+  );
 
   const insertComparison = db.prepare(`
     insert into comparisons (id, productAId, productBId, slug, basicSummary, createdAt, updatedAt)
