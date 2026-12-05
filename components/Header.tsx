@@ -45,7 +45,7 @@ export default function Header() {
     setLocaleCookie(target);
     const url =
       target === defaultLocale
-        ? `/${defaultLocale}${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`
+        ? pathWithoutLocale
         : `/${target}${pathWithoutLocale}`;
     setLangOpen(false);
     setMobileOpen(false);
@@ -113,10 +113,9 @@ export default function Header() {
                         ? pathWithoutLocale
                         : `/${locale}${pathWithoutLocale}`;
                     return (
-                      <Link
+                      <a
                         key={locale}
                         href={target}
-                        prefetch={false}
                         className={`block px-4 py-2 text-sm hover:bg-gray-50 first:rounded-t-lg last:rounded-b-lg ${locale === currentLocale ? "text-blue-700 font-medium bg-blue-50" : "text-gray-700"}`}
                         onClick={(e) => {
                           // We navigate manually so the locale cookie is
@@ -129,7 +128,7 @@ export default function Header() {
                           switchLocale(locale);
                         }}>
                         {localeNames[locale]}
-                      </Link>
+                      </a>
                     );
                   })}
                 </div>
@@ -180,10 +179,9 @@ export default function Header() {
                       ? pathWithoutLocale
                       : `/${locale}${pathWithoutLocale}`;
                   return (
-                    <Link
+                    <a
                       key={locale}
                       href={target}
-                      prefetch={false}
                       className={`block px-3 py-2 text-sm rounded ${locale === currentLocale ? "text-blue-700 font-medium bg-blue-50" : "text-gray-600 hover:bg-gray-50"}`}
                       onClick={(e) => {
                         // See switchLocale() — we navigate manually so
@@ -192,7 +190,7 @@ export default function Header() {
                         switchLocale(locale);
                       }}>
                       {localeNames[locale]}
-                    </Link>
+                    </a>
                   );
                 })}
               </div>
