@@ -1,10 +1,18 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
+import { clearAnalyticsCookies, clearConsentCookie } from "@/lib/consent";
+
+function resetCookieConsent() {
+  clearConsentCookie();
+  clearAnalyticsCookies();
+  window.location.reload();
+}
 
 export default function Footer() {
   const t = useTranslations("footer");
+  const lt = useTranslations("legal");
 
   return (
     <footer className="bg-gray-900 text-gray-400 mt-auto">
@@ -45,7 +53,32 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-gray-800 pt-8">
+        <div className="border-t border-gray-800 pt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs">
+          <Link href="/about" className="hover:text-white transition-colors">
+            {lt("about")}
+          </Link>
+          <Link href="/contact" className="hover:text-white transition-colors">
+            {lt("contact")}
+          </Link>
+          <Link href="/privacy" className="hover:text-white transition-colors">
+            {lt("privacy")}
+          </Link>
+          <Link href="/terms" className="hover:text-white transition-colors">
+            {lt("terms")}
+          </Link>
+          <Link href="/disclaimer" className="hover:text-white transition-colors">
+            {lt("disclaimer")}
+          </Link>
+          <button
+            type="button"
+            onClick={resetCookieConsent}
+            className="hover:text-white transition-colors"
+          >
+            {lt("cookieSettings")}
+          </button>
+        </div>
+
+        <div className="border-t border-gray-800 mt-6 pt-8">
           <p className="text-xs text-gray-500 leading-relaxed">{t("disclaimer")}</p>
         </div>
 

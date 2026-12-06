@@ -58,6 +58,11 @@ Policy Vector is built for comparison: product pages expose coverage, currency, 
 - [Insurers](${localizedUrl("en", "/companies")})
 - [Premium calculator](${localizedUrl("en", "/calculator")})
 - [Glossary](${localizedUrl("en", "/glossary")})
+- [About Policy Vector](${localizedUrl("en", "/about")})
+- [Contact](${localizedUrl("en", "/contact")})
+- [Privacy Policy](${localizedUrl("en", "/privacy")})
+- [Terms of Service](${localizedUrl("en", "/terms")})
+- [Disclaimer](${localizedUrl("en", "/disclaimer")})
 - [XML sitemap](${localizedUrl("en", "/sitemap.xml")})
 
 ${productSection("Critical illness products", criticalIllness)}

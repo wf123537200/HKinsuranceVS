@@ -90,6 +90,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }));
   }
 
+  // Legal and trust pages
+  for (const p of ["/about", "/contact", "/privacy", "/terms", "/disclaimer"]) {
+    entries.push(...forAllLocales(p, {
+      priority: 0.3,
+      changeFrequency: "monthly",
+      lastModified: now,
+    }));
+  }
+
   // ----- Products -----
   // Indexable products are the ones with a vector, minus duplicate/mismatch/
   // unpublished/source-failed slugs (lib/product-redirects.ts).

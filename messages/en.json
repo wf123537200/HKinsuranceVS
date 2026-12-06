@@ -314,6 +314,19 @@
     "title": "Admin Dashboard",
     "description": "Manage products, companies, and content."
   },
+  "legal": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "about": "About",
+    "contact": "Contact",
+    "disclaimer": "Disclaimer",
+    "cookieSettings": "Cookie settings",
+    "cookieTitle": "Cookie consent",
+    "cookieText": "We use cookies for analytics and to remember your language preference. You can accept or reject analytics cookies.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "learnMore": "Privacy Policy"
+  },
   "footer": {
     "products": "Products",
     "criticalIllness": "Critical Illness",

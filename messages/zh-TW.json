@@ -314,6 +314,19 @@
     "title": "管理後台",
     "description": "管理產品、公司和內容。"
   },
+  "legal": {
+    "privacy": "隱私政策",
+    "terms": "服務條款",
+    "about": "關於我們",
+    "contact": "聯絡我們",
+    "disclaimer": "免責聲明",
+    "cookieSettings": "Cookie 設定",
+    "cookieTitle": "Cookie 同意",
+    "cookieText": "我們使用 Cookie 進行存取統計並記住您的語言偏好。您可以選擇接受或拒絕統計 Cookie。",
+    "accept": "接受",
+    "reject": "拒絕",
+    "learnMore": "隱私政策"
+  },
   "footer": {
     "products": "產品",
     "criticalIllness": "重疾險",
