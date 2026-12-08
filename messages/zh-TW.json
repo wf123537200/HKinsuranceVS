@@ -28,7 +28,10 @@
     "by": "由",
     "sortNote": "按筆畫順序排列",
     "allCategories": "全部險種",
-    "allRegions": "全部地區"
+    "allRegions": "全部地區",
+    "discontinuedProducts": "已停售產品",
+    "discontinuedComparisons": "含停售產品的對比",
+    "showDiscontinued": "展開"
   },
   "nav": {
     "home": "首頁",

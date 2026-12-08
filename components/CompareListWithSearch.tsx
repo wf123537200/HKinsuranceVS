@@ -7,6 +7,7 @@ import type { Locale } from "@/i18n/config";
 import { salesStatusBadgeLabel } from "@/lib/product-sales-status";
 import InlineSearch from "./InlineSearch";
 import QuickCompareSelector, { type QuickCompareProduct } from "./QuickCompareSelector";
+import CollapsibleDiscontinuedSection from "./CollapsibleDiscontinuedSection";
 
 interface Comparison {
   id: string;
@@ -49,6 +50,27 @@ export default function CompareListWithSearch({
     setFiltered(comparisons.filter((c) => ids.has(c.id)));
   };
 
+  const active = filtered.filter((c) => !c.hasDiscontinued);
+  const discontinued = filtered.filter((c) => c.hasDiscontinued);
+
+  const renderCard = (comp: Comparison) => (
+    <Link
+      key={comp.id}
+      href={`/compare/${comp.slug}`}
+      className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all"
+    >
+      <h3 className="font-semibold text-gray-900 text-sm mb-1">
+        {comp.title}
+        {comp.hasDiscontinued && (
+          <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+            {discontinuedLabel}
+          </span>
+        )}
+      </h3>
+      <p className="text-xs text-gray-500">{comp.productA.displayName} {tc("vs")} {comp.productB.displayName}</p>
+    </Link>
+  );
+
   return (
     <>
       <InlineSearch items={searchableItems} onFilter={handleFilter} />
@@ -62,25 +84,24 @@ export default function CompareListWithSearch({
       {filtered.length === 0 ? (
         <p className="text-gray-500 text-center py-8">No comparisons found.</p>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filtered.map((comp) => (
-            <Link
-              key={comp.id}
-              href={`/compare/${comp.slug}`}
-              className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all"
+        <>
+          {active.length > 0 && (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {active.map(renderCard)}
+            </div>
+          )}
+          {discontinued.length > 0 && (
+            <CollapsibleDiscontinuedSection
+              title={tc("discontinuedComparisons")}
+              count={discontinued.length}
+              hint={tc("showDiscontinued")}
             >
-              <h3 className="font-semibold text-gray-900 text-sm mb-1">
-                {comp.title}
-                {comp.hasDiscontinued && (
-                  <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
-                    {discontinuedLabel}
-                  </span>
-                )}
-              </h3>
-              <p className="text-xs text-gray-500">{comp.productA.displayName} {tc("vs")} {comp.productB.displayName}</p>
-            </Link>
-          ))}
-        </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                {discontinued.map(renderCard)}
+              </div>
+            </CollapsibleDiscontinuedSection>
+          )}
+        </>
       )}
     </>
   );

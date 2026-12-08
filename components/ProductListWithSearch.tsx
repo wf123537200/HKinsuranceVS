@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/config";
 import { salesStatusBadgeLabel } from "@/lib/product-sales-status";
 import InlineSearch from "./InlineSearch";
 import ProductCard, { type ProductCardData } from "./ProductCard";
+import CollapsibleDiscontinuedSection from "./CollapsibleDiscontinuedSection";
 
 interface Product {
   id: string;
@@ -48,6 +49,28 @@ export default function ProductListWithSearch({ products, lockedCategory }: Prop
       return true;
     });
   }, [filtered, categoryFilter, regionFilter]);
+
+  const active = displayed.filter((p) => !p.isDiscontinued);
+  const discontinued = displayed.filter((p) => p.isDiscontinued);
+
+  const renderProduct = (product: Product) => {
+    const card: ProductCardData = {
+      slug: product.slug,
+      displayName: product.displayName,
+      category: product.category as "CRITICAL_ILLNESS" | "SAVINGS",
+      region: product.region,
+      companyDisplayName: product.company.displayName,
+      companySlug: product.company.slug || product.company.displayName,
+      companyLogoUrl: product.company.logoUrl ?? null,
+      summary: product.summary ?? null,
+      isHot: product.isHot,
+      isDiscontinued: product.isDiscontinued,
+      discontinuedLabel,
+      categoryLabel:
+        product.category === "CRITICAL_ILLNESS" ? tc("criticalIllness") : tc("savings"),
+    };
+    return <ProductCard key={product.id} product={card} size="regular" />;
+  };
 
   return (
     <>
@@ -111,26 +134,24 @@ export default function ProductListWithSearch({ products, lockedCategory }: Prop
       {displayed.length === 0 ? (
         <p className="text-gray-500 text-center py-8">{tCommon("noResults")}</p>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {displayed.map((product) => {
-            const card: ProductCardData = {
-              slug: product.slug,
-              displayName: product.displayName,
-              category: product.category as "CRITICAL_ILLNESS" | "SAVINGS",
-              region: product.region,
-              companyDisplayName: product.company.displayName,
-              companySlug: product.company.slug || product.company.displayName,
-              companyLogoUrl: product.company.logoUrl ?? null,
-              summary: product.summary ?? null,
-              isHot: product.isHot,
-              isDiscontinued: product.isDiscontinued,
-              discontinuedLabel,
-              categoryLabel:
-                product.category === "CRITICAL_ILLNESS" ? tc("criticalIllness") : tc("savings"),
-            };
-            return <ProductCard key={product.id} product={card} size="regular" />;
-          })}
-        </div>
+        <>
+          {active.length > 0 && (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {active.map(renderProduct)}
+            </div>
+          )}
+          {discontinued.length > 0 && (
+            <CollapsibleDiscontinuedSection
+              title={tCommon("discontinuedProducts")}
+              count={discontinued.length}
+              hint={tCommon("showDiscontinued")}
+            >
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {discontinued.map(renderProduct)}
+              </div>
+            </CollapsibleDiscontinuedSection>
+          )}
+        </>
       )}
     </>
   );

@@ -12,6 +12,7 @@ import {
 } from "@/lib/product-sales-status";
 import { getProductName, getCompanyName, pickBaseName } from "@/lib/vector-i18n";
 import QuickCompareSelector, { type QuickCompareProduct } from "@/components/QuickCompareSelector";
+import CollapsibleDiscontinuedSection from "@/components/CollapsibleDiscontinuedSection";
 import { buildMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -57,6 +58,39 @@ export default async function CompareCriticalIllnessPage({ params }: { params: P
     isDiscontinued: isDiscontinuedProduct(v.base.slug),
   }));
   const discontinuedLabel = salesStatusBadgeLabel(localeTyped);
+  const activePairs = pairs.filter(
+    (p) => !compareHasDiscontinuedProduct(p.a.base.slug, p.b.base.slug)
+  );
+  const discontinuedPairs = pairs.filter((p) =>
+    compareHasDiscontinuedProduct(p.a.base.slug, p.b.base.slug)
+  );
+  const visiblePairs = activePairs.slice(0, 60);
+
+  const renderPair = (p: (typeof pairs)[number]) => {
+    const aName = getProductName(p.a.base.slug, localeTyped, pickBaseName(p.a.base, localeTyped));
+    const bName = getProductName(p.b.base.slug, localeTyped, pickBaseName(p.b.base, localeTyped));
+    const aCo = getCompanyName(p.a.base.company_slug, localeTyped, p.a.base.company_name);
+    const bCo = getCompanyName(p.b.base.company_slug, localeTyped, p.b.base.company_name);
+    return (
+      <Link
+        key={`${p.a.base.slug}-vs-${p.b.base.slug}`}
+        href={`/compare/${p.a.base.slug}-vs-${p.b.base.slug}`}
+        className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all"
+      >
+        <p className="text-sm font-semibold text-gray-900">
+          {aName} <span className="text-gray-400">{tCommon("vs") || "vs"}</span> {bName}
+          {compareHasDiscontinuedProduct(p.a.base.slug, p.b.base.slug) && (
+            <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+              {discontinuedLabel}
+            </span>
+          )}
+        </p>
+        <p className="text-xs text-gray-500 mt-1">
+          {aCo} <span className="text-gray-300">·</span> {bCo}
+        </p>
+      </Link>
+    );
+  };
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -74,35 +108,22 @@ export default async function CompareCriticalIllnessPage({ params }: { params: P
       <QuickCompareSelector leftProducts={selectorProducts} rightProducts={selectorProducts} />
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {pairs.slice(0, 60).map((p, i) => {
-          const aName = getProductName(p.a.base.slug, localeTyped, pickBaseName(p.a.base, localeTyped));
-          const bName = getProductName(p.b.base.slug, localeTyped, pickBaseName(p.b.base, localeTyped));
-          const aCo = getCompanyName(p.a.base.company_slug, localeTyped, p.a.base.company_name);
-          const bCo = getCompanyName(p.b.base.company_slug, localeTyped, p.b.base.company_name);
-          return (
-            <Link
-              key={i}
-              href={`/compare/${p.a.base.slug}-vs-${p.b.base.slug}`}
-              className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all"
-            >
-              <p className="text-sm font-semibold text-gray-900">
-                {aName} <span className="text-gray-400">{tCommon("vs") || "vs"}</span> {bName}
-                {compareHasDiscontinuedProduct(p.a.base.slug, p.b.base.slug) && (
-                  <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
-                    {discontinuedLabel}
-                  </span>
-                )}
-              </p>
-              <p className="text-xs text-gray-500 mt-1">
-                {aCo} <span className="text-gray-300">·</span> {bCo}
-              </p>
-            </Link>
-          );
-        })}
+        {visiblePairs.map(renderPair)}
       </div>
-      {pairs.length > 60 && (
+      {discontinuedPairs.length > 0 && (
+        <CollapsibleDiscontinuedSection
+          title={tCommon("discontinuedComparisons")}
+          count={discontinuedPairs.length}
+          hint={tCommon("showDiscontinued")}
+        >
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {discontinuedPairs.map(renderPair)}
+          </div>
+        </CollapsibleDiscontinuedSection>
+      )}
+      {activePairs.length > 60 && (
         <p className="text-xs text-gray-400 mt-4 text-center">
-          {`显示前 60 组对比，共 ${pairs.length} 组`}
+          {`显示前 60 组在售对比，共 ${activePairs.length} 组在售对比`}
         </p>
       )}
     </div>

@@ -28,7 +28,10 @@
     "by": "由",
     "sortNote": "按笔画顺序排列",
     "allCategories": "全部险种",
-    "allRegions": "全部地区"
+    "allRegions": "全部地区",
+    "discontinuedProducts": "已停售产品",
+    "discontinuedComparisons": "含停售产品的对比",
+    "showDiscontinued": "展开"
   },
   "nav": {
     "home": "首页",

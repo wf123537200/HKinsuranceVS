@@ -28,7 +28,10 @@
     "by": "by",
     "sortNote": "Sorted alphabetically (A-Z)",
     "allCategories": "All Categories",
-    "allRegions": "All Regions"
+    "allRegions": "All Regions",
+    "discontinuedProducts": "Discontinued products",
+    "discontinuedComparisons": "Comparisons with discontinued products",
+    "showDiscontinued": "Show"
   },
   "nav": {
     "home": "Home",

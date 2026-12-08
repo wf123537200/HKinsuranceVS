@@ -40,6 +40,7 @@ import { buildFinancialProductJsonLd, buildFaqPageJsonLd } from "@/lib/jsonld";
 import JsonLd from "@/components/JsonLd";
 import GeoBlocks from "@/components/GeoBlocks";
 import RelatedProductsByCategory, { type RelatedByCategoryItem } from "@/components/RelatedProductsByCategory";
+import CollapsibleDiscontinuedSection from "@/components/CollapsibleDiscontinuedSection";
 import ClientPdfGate from "@/components/ClientPdfGate";
 
 interface Props {
@@ -149,6 +150,20 @@ export default async function ProductDetailPage({ params }: Props) {
         .slice(0, 6)
     : [];
 
+  const activeSameCompanyVectors = sameCompanyVectors.filter(
+    (v) => !isDiscontinuedProduct(v.base.slug)
+  );
+  const discontinuedSameCompanyVectors = sameCompanyVectors.filter((v) =>
+    isDiscontinuedProduct(v.base.slug)
+  );
+
+  const comparisonOther = (comp: (typeof comparisons)[number]) =>
+    comp.productAId === dbProduct!.id ? comp.productB : comp.productA;
+  const isComparisonDiscontinued = (comp: (typeof comparisons)[number]) =>
+    isDiscontinuedProduct(slug) || isDiscontinuedProduct(comparisonOther(comp).slug);
+  const activeComparisons = comparisons.filter((c) => !isComparisonDiscontinued(c));
+  const discontinuedComparisons = comparisons.filter(isComparisonDiscontinued);
+
   const hotBadgeLabel = getUiLabel("hotBadge", localeTyped);
   const viewPdfLabel = getUiLabel("viewPdf", localeTyped);
   const noPdfLabel = getUiLabel("noPdf", localeTyped);
@@ -187,6 +202,43 @@ export default async function ProductDetailPage({ params }: Props) {
       answer: tGeo("product.faqA3", { name: productName }),
     },
   ];
+
+  const renderCompanyProduct = (v: ProductVectorV24) => {
+    const n = getProductName(v.base.slug, localeTyped, pickBaseName(v.base, localeTyped));
+    const c = getCategoryLabel(v.base.category, localeTyped);
+    return (
+      <Link key={v.base.slug} href={`/product/${v.base.slug}`} className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all">
+        <p className="font-semibold text-gray-900 mb-1">
+          {n}
+          {isDiscontinuedProduct(v.base.slug) && (
+            <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+              {discontinuedBadge}
+            </span>
+          )}
+        </p>
+        <p className="text-xs text-gray-500">{c}</p>
+      </Link>
+    );
+  };
+
+  const renderComparison = (comp: (typeof comparisons)[number]) => {
+    const other = comparisonOther(comp);
+    return (
+      <Link key={comp.id} href={`/compare/${comp.slug}`} className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all">
+        <p className="text-sm font-semibold text-gray-900">
+          {productName} {tCommon("vs")} {getProductName(other.slug, localeTyped)}
+          {isDiscontinuedProduct(other.slug) && (
+            <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
+              {discontinuedBadge}
+            </span>
+          )}
+        </p>
+        <p className="text-xs text-gray-500 mt-1">
+          {getCompanyName(other.company.slug, localeTyped, other.company.name)}
+        </p>
+      </Link>
+    );
+  };
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -357,60 +409,55 @@ export default async function ProductDetailPage({ params }: Props) {
         </section>
       )}
 
-      {sameCompanyVectors.length > 0 && (
+      {(activeSameCompanyVectors.length > 0 || discontinuedSameCompanyVectors.length > 0) && (
         <section className="mb-8">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">{t("companyProductsTitle")}</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {sameCompanyVectors.slice(0, 6).map((v) => {
-              const n = getProductName(v.base.slug, localeTyped, pickBaseName(v.base, localeTyped));
-              const c = getCategoryLabel(v.base.category, localeTyped);
-              return (
-                <Link key={v.base.slug} href={`/product/${v.base.slug}`} className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all">
-                  <p className="font-semibold text-gray-900 mb-1">
-                    {n}
-                    {isDiscontinuedProduct(v.base.slug) && (
-                      <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
-                        {discontinuedBadge}
-                      </span>
-                    )}
-                  </p>
-                  <p className="text-xs text-gray-500">{c}</p>
-                </Link>
-              );
-            })}
-          </div>
+          {activeSameCompanyVectors.length > 0 && (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {activeSameCompanyVectors.slice(0, 6).map(renderCompanyProduct)}
+            </div>
+          )}
+          {discontinuedSameCompanyVectors.length > 0 && (
+            <CollapsibleDiscontinuedSection
+              title={tCommon("discontinuedProducts")}
+              count={discontinuedSameCompanyVectors.length}
+              hint={tCommon("showDiscontinued")}
+            >
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                {discontinuedSameCompanyVectors.map(renderCompanyProduct)}
+              </div>
+            </CollapsibleDiscontinuedSection>
+          )}
         </section>
       )}
 
-      {comparisons.length > 0 && (
+      {(activeComparisons.length > 0 || discontinuedComparisons.length > 0) && (
         <section className="mb-8">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">{t("relatedComparisons")}</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {comparisons.map((comp) => {
-              const other = comp.productAId === dbProduct!.id ? comp.productB : comp.productA;
-              return (
-                <Link key={comp.id} href={`/compare/${comp.slug}`} className="block p-4 bg-white border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-md transition-all">
-                  <p className="text-sm font-semibold text-gray-900">
-                    {productName} {tCommon("vs")} {getProductName(other.slug, localeTyped)}
-                    {isDiscontinuedProduct(other.slug) && (
-                      <span className="ml-2 inline-block rounded bg-red-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold text-red-700">
-                        {discontinuedBadge}
-                      </span>
-                    )}
-                  </p>
-                  <p className="text-xs text-gray-500 mt-1">
-                    {getCompanyName(other.company.slug, localeTyped, other.company.name)}
-                  </p>
-                </Link>
-              );
-            })}
-          </div>
+          {activeComparisons.length > 0 && (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {activeComparisons.map(renderComparison)}
+            </div>
+          )}
+          {discontinuedComparisons.length > 0 && (
+            <CollapsibleDiscontinuedSection
+              title={tCommon("discontinuedComparisons")}
+              count={discontinuedComparisons.length}
+              hint={tCommon("showDiscontinued")}
+            >
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {discontinuedComparisons.map(renderComparison)}
+              </div>
+            </CollapsibleDiscontinuedSection>
+          )}
         </section>
       )}
 
       <RelatedProductsByCategory
         title={t("relatedByCategoryTitle", { category: categoryLabel })}
         emptyText={t("noRelatedByCategory")}
+        discontinuedTitle={tCommon("discontinuedProducts")}
+        discontinuedHint={tCommon("showDiscontinued")}
         items={(() => {
           // Up to 4 same-category products, excluding current and same-company.
           const excludeSlugs = new Set<string>([slug]);

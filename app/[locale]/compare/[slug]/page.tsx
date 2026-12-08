@@ -228,6 +228,7 @@ export default async function CompareDetailPage({ params }: Props) {
   const t = await getTranslations("compare");
   const tNav = await getTranslations("nav");
   const tGeo = await getTranslations("geo");
+  const tCommon = await getTranslations("common");
   const localeTyped = locale as Locale;
 
   const comparison = await findComparisonBySlug(slug);
@@ -490,6 +491,8 @@ export default async function CompareDetailPage({ params }: Props) {
           locale={localeTyped}
           title={t("relatedComparisonsTitle")}
           items={relatedItems}
+          discontinuedTitle={tCommon("discontinuedComparisons")}
+          discontinuedHint={tCommon("showDiscontinued")}
         />
       )}
     </div>
