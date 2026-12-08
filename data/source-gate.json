@@ -1,0 +1,586 @@
+{
+  "version": 1,
+  "updated": "2026-12-08",
+  "note": "products = 已过来源闸门（官网链接实测 + PDF 身份核验）；legacy_unverified = 闸门启用前的存量向量。由 scripts/verify-source-gate.mjs --write 维护，validate-vector.mjs 强制比对。",
+  "official_hosts": [
+    "aia.com.hk",
+    "prudential.com.hk",
+    "fwd.com.hk",
+    "manulife.com.hk",
+    "axa.com.hk",
+    "pingan.com",
+    "taikanglife.com",
+    "cpic.com.cn",
+    "newchinalife.com"
+  ],
+  "products": {
+    "aia-everbliss": {
+      "company": "aia-hk",
+      "expected_names": [
+        "優悅年金保險計劃",
+        "EverBliss"
+      ],
+      "matched": true,
+      "matched_name": "優悅年金保險計劃",
+      "page": 2,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.aia.com.hk/zh-hk/products/save/everbliss-annuity",
+      "official_pdf_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/zh-hk/everbliss-annuity-insurance-plan/EverBlissAnnuityInsurancePlan_tc.pdf.coredownload.inline.pdf",
+      "sha256": "dfcc2434c0954f516f1f7a4152cae46efa234356ba814f3d3dc3718200c0164d"
+    },
+    "aia-prosperlife": {
+      "company": "aia-hk",
+      "expected_names": [
+        "活然人生",
+        "ProsperLife"
+      ],
+      "matched": true,
+      "matched_name": "活然人生",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.aia.com.hk/zh-hk/products/life/prosperlife",
+      "official_pdf_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/zh-hk/prosperlife-insurance-plan/ProsperLifeInsurancePlan_tc.pdf.coredownload.inline.pdf",
+      "sha256": "0b7d4dd6ee9ea291cbc9c7219247d97582fb75b0ae6b5f03833f37f82c07a6a2"
+    },
+    "aia-wealth-elite-3": {
+      "company": "aia-hk",
+      "expected_names": [
+        "財富恆裕",
+        "WealthElite"
+      ],
+      "matched": true,
+      "matched_name": "財富恆裕",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.aia.com.hk/zh-hk/products/life/wealth-elite-3",
+      "official_pdf_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/zh-hk/wealth-elite-life-insurance-plan-3/WealthEliteLifeInsurancePlan3_tc.pdf.coredownload.inline.pdf",
+      "sha256": "cba71918147fdb0ae0a7db2ef55c7bccdf69e25ba5840567bade57d060664634"
+    },
+    "aia-wealth-flexi": {
+      "company": "aia-hk",
+      "expected_names": [
+        "財富盈活",
+        "WealthFlexi"
+      ],
+      "matched": true,
+      "matched_name": "財富盈活",
+      "page": 2,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.aia.com.hk/zh-hk/products/save/wealth-flexi",
+      "official_pdf_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/zh-hk/wealth-flexi-savings-insurance-plan/WealthFlexiSavingsInsurancePlan_tc.pdf.coredownload.inline.pdf",
+      "sha256": "de998a30dcc065d0f806305a4a4c0f0564eb263282d7a3d3810a4afa11bba401"
+    },
+    "aia-wealth-generation": {
+      "company": "aia-hk",
+      "expected_names": [
+        "財富源源",
+        "WealthGeneration"
+      ],
+      "matched": true,
+      "matched_name": "財富源源",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.aia.com.hk/zh-hk/products/save/wealth-generation",
+      "official_pdf_url": "https://www.aia.com.hk/content/dam/hk-wise/pdf/products/individuals/zh-hk/wealth-generation/WealthGeneration_tc.pdf.coredownload.inline.pdf",
+      "sha256": "5bfb32148fb5a29beaba771d3536421aec121ff0c959d654f8efda6dc2ef1575"
+    },
+    "axa-care-for-all-ci": {
+      "company": "axa-hk",
+      "expected_names": [
+        "盛滿愛"
+      ],
+      "matched": true,
+      "matched_name": "盛滿愛",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "含心意保/癌症保/摯守護等計劃級別",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.axa.com.hk/zh/care-for-all-critical-illness-plan",
+      "official_pdf_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/rhdAinxjqQ3K6PeT_LPPM889-2608CCareForAllCriticalIllnessPlanProductbrochure_HK%26MA-Chi-.pdf",
+      "sha256": "94da7d3396ce9d973eea89e34c51c4c5049c01466de5057c4caa7b0c6a84fc1a"
+    },
+    "axa-maxgoal-ii": {
+      "company": "axa-hk",
+      "expected_names": [
+        "尊尚盈家II",
+        "MaxGoalII"
+      ],
+      "matched": true,
+      "matched_name": "尊尚盈家II",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.axa.com.hk/zh/max-goal-ii-insurance-plan",
+      "official_pdf_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/FKOWt6okDaV8eE8k_LPPM930-2611CMaxGoalIISavingsInsuranceProductbrochure_HK-Chi-.pdf",
+      "sha256": "915682e37db3fd5b2a43ce790a10da613eec28ab5e88bcb976d4d6c3631ee792"
+    },
+    "axa-wealth-advance-savings-ii-ultimate": {
+      "company": "axa-hk",
+      "expected_names": [
+        "安進",
+        "躍進"
+      ],
+      "matched": true,
+      "matched_name": "安進",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "躍進版本單一產品",
+      "checked_on": "2026-12-08",
+      "official_page": "https://www.axa.com.hk/zh/wealth-advance-saving-series-ultimate",
+      "official_pdf_url": "https://hk-axa-web-2024.cdn.prismic.io/hk-axa-web-2024/Wf7y3IVNRJuPIkdI_LPPM752-2611CWealthAdvanceIISavingsInsurance-UltimateProductbrochure_Chi.pdf",
+      "sha256": "d8f569c84f8f04a371168f321981491ce169d90c37cb254f2af724d3ef32a278"
+    },
+    "fwd-crisis-allsupporter": {
+      "company": "fwd-hk",
+      "expected_names": [
+        "危疾全應援",
+        "CrisisAllSupporter"
+      ],
+      "matched": true,
+      "matched_name": "危疾全應援",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "系列小冊子，涵蓋所需全/更周全/摯齊全三個級別",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.fwd.com.hk/zh/critical-illness/crisis-allsupporter-insurance-plan-series/",
+      "official_pdf_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt5b54fd1b8ecab7b6/6afbeb34a2c08edcac706b19/FWD_Crisis_AllSupporter_TC_13Nov.pdf",
+      "sha256": "601b1d74bfe960e0ef4e312c2cbf68c043cf98e70cace537aa96514e6d9b3535"
+    },
+    "fwd-wealthicon-supreme-v": {
+      "company": "fwd-hk",
+      "expected_names": [
+        "智盈匯聚",
+        "WealthICONSupremeV"
+      ],
+      "matched": true,
+      "matched_name": "智盈匯聚",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "優越版V單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.fwd.com.hk/zh/savings/wealth-icon-supreme-v-insurance-plan/",
+      "official_pdf_url": "https://www.fwd.com.hk/files/v3/assets/blta9d684affff23c8c/blt3cb7c8b5d28810e7/Wealth_ICON_Supreme_V_TC.pdf",
+      "sha256": "9cfa35afaa26b08d1a0cbcc56020421ef0a6475190d4349e73846bfb3579987a"
+    },
+    "manulife-future-assure": {
+      "company": "manulife-hk",
+      "expected_names": [
+        "宏浚傳承",
+        "FutureAssure"
+      ],
+      "matched": true,
+      "matched_name": "宏浚傳承",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.manulife.com.hk/zh-hk/individual/products/save/savings/future-assure.html",
+      "official_pdf_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/save/future-assure.pdf",
+      "sha256": "53b1fa295b8d5301b93ee82c85778a22f27017b53823f1a1b61f9c5f5521bbaa"
+    },
+    "manulife-la-vie-2": {
+      "company": "manulife-hk",
+      "expected_names": [
+        "赤霞珠",
+        "LaVie2"
+      ],
+      "matched": true,
+      "matched_name": "赤霞珠",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "計劃2單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.manulife.com.hk/zh-hk/individual/products/save/savings/la-vie-2.html",
+      "official_pdf_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/save/la-vie-2.pdf",
+      "sha256": "3fd73bb09882440dd28f2880e0731c5298dbb0aad48ad93644e3d301dc725cbe"
+    },
+    "manulife-manuvital-care": {
+      "company": "manulife-hk",
+      "expected_names": [
+        "悠然危疾",
+        "ManuVitalCare"
+      ],
+      "matched": true,
+      "matched_name": "悠然危疾",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.manulife.com.hk/zh-hk/individual/products/health/critical-illness-protection/manuvital-care.html",
+      "official_pdf_url": "https://www.manulife.com.hk/content/dam/insurance/hk/zh-hk/documents/products/health/manuvital-care.pdf",
+      "sha256": "e7aeb2f6bdb7f40aa7d1a3f9b701d37e9c31deae185f213e5bafbecc27bef83f"
+    },
+    "new-china-life-jufuxiang-a": {
+      "company": "new-china-life",
+      "expected_names": [
+        "聚福享A",
+        "安悦版"
+      ],
+      "matched": true,
+      "matched_name": "聚福享A",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "安悅版單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.newchinalife.com/node/372",
+      "official_pdf_url": "https://static-cdn.newchinalife.com/ncl/pdf/20261124/f925bce7-63d0-4d13-85de-136b90891a4b.pdf",
+      "sha256": "c88f0eda78159c30e194265a391b8d54b45b9b19b887d3c03d7afe737d359460"
+    },
+    "pingan-an-yibao-ci": {
+      "company": "ping-an",
+      "expected_names": [
+        "附加安医保"
+      ],
+      "matched": true,
+      "matched_name": "附加安医保",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "附加險",
+      "checked_on": "2026-12-05",
+      "official_page": "https://life.pingan.com/",
+      "official_pdf_url": "https://life.pingan.com/ilife-home/product/getPlanClausePdf?planCode=2661&versionNo=2661-1&attachmentType=7",
+      "sha256": "6ba23ba936eb006aba476eb5fac82ada61475f6b55da540dcd82e915f08db8da"
+    },
+    "pingan-beiyoufu": {
+      "company": "ping-an",
+      "expected_names": [
+        "倍佑福终"
+      ],
+      "matched": true,
+      "matched_name": "倍佑福终",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://life.pingan.com/",
+      "official_pdf_url": "https://life.pingan.com/ilife-home/product/getPlanClausePdf?planCode=1856&versionNo=1856-1&attachmentType=7",
+      "sha256": "2d642b6ce1ea1a9c45c5b948c435d3c6c4d819438e88aa5f331ece44abd68544"
+    },
+    "pingan-beiyoufu-ci": {
+      "company": "ping-an",
+      "expected_names": [
+        "附加倍佑福"
+      ],
+      "matched": true,
+      "matched_name": "附加倍佑福",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "附加險",
+      "checked_on": "2026-12-05",
+      "official_page": "https://life.pingan.com/",
+      "official_pdf_url": "https://life.pingan.com/ilife-home/product/getPlanClausePdf?planCode=1857&versionNo=1857-1&attachmentType=7",
+      "sha256": "c6cf4fb953d149123384b7a5a11b9083851f0eaa572449ef22bd6edd3b295f19"
+    },
+    "pingan-yuxiang-xiyue": {
+      "company": "ping-an",
+      "expected_names": [
+        "御享禧越"
+      ],
+      "matched": true,
+      "matched_name": "御享禧越",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://life.pingan.com/",
+      "official_pdf_url": "https://life.pingan.com/ilife-home/product/getPlanClausePdf?planCode=1858&versionNo=1858-1&attachmentType=7",
+      "sha256": "2a72dbe96b3cb2efd9cd6f9d77e2188459d8e3a77486e06b3fbeb1dede604154"
+    },
+    "pru-easywell-ci-protector": {
+      "company": "prudential-hk",
+      "expected_names": [
+        "自主健康"
+      ],
+      "matched": true,
+      "matched_name": "自主健康",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "系列小冊子，含嚴重癌症保與危疾多重保兩項附加保障",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.prudential.com.hk/tc/products/health/critical-illness/easywell-critical-illness-protector/",
+      "official_pdf_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/product-ecs-ecm-product-brochure.pdf",
+      "sha256": "5c3030cc2287e2b89140f87042cbe49973a3aff97718280e81365cce6ae8bef9"
+    },
+    "pru-first-protect-ii": {
+      "company": "prudential-hk",
+      "expected_names": [
+        "危疾首護保險計劃II",
+        "FirstProtectII"
+      ],
+      "matched": true,
+      "matched_name": "危疾首護保險計劃II",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.prudential.com.hk/tc/products/health/critical-illness/pruhealth-critical-illness-first-protect-ii/",
+      "official_pdf_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/pruhealth-critical-illness-first-protect-ii-product-brochure.pdf",
+      "sha256": "ecc9811ecfbccd6b579818198a5be4558bd3853248af0327358f9e838b7f571f"
+    },
+    "pru-prime-horizon": {
+      "company": "prudential-hk",
+      "expected_names": [
+        "誠譽財富",
+        "PrimeHorizon"
+      ],
+      "matched": true,
+      "matched_name": "誠譽財富",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.prudential.com.hk/tc/products/save/savings/prime-horizon-insurance-plan/",
+      "official_pdf_url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/tc/brochure/phor-product-brochure.pdf",
+      "sha256": "cd4f280d5bb3db67d8e1c50a2e42d3219d31f293991d34aac75ef161b13c04a5"
+    },
+    "taikang-xinxingshijia-2027-zunxiangban": {
+      "company": "taikang-life",
+      "expected_names": [
+        "鑫享世家2027",
+        "尊享版"
+      ],
+      "matched": true,
+      "matched_name": "鑫享世家2027",
+      "page": 1,
+      "method": "pdf_text_first_pages",
+      "scope": "尊享版單一產品",
+      "checked_on": "2026-12-05",
+      "official_page": "https://www.taikanglife.com/publicinfonew/basicnew/pubproduct/commonprodinfonew/list_542_1.html",
+      "official_pdf_url": "https://www.taikanglife.com/uploader/pubProductFile/2026/10/01/a8d45193-39e2-4f45-a81c-2ffcc7c1bb77.pdf",
+      "sha256": "3fc605024a2a1efa99595e5346f3ef7a96388980104eaed32764909d9b2f5c08"
+    }
+  },
+  "legacy_unverified": {
+    "aia-essence-on-your-side": {
+      "company": "aia-hk",
+      "sha256": "2003b34d0320d896c903bd4b8bfdfccfa3cdb98882ec0589b23ab912e75afbc7",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "aia-globalflexi-savings": {
+      "company": "aia-hk",
+      "sha256": "be64894dc4c297ed191e3a2f32e2bf2bee4f7f0c6b29c7cdee36fa920a8668a4",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "aia-on-your-side-2": {
+      "company": "aia-hk",
+      "sha256": "8d7302386710efbc4bb5d073e4cc86e5141c9bd075cb8de771dc2ae6892ceb0a",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "axa-loving-care-ci-enhanced": {
+      "company": "axa-hk",
+      "sha256": "f533c487ca46fdb072ab1f2174658eb032da30af81aa9f838498ac2134246ff7",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "cpic-evergreen-whole-life": {
+      "company": "cpic-life",
+      "sha256": "afcaf80311f9e12ef8f0246ffd909e5f33ea16818ec1068c2c9edc49d2f63340",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "cpic-jinshengwuyou-2024-kids": {
+      "company": "cpic-life",
+      "sha256": "a6f318b39de41aecf9f8d67781725d59f1b532717b957207e0322bed22fcd8e8",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "cpic-jinshengwuyou-kids": {
+      "company": "cpic-life",
+      "sha256": "a6f318b39de41aecf9f8d67781725d59f1b532717b957207e0322bed22fcd8e8",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "cpic-wenyingjinsheng-ci": {
+      "company": "cpic-life",
+      "sha256": "5dcd38129059d46f15b90a00e993720996df77bc9602e171f6495c8367b64d7d",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "cpic-xiangbanzhizun-2024s": {
+      "company": "cpic-life",
+      "sha256": "c04268b67e2008d82b776ddb7096208f00be514bb7c8a69503bdd4d83e499afc",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "fwd-crisis-one-master": {
+      "company": "fwd-hk",
+      "sha256": "0742cbe2f3dbae4efdb9ed382e5eabd511d24440a90655133b79c53a7ef05c9d",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "fwd-crisis-u-supporter": {
+      "company": "fwd-hk",
+      "sha256": "76a5a9c1df7629848bb9002e446037566052ebe20b2a41c001e5698fa326fbd0",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "fwd-easycover-ci": {
+      "company": "fwd-hk",
+      "sha256": "45c1fc9299913c89e77fc1e1f40def8daf4b928d5734f9e00d9104d93d25d9ff",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "fwd-maxfocus-legacy-ii": {
+      "company": "fwd-hk",
+      "sha256": "6e7b2f90b6d93fa833a8f3c8ec3530ff096323b1fc6c561289e7cf8cc3d47e2a",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "fwd-noble-fortune": {
+      "company": "fwd-hk",
+      "sha256": "e213d88380edd039ff14b72dda6fff264b02c213efb6734b0461726c39230612",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "fwd-wealthicon-horizon": {
+      "company": "fwd-hk",
+      "sha256": "3caf1482fe084192880c9d0761516e0de3b78adbae90edeeeafb2c6a118ab7bf",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "fwd-wealthicon-supreme-iii": {
+      "company": "fwd-hk",
+      "sha256": "44eef842fc4cfcce21c57989224a2899c6e82909f00ba6ca682b8ed7195f9b24",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "manulife-bright-care-pro": {
+      "company": "manulife-hk",
+      "sha256": "01515b9f5e767de165edf87d9cb498165326a0108675be0d01b31ae66714ce12",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "manulife-genesis-centurion": {
+      "company": "manulife-hk",
+      "sha256": "661e5499c9e557912ee41df9d974317878282f65e2bbe47d8a9a5f4ce79a6eb3",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "manulife-incomeguard-ci": {
+      "company": "manulife-hk",
+      "sha256": "8ca22d90cad537018d8ee7e810befdd59b213a4fc55d9914df48193356cc13d9",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "manulife-incomeshield-ci": {
+      "company": "manulife-hk",
+      "sha256": "67639f19537bdb04c08aa2f1e19abafe45a2548dcc69007a2fb51e1976098e43",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "manulife-manucentury": {
+      "company": "manulife-hk",
+      "sha256": "661e5499c9e557912ee41df9d974317878282f65e2bbe47d8a9a5f4ce79a6eb3",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "manulife-prestige-achiever": {
+      "company": "manulife-hk",
+      "sha256": "ea5992422d3bd5e9b8867da9620b202d354d5f85c8d0b0fe6a5f9235a118dc03",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "new-china-life-rongyao-shijia": {
+      "company": "new-china-life",
+      "sha256": "608fd3ed9cd18889b83b7ad0ffec7e77594667ecbc67462013859c64fb5de10d",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "new-china-life-rongyao-xinxiang": {
+      "company": "new-china-life",
+      "sha256": "0233a6c5d40d07f49d1fa23d6d4251164d2e8f18fcb6376d90afe97c26eb63d1",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "ping-an-shengshi-jinyue-premium": {
+      "company": "ping-an",
+      "sha256": "379434c275a0e5bb01a7570a7ec27c5224a7c28b3b1c9d4892085c41b5491cb1",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "pingan-fuli-20-ci": {
+      "company": "ping-an",
+      "sha256": "66ffd71e4f31f727165de7538da8b9eac01ca11cd9bf9a131a476d6e423ffe54",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "pingan-ruyi-quanneng-2025-ci": {
+      "company": "ping-an",
+      "sha256": "598e46bfeeff114e9a6e42f9f92b2176ddb68d7500ffb0fbc343a376325b2dbf",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "pingan-ruyi-quanneng-ci": {
+      "company": "ping-an",
+      "sha256": "598e46bfeeff114e9a6e42f9f92b2176ddb68d7500ffb0fbc343a376325b2dbf",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "pingan-shengshi-jinyue-zunxiang-26II": {
+      "company": "ping-an",
+      "sha256": "a5bef2d88b5c1c7f4fd762638780bcf5926196c8bc7b9810889750f516233f36",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "pingan-yuxiang-jinyue-2025": {
+      "company": "ping-an",
+      "sha256": "84128a35538e586927c32d029ad726d95567bbffadcfe9c8b95a5d6f59fbf6f8",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "pru-ci-extended-care-iii": {
+      "company": "prudential-hk",
+      "sha256": "f311cf51ea7a421b88b5845c940e26cee199883f88a4ac5015ed215b50348bde",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "pru-entrust-multi-currency": {
+      "company": "prudential-hk",
+      "sha256": "b0baab365b90d7c7145ad58dfa88e1ee8909c7eb048e8ffc5e3f9bc36516a758",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "pru-guardian-ci-series": {
+      "company": "prudential-hk",
+      "sha256": "a3b8a4f1e1d39136974807ee97a2964672274682109be2b2e54ba7ee86b96587",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "prudential-enlit-savings": {
+      "company": "prudential-hk",
+      "sha256": "e5f39097ecb947e75def5dffd0603b25981918323f7887750ec731976a972ab4",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "prudential-evergreen-growth": {
+      "company": "prudential-hk",
+      "sha256": "5f4821662489986e75d8d025bc212b25837d0cc57cb66ca2573032968d720146",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "prudential-prime-ace": {
+      "company": "prudential-hk",
+      "sha256": "e284ba60f5a1abdb0285e59707a48875943f28e363894f23050d7b0030b91af2",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "prudential-prime-eternity": {
+      "company": "prudential-hk",
+      "sha256": "8946b6d59e195ee4f0982ac8ad3df134a06120c0f7172194747a6275447b9851",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "taikang-lexiangjiankang-2026": {
+      "company": "taikang-life",
+      "sha256": "ed8a74ee6a1d8aab8bf160986040b87380f266a3e1c67617ffe2ff30aaf79c86",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "taikang-lexiangjiankang-kids": {
+      "company": "taikang-life",
+      "sha256": "5f8a5d6c8b182c4d49ac34a31079e337fd0ad6d4653896f8369d8a2b4201d729",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "taikang-xinxingshijia-2026-qingdianban": {
+      "company": "taikang-life",
+      "sha256": "6ea5e895e2f424eacd6e6e57f6243097eada207b3dcef42781f5af581cfeeffd",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "taikang-xinxingshijia-2026-zunxiangban-b": {
+      "company": "taikang-life",
+      "sha256": "311d40843d1cf77f5ed1099a14b806e629075b9abf3f7df2d3f617c52e9a1e01",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "taikang-zengduoduo": {
+      "company": "taikang-life",
+      "sha256": "f0dc24e452cd9a9d7a72aff9b00441fabde5fb6e5c3503063a832dbe4b5106e8",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "taikang-zunxiang-shijia-flagship": {
+      "company": "taikang-life",
+      "sha256": "24c734946849368e412ddfc0ea1f794d59a0cdae07bcadbf8cc46a3ca3963796",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    },
+    "taikang-zunxiang-shijia-zeng-e": {
+      "company": "taikang-life",
+      "sha256": "1e4c39493a6b8bac934e2542f174e8d7b89dca474ec4b72fa8530eb16956ab5e",
+      "reason": "来源闸门启用前抽取，未记录官网 URL；重抽时必须先过闸门"
+    }
+  }
+}

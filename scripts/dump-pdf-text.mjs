@@ -9,10 +9,10 @@
  *   === [PAGE 3] ===
  *
  * 引擎策略（--engine=auto，默认）:
- *   1. pdfjs-dist legacy（与 lib/pdf/extractPdfText.ts 同引擎）
- *   2. 若中文字符密度过低（部分 CJK 字体缺 ToUnicode 映射，pdfjs
- *      无法解码），自动回退 MuPDF 引擎（mupdf npm 包，PyMuPDF 同内核），
- *      它能直接解析字体内部 cmap，实测可完整抽取此类 PDF。
+ *   pdfjs-dist legacy 与 npm mupdf（PyMuPDF 同内核）都跑一遍，取中文字符更多的输出。
+ *   pdfjs 对缺 ToUnicode 映射的 CJK 字体会整句丢字；mupdf 能直接解析字体内部 cmap。
+ *   文本层出现无法解码的字符时脚本会提示 [quality]：这类 PDF 的数字要用
+ *   scripts/render-pdf-page.mjs 渲染页面后人工核对。
  */
 
 import fs from 'node:fs';
@@ -86,15 +86,19 @@ if (engineArg === 'pdfjs') {
 } else if (engineArg === 'mupdf') {
   result = await extractWithMupdf();
 } else {
-  // auto: 先 pdfjs；中文字符密度不足则回退 mupdf
+  // auto: 两个引擎都跑，取中文字符更多的那个。
+  // 部分 PDF 的字体缺 ToUnicode 映射，pdfjs 会整句丢字（总字数看着不少，句子却是残缺的），
+  // 只按“中文字符密度”判断不会触发回退，所以不能只在密度过低时才试 mupdf。
   result = await extractWithPdfjs();
-  const len = result.text.length;
-  if (len > 0 && hanCount(result.text) / len < 0.1 && hanCount(result.text) < 500) {
-    console.error(`[engine] pdfjs 抽取质量不足 (${result.text.length} chars, ${hanCount(result.text)} han) — 回退 mupdf 引擎`);
-    const fallback = await extractWithMupdf();
-    if (hanCount(fallback.text) > hanCount(result.text)) {
-      result = fallback;
-    }
+  let mupdfResult = null;
+  try {
+    mupdfResult = await extractWithMupdf();
+  } catch (e) {
+    console.error(`[engine] mupdf 不可用，沿用 pdfjs: ${e.message}`);
+  }
+  if (mupdfResult && hanCount(mupdfResult.text) > hanCount(result.text)) {
+    console.error(`[engine] pdfjs ${hanCount(result.text)} 个汉字 / mupdf ${hanCount(mupdfResult.text)} 个汉字 — 采用 mupdf`);
+    result = mupdfResult;
   }
 }
 
@@ -113,3 +117,7 @@ console.log(`engine: ${result.engine}`);
 console.log(`pages: ${result.pages}`);
 console.log(`chars: ${out.length}`);
 console.log(`output: ${outPath}`);
+const undecodable = (out.match(/�/g) ?? []).length;
+if (undecodable > 0) {
+  console.error(`[quality] 文本层有 ${undecodable} 个无法解码的字符（常见于丢数字/缺字）：数字类字段必须用 scripts/render-pdf-page.mjs 渲染页面后人工核对`);
+}

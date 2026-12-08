@@ -11,9 +11,14 @@
     "category": "savings",
     "category_zh": "储蓄险",
     "subcategory": "savings",
-    "policy_currency": ["USD"],
+    "policy_currency": [
+      "USD"
+    ],
     "policy_term": "至100岁",
-    "premium_term": ["5年", "10年"],
+    "premium_term": [
+      "5年",
+      "10年"
+    ],
     "entry_age": "0-60岁",
     "payment_mode": null,
     "local_pdf_path": "/pdfs/axa-wealth-advance-savings-ii-ultimate.pdf",
@@ -29,7 +34,10 @@
     "savings_core": {
       "has_guaranteed_cash_value": true,
       "has_non_guaranteed_bonus": true,
-      "bonus_types": ["保额增值红利", "终期红利"],
+      "bonus_types": [
+        "保额增值红利",
+        "终期红利"
+      ],
       "highest_illustrated_irr": null,
       "guaranteed_irr": null,
       "highest_illustrated_return_multiple": null,
@@ -40,7 +48,10 @@
   "modules": {
     "participating_savings_module": {
       "available": true,
-      "bonus_types": ["保额增值红利", "终期红利"]
+      "bonus_types": [
+        "保额增值红利",
+        "终期红利"
+      ]
     },
     "life_protection_module": {
       "has_death_benefit": true
@@ -74,12 +85,20 @@
     "company_slug": "axa-hk",
     "product_slug": "axa-wealth-advance-savings-ii-ultimate",
     "policy_term": "至100岁",
-    "premium_terms": ["5年", "10年"],
+    "premium_terms": [
+      "5年",
+      "10年"
+    ],
     "entry_age_summary": "0-60岁",
-    "currencies": ["USD"],
+    "currencies": [
+      "USD"
+    ],
     "has_guaranteed_cash_value": true,
     "has_non_guaranteed_bonus": true,
-    "bonus_types": ["保额增值红利", "终期红利"],
+    "bonus_types": [
+      "保额增值红利",
+      "终期红利"
+    ],
     "bonus_type_summary": "保额增值红利每年宣派，终期红利一次性支付，均为非保证。",
     "bonus_declaration_summary": "红利最少每年检讨及宣派一次，金额并非保证。",
     "has_bonus_lock_in": false,
@@ -142,7 +161,9 @@
       "is_contractual": null,
       "display_priority": 1,
       "compare_key": "policy_loan",
-      "source_pages": [3],
+      "source_pages": [
+        3
+      ],
       "evidence_quote": "您亦可從保證現金價值及已宣派的保額增值紅利之現金價值中申請保單貸款，周轉應急。"
     },
     {
@@ -167,8 +188,10 @@
       "is_contractual": null,
       "display_priority": 2,
       "compare_key": "partial_withdrawal",
-      "source_pages": [3],
-      "evidence_quote": "您可從保單提取已宣派的保額增值紅利之現金價值及相應的終期紅利之現金價值，以應付人生不同階段的財務需要。"
+      "source_pages": [
+        3
+      ],
+      "evidence_quote": "及相應的終期紅利之現金價值，以應付人生 不同階段的財務需要。"
     },
     {
       "feature_id": "change_insured",
@@ -192,7 +215,10 @@
       "is_contractual": null,
       "display_priority": 3,
       "compare_key": "change_insured",
-      "source_pages": [4, 9],
+      "source_pages": [
+        4,
+        9
+      ],
       "evidence_quote": "於首個保單年度完結後，您可根據本公司當時的行政規定更換保單的被保人，讓您規劃長遠理財計劃時更添彈性。"
     },
     {
@@ -217,8 +243,10 @@
       "is_contractual": null,
       "display_priority": 4,
       "compare_key": "death_benefit_payment_option",
-      "source_pages": [4],
-      "evidence_quote": "您可選擇以下兩種身故保險賠償支付選項的其中一項：一筆過給付；或分期給付，支付年期為10／20／30年。"
+      "source_pages": [
+        4
+      ],
+      "evidence_quote": "您可選擇以下兩種身故保險賠償支付選項的其中一項"
     }
   ],
   "feature_tags": [
@@ -254,77 +282,105 @@
     "page_count": 12,
     "text_length": 10331,
     "extraction_confidence": "high",
-    "missing_fields": ["irr", "break_even_year", "full_currency_list"],
+    "missing_fields": [
+      "irr",
+      "break_even_year",
+      "full_currency_list"
+    ],
     "field_evidence": {
       "compare_profile.has_guaranteed_cash_value": {
         "source": "local_pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "quote": "除保額增值紅利及終期紅利，「躍進」亦提供保證現金價值，於保單退保或期滿時支付。",
         "confidence": "high"
       },
       "compare_profile.has_non_guaranteed_bonus": {
         "source": "local_pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "quote": "當保單生效 3 年後，「躍進」將提供兩項非保證的紅利 — 保額增值紅利及終期紅利。",
         "confidence": "high"
       },
       "compare_profile.has_partial_withdrawal": {
         "source": "local_pdf",
-        "pages": [4],
-        "quote": "您可從保單提取已宣派的保額增值紅利之現金價值及相應的終期紅利之現金價值。",
+        "pages": [
+          4
+        ],
+        "quote": "保額增值紅利之現金價值及相應的終期紅利之現金價值",
         "confidence": "high"
       },
       "compare_profile.has_policy_loan": {
         "source": "local_pdf",
-        "pages": [4],
+        "pages": [
+          4
+        ],
         "quote": "您亦可從保證現金價值及已宣派的保額增值紅利之現金價值中申請保單貸款。",
         "confidence": "high"
       },
       "compare_profile.supports_change_insured": {
         "source": "local_pdf",
-        "pages": [5],
+        "pages": [
+          5
+        ],
         "quote": "於首個保單年度完結後，您可根據本公司當時的行政規定更換保單的被保人。",
         "confidence": "high"
       },
       "compare_profile.has_death_benefit": {
         "source": "local_pdf",
-        "pages": [5],
+        "pages": [
+          5
+        ],
         "quote": "「躍進」提供人壽保障，守護您的摯愛家人。",
         "confidence": "high"
       },
       "compare_profile.death_benefit_premium_percent": {
         "source": "local_pdf",
-        "pages": [5],
+        "pages": [
+          5
+        ],
         "quote": "已繳標準保費總額的 100%，再加額外已繳標準保費總額的 30%（如被保人於最初被保人 60 歲或以前及保單生效 3 年後身故）。",
         "confidence": "high"
       },
       "compare_profile.has_death_benefit_payment_option": {
         "source": "local_pdf",
-        "pages": [5],
-        "quote": "您可選擇以下兩種身故保險賠償支付選項的其中一項：一筆過給付；或分期給付，支付年期為10／20／30年。",
+        "pages": [
+          5
+        ],
+        "quote": "您可選擇以下兩種身故保險賠償支付選項的其中一項",
         "confidence": "high"
       },
       "compare_profile.premium_terms": {
         "source": "local_pdf",
-        "pages": [6],
+        "pages": [
+          6
+        ],
         "quote": "保費繳付年期：5 年或 10 年。",
         "confidence": "high"
       },
       "compare_profile.entry_age_summary": {
         "source": "local_pdf",
-        "pages": [6],
+        "pages": [
+          6
+        ],
         "quote": "繕發年齡：0 - 60 歲。",
         "confidence": "high"
       },
       "compare_profile.minimum_sum_assured_summary": {
         "source": "local_pdf",
-        "pages": [6],
+        "pages": [
+          6
+        ],
         "quote": "最低名義金額：15,000 美元。",
         "confidence": "high"
       },
       "compare_profile.equity_allocation_max_percent": {
         "source": "local_pdf",
-        "pages": [8],
+        "pages": [
+          8
+        ],
         "quote": "政府債券、企業債券及其他債權工具 30% - 100%；增長資產 0% - 70%。",
         "confidence": "high"
       }
@@ -353,14 +409,19 @@
       "category": "savings",
       "priority": 2,
       "source_tags": [],
-      "source_paths": ["compare_profile.has_guaranteed_cash_value"]
+      "source_paths": [
+        "compare_profile.has_guaranteed_cash_value"
+      ]
     },
     {
       "title": "资金灵活提取",
       "summary": "可提取红利现金价值、减少名义金额或申请保单贷款。",
       "category": "liquidity",
       "priority": 3,
-      "source_tags": ["policy_loan", "partial_withdrawal"],
+      "source_tags": [
+        "policy_loan",
+        "partial_withdrawal"
+      ],
       "source_paths": [
         "compare_profile.has_policy_loan",
         "compare_profile.has_partial_withdrawal"
@@ -371,16 +432,24 @@
       "summary": "首个保单年度后可更换被保人，最多3次，延续传承。",
       "category": "legacy",
       "priority": 4,
-      "source_tags": ["change_insured"],
-      "source_paths": ["compare_profile.supports_change_insured"]
+      "source_tags": [
+        "change_insured"
+      ],
+      "source_paths": [
+        "compare_profile.supports_change_insured"
+      ]
     },
     {
       "title": "身故赔偿支付选项",
       "summary": "可选一笔过或10、20、30年分期给付。",
       "category": "legacy",
       "priority": 5,
-      "source_tags": ["death_benefit_payment_option"],
-      "source_paths": ["compare_profile.has_death_benefit_payment_option"]
+      "source_tags": [
+        "death_benefit_payment_option"
+      ],
+      "source_paths": [
+        "compare_profile.has_death_benefit_payment_option"
+      ]
     }
   ]
 }

@@ -3,6 +3,24 @@
 > 2026-12-04 起 skill 源码归本仓库所有：`.claude/skills/policy-vector-extract/`（随代码一起版本管理）。
 > 外部 `skill-package/` 与 WorkBuddy 安装副本是历史产物，**不再同步、不再作为来源**。
 
+## 2026-12-08 状态（当前）
+
+- 向量 66 个：22 个已过来源闸门（`data/source-gate.json` 的 `products`），
+  44 个存量未过闸（`legacy_unverified`，无 `source_url`）。
+- 生产库 66 个产品、全部发布、848 组对比；本机库 68 行（工作副本，与生产不一致）。
+- `axa-wealth-advance-savings-ii-ultimate` 的 R2 对象已换成「安進 II」12 页手册，
+  SHA `d8f569c8…`，与向量和官网下载一致。
+- 新增脚本：`scripts/verify-source-gate.mjs`（闸门）、`scripts/r2-sync.mjs`
+  （R2 上传/复核/预签名/sweep）、`scripts/render-pdf-page.mjs`（页面渲染）、
+  `scripts/check-quotes.mjs` + `scripts/lib/quote-check.mjs`（引文核对）、
+  `scripts/ingest-products.sh`（生产入库）。
+- `scripts/validate-vector.mjs` 现在强制：闸门 SHA/官网 URL/身份核验、新增键证据、
+  引文核对；已过闸向量 0 ERROR，剩余警告只来自数字需按页面图像核对。
+- 引文修复：30 条引文改为 PDF 逐字子串；9 条数字类引文保留并标注
+  「按页面图像核对」。22 个已过闸向量目前 0 ERROR。
+- 存量债务：44 个存量向量仍有约 297 个警告（无来源、旧 confidence、禁止键、
+  summary 超长等），重抽时按新规则清理。
+
 ## 2026-12-04 对齐记录（CC 修改后）
 
 - **PDF 路径改正**：废弃 `public/pdfs-by-company/`（目录不存在，`public/pdfs/` 已 gitignore）。
@@ -54,7 +72,7 @@
 
 ## 输出目标格式（不可改的部分）
 
-- 输出 ProductVector JSON，`product_vector_version` 固定 `"2.18"`（线上 45 个存量向量全部如此）
+- 输出 ProductVector JSON，`product_vector_version` 固定 `"2.18"`（2026-12 前的存量向量均如此）
 - 字段定义参考 `data/compare-field-registry-v2.21.json`（字段集与 2.18 零增删，v2.21 只是规则终版）
 - 顶层结构：`base` / `core.<category>_core`（另一个 core 为 null）/ `compare_profile` / `comparison_flags`（14 键）/
   `modules`（五件套）/ `product_features`（数组含 evidence_quote）/ `feature_tags` / `display_features`（4-7 条）/
@@ -89,7 +107,7 @@
 - `scripts/dump-pdf-text.mjs` — PDF→文本（pdfjs 缺 ToUnicode 抽不出中文时自动回退 npm mupdf；
   用法 `node scripts/dump-pdf-text.mjs <pdf> --engine=mupdf`，输出到 logs/pdf-text/<company>/<name>.txt）
 - `logs/vector-audit/align-check-v2.mjs` — 与旧库向量逐字段对齐检查（覆盖率 + 缺失键）
-- 旧库向量：`data/vectors/<company>/<slug>.vector.json`（45 个，**盲抽审计时禁止读取**）
+- 旧库向量：`data/vectors/<company>/<slug>.vector.json`（2026-12-04 时 45 个；现 66 个，其中 44 个是存量，**盲抽审计时禁止读取**）
 - 新品 PDF（6 个已就绪待抽）：`logs/pdf-archive2/new-products/{fwd-hk,aia-hk,prudential-hk,manulife-hk}/`
 
 ## 已知遗留问题（CC 可以此为重点）
@@ -97,4 +115,4 @@
 1. 第一轮抽取的 5 个产品（aia 3 + fwd 1 + 信守明天初版）用了旧口径（哨兵值、字段覆盖窄），如需复用须按新规则重抽
 2. `product_type` 枚举粒度：重抽用细枚举 vs 旧库粗枚举，尚未统一（待定）
 3. compare_profile 展示值简繁已定简体，但产品名 zh_cn 转写规则未成文（目前是 agent 手动转写）
-4. 全量重抽剩余 41 个存量产品未开始；6 个新品 PDF 已就绪未抽取
+4. （2026-12-04 历史记录，现状见上方「2026-12-08 状态」）全量重抽剩余存量产品未开始；6 个新品 PDF 已就绪未抽取

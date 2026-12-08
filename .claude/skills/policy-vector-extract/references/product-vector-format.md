@@ -310,7 +310,7 @@ has_multiple_claims, has_cancer_multiple_claims, has_heart_stroke_multiple_claim
   "source_pdf": "<slug>.pdf",
   "source_pdf_path": "pdfs/<slug>.pdf",
   "source_url": "https://<公司官网域名>/...pdf",
-  "source_page_url": "https://<公司官网>/产品页（CDN 文件时必填）",
+  "source_page_url": "https://<公司官网>/产品页（CDN 文件时必填；官网直链时也建议填）",
   "source_kind": "official-link",
   "source_pdf_sha256": "<必填>",
   "page_count": 13,
@@ -322,7 +322,8 @@ has_multiple_claims, has_cancer_multiple_claims, has_heart_stroke_multiple_claim
       "source": "local_pdf", "page": null, "pages": [8],
       "quote": "PDF原文短摘",
       "confidence": "medium",
-      "method": "agent_read"
+      "method": "agent_read",
+      "note": "可选。文本层缺数字/乱码、已按页面图像核对时写「按页面图像核对」"
     }
   }
 }
@@ -370,5 +371,6 @@ confidence 判定：核心可比较字段基本全部有 PDF 依据 → high；�
 11. `display_features` 是否在 4-7 条之间？
 12. 所有 `*_summary` 是否 ≤ 60 字？产品名是否以 PDF 封面官方名为准（zh_hk 繁体、
     zh_cn 仅繁简转写）？
-13. `source_trace.source_url` 是否为保险公司官网域名？`source_pdf_sha256` 是否已填？
-    来源不是官网的 PDF，整份向量不得入库。
+13. `source_trace.source_url` / `source_page_url` 至少一个在保险公司官网域名下，
+    `source_pdf_sha256` 已填；来源必须能在 `data/source-gate.json` 找到对应记录，
+    SHA 与闸门记录一致。来源不是官网或没有闸门记录的向量不得入库。

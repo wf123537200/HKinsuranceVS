@@ -250,7 +250,7 @@
         12,
         16
       ],
-      "evidence_quote": "由第��個保單週年日起及其後 每個保單週年日，您將獲得相等於��%年度化保費   的獎賞，作為您對我們堅定支持的回報。",
+      "evidence_quote": "由第��個保單週年日起及其後 每個保單週年日，您將獲得相等於��%年度化保費",
       "extraction_quality": {
         "short_description_status": "normalized_complete"
       }
@@ -313,7 +313,7 @@
         8,
         16
       ],
-      "evidence_quote": "如果在身體檢查中得到滿意的 結果，於第�個或第�個保單 週 年 日 ， 您可申請透過重新核保 升級 保障至 「盛滿愛 - 全守護」",
+      "evidence_quote": "如果在身體檢查中得到滿意的 結果，於第�個或第�個保單 週 年 日 ， 您可申請透過重新核保",
       "extraction_quality": {
         "short_description_status": "normalized_complete"
       }
@@ -373,7 +373,7 @@
       "source_pages": [
         10
       ],
-      "evidence_quote": "無論是日常的小不適還是突發的緊急情況，我們的一站式支援服務將隨時伸出援手，為您提供周全的照顧和可靠的支援。",
+      "evidence_quote": "無論是日常的小不適 還 是突發的緊急情況，我們的一站式支援 服務",
       "extraction_quality": {
         "short_description_status": "normalized_complete"
       }
@@ -404,7 +404,7 @@
         11,
         14
       ],
-      "evidence_quote": "自 「 盛滿愛 - 摯守護 」 、 「 盛滿愛 - 心意保 」 及 「 盛滿愛 - 癌症保 」 的生效日期起或自 「 盛滿愛 - 全守護 」 的更改計劃日期起 （視情況而定） 設有90天等候期。",
+      "evidence_quote": "自 「 盛滿愛 - 摯守護 」 、 「 盛滿愛 - 心意保 」 及 「 盛滿愛 - 癌症保 」 的生效日期起或自 「 盛滿愛 - 全守護 」 的更改計劃日期起 （視情況而定） 設有",
       "extraction_quality": {
         "short_description_status": "normalized_complete"
       }
@@ -544,7 +544,7 @@
         "pages": [
           11
         ],
-        "quote": "最低 保額   ���,���港元 / ���,���澳門元 / ��,���美元",
+        "quote": "保額   ���,���港元 / ���,���澳門元 / ��,���美元",
         "confidence": "high",
         "method": "agent_read",
         "note": "文本层缺字，按页面图像核对为120,000港元/120,000澳门元/15,000美元"
@@ -574,7 +574,7 @@
         "pages": [
           10
         ],
-        "quote": "無論是日常的小不適還是突發的緊急情況，我們的一站式支援服務將隨時伸出援手，為您提供周全的照顧和可靠的支援。",
+        "quote": "無論是日常的小不適 還 是突發的緊急情況，我們的一站式支援 服務",
         "confidence": "high",
         "method": "agent_read",
         "note": "文本层缺字与断行，引文按第10页页面图像核对"
@@ -595,7 +595,7 @@
           9,
           16
         ],
-        "quote": "由第��個保單週年日起及其後 每個保單週年日，您將獲得相等於��%年度化保費   的獎賞",
+        "quote": "由第��個保單週年日起及其後 每個保單週年日，您將獲得相等於��%年度化保費",
         "confidence": "high",
         "method": "agent_read",
         "note": "文本层缺字，按页面图像核对为第10个保单周年日及20%"

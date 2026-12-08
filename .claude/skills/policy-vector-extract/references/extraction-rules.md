@@ -6,7 +6,7 @@
 + 线上 2.18 演进格式（见 product-vector-format.md）。
 
 **版本口径（2026-11 确认）**：字段注册表终版 **v2.21**；向量 JSON 格式版本
-**`product_vector_version: "2.18"`**（45 个线上向量全部如此，无更新格式）。
+**`product_vector_version: "2.18"`**（66 个向量全部如此，无更新格式）。
 注册表 v2.21 相对 v2.18 字段零增删，仅新增两条语义注记（已并入本文档）。
 
 ## 2026-12-04 对齐补充（先读）
@@ -23,6 +23,12 @@
      官网页面跳转链的 PDF，一律视为**未验证**，不得新增产品或重抽入库。
    - 没有可实测下载的官网 PDF，宁可不做；不建 DB 行、不生成对比页。
    - `source_trace` 必须记录 `source_url`、`source_kind`、`source_pdf_sha256`。
+   - **PDF 身份核验**：前 3 页必须出现该产品名；下载到的 PDF 不能是同公司的其他手册。
+     用 `scripts/verify-source-gate.mjs` 执行，记录写入 `data/source-gate.json`。
+   - **官网口径**：`source_url` 或 `source_page_url` 至少一个在官网域名下；CDN 文件必须
+     能从官网产品页点击到达。`validate-vector.mjs` 会强制比对闸门记录，没有记录的新向量
+     直接报 ERROR。
+   - 存量向量（`legacy_unverified`）没有官网 URL，重抽前必须先过闸门。
 
 1. **PDF 来源**
    - PDF 不放 `public/pdfs-by-company/`（目录不存在）；`public/pdfs/` 已被 gitignore。
@@ -53,23 +59,14 @@
    - `compare-field-registry-v2.21.json` 只有 85 个字段（CI 64 + 储蓄 28，去重后），
      是**比较页展示子集**；`product-vector-format.md` 的 180 键是**抽取覆盖范围**。
      抽了但不展示的字段是正常的，不要为了迎合注册表而删字段。
-8. **当前 PDF 库存与来源**
-   - 45 行清单去重后 43 个产品，42 个有 PDF，1 个真缺（`taikang-zengduoduo`）。
-   - 实测通过（官网链接可下载且 sha 一致）：**37 个产品**。
-   - 不通过：`fwd-crisis-u-supporter`（官网文件已变）、
-     `fwd-noble-fortune` / `manulife-prestige-achiever` / `cpic-evergreen-whole-life`（无 URL）、
-     `pingan-fuli-20-ci`（深蓝保，不得新增）。
-   - `axa-wealth-advance-savings-ii-ultimate` 曾把「盛利 II」文件挂在「安進 II」产品下，
-     已换用官网 12 页 PDF 重抽，DB/R2 待更新。
-   - `pingan-ruyi-quanneng-ci` 的 missing 行是重复登记，官方版
-     `pingan-ruyi-quanneng-2025-ci` 已有。
-   - 20 个是官网新版，重抽以新版为准。
-   - 6 个新品 PDF 在 `logs/pdf-archive2/new-products/`，来源 URL 未记录，
-     抽取前必须先补官网链接并实测下载。
+8. **当前 PDF 库存**
+   - 库存快照统一维护在 `HANDOFF.md` 的「2026-12-08 状态」一节，本节不再重复数字。
 9. **环境**
-   - DB 脚本需要 Node 22（`better-sqlite3` ABI）；Node 24 会报
-     `NODE_MODULE_VERSION 127 vs 137`。切 Node 22 或 `npm rebuild better-sqlite3`。
-   - R2 变量名是 `R2_BUCKET_NAME`（不是 `R2_BUCKET`）。
+   - DB 脚本需要 Node 22（`better-sqlite3` ABI）；Node 24 会在 `new Database()` 时报
+     `NODE_MODULE_VERSION 127 vs 137`。统一用 `npx -y node@22 scripts/...`。
+   - R2 变量名是 `R2_BUCKET_NAME`（不是 `R2_BUCKET`）；凭据在 `.env.local`，`.env` 是占位。
+   - 引文核对：`scripts/validate-vector.mjs` 会逐条核对 PDF 文本；文本层缺数字的条目
+     要用 `scripts/render-pdf-page.mjs` 渲染页面并标 `note: "按页面图像核对"`。
 
 ## 16 条基本规则（原文翻译，必须遵守）
 
@@ -121,7 +118,7 @@
 ## 字段覆盖完整性（对齐原库，2026-11 新增）
 
 - compare_profile 键名只能取自 product-vector-format.md 的词汇表
-  （= 45 个线上向量 compare_profile 的全量并集，180 个实质键，按公共/储蓄/重疾分组）。
+  （历史上由存量向量 compare_profile 的并集得到，180 个实质键，按公共/储蓄/重疾分组）。
 - **PDF 披露的每项保障都必须结构化落地**：先 compare_profile 词汇表，
   放不进的进 product_features。禁止只抽「核心字段」而丢掉 PDF 明文披露的
   专项保障数字（如升级保障%、人壽延伸、腦退化年金、红利锁定区间等）。

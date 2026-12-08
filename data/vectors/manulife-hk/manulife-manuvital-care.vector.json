@@ -835,6 +835,26 @@
         ],
         "quote": "最多連續 10 年",
         "confidence": "high"
+      },
+      "compare_profile.has_maturity_benefit": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "期滿利益：基本計劃名義金額的100%（扣除任何已支付的早期危疾及兒童疾病賠償）",
+        "confidence": "high",
+        "method": "manual_page_image",
+        "note": "按页面图像核对（第10页赔偿表）"
+      },
+      "compare_profile.maturity_benefit_summary": {
+        "source": "local_pdf",
+        "pages": [
+          10
+        ],
+        "quote": "期滿利益：基本計劃名義金額的100%（扣除任何已支付的早期危疾及兒童疾病賠償）",
+        "confidence": "high",
+        "method": "manual_page_image",
+        "note": "按页面图像核对（第10页赔偿表）"
       }
     }
   },
